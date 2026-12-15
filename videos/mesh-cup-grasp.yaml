@@ -1,0 +1,16 @@
+kind: video
+name: A robot arm lifts an orange object toward a mesh cup
+name_zh: 真机夹爪提起橙色物体并移向网杯
+author: 格子不吃蛋
+url: https://www.xiaohongshu.com/explore/6b21bab8000000000f029f91
+added: '2026-12-16'
+indexed_at: '2026-12-16T06:35:07+08:00'
+description:
+  en: In this Skydive hardware test, the gripper lifts an orange object from a green table and moves toward a mesh cup. The laptop shows the gripper camera. Parts play at 3× speed. The author reports safety stops. Final placement is unconfirmed.
+  zh: 这段 Skydive 真机录像中，夹爪从绿色桌面提起橙色物体并移向网杯，笔记本同步显示夹爪视角。部分片段以三倍速播放。作者报告操作曾因安全限制中止，未确认物体最终放入杯中。
+tasks: [grasping, pick-and-place]
+environment: [hardware]
+controls: [gui]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b21bab8000000000f029f91
+supervision: The author reports automatic safety stops and does not specify the level of human supervision.
