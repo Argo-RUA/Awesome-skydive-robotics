@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2130e6000000000a03d9a3"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797353403/elapsed.svg" alt="Latest update 2026-12-16 00:50:03 UTC+8" title="2026-12-16 00:50:03 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b2130e6000000000a03d9a3"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797353899/elapsed.svg" alt="Latest update 2026-12-16 00:58:19 UTC+8" title="2026-12-16 00:58:19 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b2130e6000000000a03d9a3">RoboDojo bowl stacking with on-screen controls</a></b>
 
 **33 Skydive projects and demos**　·　Currently checking for new posts **every 30 minutes**
