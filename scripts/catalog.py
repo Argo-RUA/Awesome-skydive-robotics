@@ -8,6 +8,7 @@ from urllib.parse import urlsplit
 
 import yaml
 from jsonschema import Draft202012Validator, FormatChecker
+from .ranking import source
 
 ROOT = Path(__file__).resolve().parents[1]
 SCHEMA = json.loads((ROOT / "schemas/entry.schema.json").read_text(encoding="utf-8"))
@@ -75,10 +76,23 @@ def validate(entry):
         url_key(url)
     kind = entry["kind"]
     evidence = set(entry["evidence"])
-    if "image" in entry and kind != "project":
-        raise ValueError("only projects can provide an upstream image")
-    if "illustration" in entry and kind != "video":
-        raise ValueError("only video records can use an illustration")
+    if "image" in entry:
+        image = urlsplit(entry["image"])
+        origin = urlsplit(entry["url"])
+        if image.hostname == "raw.githubusercontent.com":
+            repo = "/".join(origin.path.split("/")[:3]) + "/"
+            if (origin.hostname != "github.com" or not image.path.lower().startswith(repo.lower())
+                    or ".." in image.path.split("/")):
+                raise ValueError("image must come from the linked GitHub repository")
+        elif image.hostname == "pbs.twimg.com":
+            if kind != "video" or source(entry["url"]) != "X":
+                raise ValueError("X posters require an X video")
+    if "frame" in entry and ("image" in entry or kind not in RUNS | {"video"}):
+        raise ValueError("use a frame only for a recording without another image")
+    if entry.get("frame", {}).get("source") == "preview" and not entry.get("links", {}).get("preview"):
+        raise ValueError("a frame from a preview must include links.preview")
+    if "order" in entry and "scripted" not in evidence:
+        raise ValueError("order is only for scripted walkthroughs")
     if "scripted" in evidence:
         if evidence != {"scripted"} or kind != "video":
             raise ValueError("scripted is exclusive to task walkthroughs")
@@ -118,8 +132,6 @@ def read_entry(path, root):
         raise ValueError("use a regular YAML file up to 64 KiB")
     entry = yaml.load(path.read_text(encoding="utf-8"), Loader=EntryLoader)
     validate(entry)
-    if "illustration" in entry and not (root / entry["illustration"]).is_file():
-        raise ValueError("missing illustration file")
     kind = entry["kind"]
     slug = path.parent.name if kind == "project" else path.stem
     if not re.fullmatch(SCHEMA["$defs"]["slug"]["pattern"], slug) or len(slug) > 72:
@@ -127,6 +139,17 @@ def read_entry(path, root):
     expected = Path(FOLDERS[kind]) / (f"{slug}/project.yaml" if kind == "project" else f"{slug}.yaml")
     if path.relative_to(root) != expected:
         raise ValueError(f"expected path {expected}")
+    if "frame" in entry:
+        rel = f"assets/frames/{slug}.jpg"
+        file = root / rel
+        if not file.is_file() or file.resolve() != root.resolve() / rel:
+            raise ValueError(f"missing or linked demo frame: {rel}")
+        if file.stat().st_size > 512 * 1024:
+            raise ValueError("demo frames must be at most 512 KiB")
+        data = file.read_bytes()
+        if not (data.startswith(b"\xff\xd8\xff") and data.endswith(b"\xff\xd9")):
+            raise ValueError("expected a JPEG demo frame")
+        entry["image"] = rel
     return dict(entry, id=slug, source=expected.as_posix())
 
 

@@ -10,8 +10,11 @@ project: robo-panda
 environment: [simulation]
 tasks: [manipulation]
 platforms: [mujoco]
-illustration: assets/tasks/04-tubes.svg
+order: 4
+frame: {at: "00:08", source: preview}
+author: vegetabledogzy
 evidence:
   scripted: https://github.com/vegetabledogzy/robo-panda#视频与练习
 links:
+  preview: https://github.com/vegetabledogzy/robo-panda/blob/main/media/preview.gif
   demo: https://vegetabledogzy.github.io/robo-panda/sim.html?task=tubes

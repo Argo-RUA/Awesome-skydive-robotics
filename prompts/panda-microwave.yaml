@@ -1,6 +1,7 @@
 kind: prompt
 name: Open the microwave
 name_zh: 拉开微波炉门
+image: https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/microwave.png
 url: https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt
 added: 2026-12-15
 description:

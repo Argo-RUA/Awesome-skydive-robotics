@@ -38,15 +38,37 @@ class RankingTests(unittest.TestCase):
 
     def test_only_ten_large_cards_and_other_titles_are_compact(self):
         items, snapshot = fixture()
+        for item in items:
+            item["image"] = f'assets/frames/{item["id"]}.jpg'
         views = outputs(items, snapshot)
         for page in ("README.md", "README.zh-CN.md"):
             text = views[page]
             self.assertEqual(text.count('valign="top"'), 10)
+            self.assertEqual(text.count('width="100%"'), 10)
             self.assertEqual(text.count('width="56"'), 2)
             self.assertEqual(text.count('alt="X"'), 12)
             self.assertIn("#01", text)
             self.assertIn("#12", text)
             self.assertLess(text.index("fixture-11"), text.index("fixture-00"))
+
+    def test_no_generated_fallback_for_missing_media(self):
+        items, snapshot = fixture()
+        for name, text in outputs(items, snapshot).items():
+            if name.startswith("README"):
+                self.assertNotIn('width="100%"', text)
+                self.assertNotIn('width="56"', text)
+                self.assertIn('href="https://x.com/author/status/111"', text)
+                self.assertNotIn('assets/mini/', text)
+                self.assertNotIn('assets/skydive-robotics.jpg', text)
+
+    def test_mixed_board_preserves_each_rank_and_original_link(self):
+        items, snapshot = fixture(2)
+        items[0]["image"] = "assets/frames/fixture-00.jpg"
+        text = outputs(items, snapshot)["README.md"]
+        self.assertEqual(text.count('width="100%"'), 1)
+        self.assertIn('<td colspan="2"><b>#01', text)
+        self.assertIn('href="https://x.com/author/status/101"', text)
+        self.assertLess(text.index("#01"), text.index("#02"))
 
     def test_equal_signals_are_stable_and_share_one_rank_per_project(self):
         items, snapshot = fixture(3)

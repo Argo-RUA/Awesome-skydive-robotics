@@ -14,16 +14,18 @@ Drag the gripper in a browser. Try one of 42 instructions with the mouse or hand
 
 ### [Scripted walkthroughs / 脚本演示](https://github.com/vegetabledogzy/robo-panda#视频与练习)
 
-These clips illustrate the tasks. They do not measure Skydive performance. / 视频用于说明任务，不计入 Skydive 实测。
+These scripted clips demonstrate the tasks. / 以下为脚本回放，不计入 Skydive 实测。
+
+[Original frame source / 截图来自作者的演示预览](https://github.com/vegetabledogzy/robo-panda/blob/main/media/preview.gif)
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://vegetabledogzy.github.io/robo-panda/media/stack.mp4"><img src="../assets/tasks/01-stack.svg" width="100%" alt="Stack three cubes / 三色堆叠"></a><br><img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <a href="https://vegetabledogzy.github.io/robo-panda/media/stack.mp4">Stack three cubes / 三色堆叠</a><br><a href="https://vegetabledogzy.github.io/robo-panda/sim.html?task=stack">Try it / 试一试 →</a></td>
-<td width="50%" valign="top"><a href="https://vegetabledogzy.github.io/robo-panda/media/swap.mp4"><img src="../assets/tasks/02-swap.svg" width="100%" alt="Swap the blocks / 交换方块"></a><br><img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <a href="https://vegetabledogzy.github.io/robo-panda/media/swap.mp4">Swap the blocks / 交换方块</a><br><a href="https://vegetabledogzy.github.io/robo-panda/sim.html?task=swap">Try it / 试一试 →</a></td>
+<td width="50%" valign="top"><a href="https://vegetabledogzy.github.io/robo-panda/media/stack.mp4"><img src="../assets/frames/panda-stack.jpg" width="100%" alt="三色堆叠" title="预览 00:01" align="absmiddle"></a><br><img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <a href="https://vegetabledogzy.github.io/robo-panda/media/stack.mp4">Stack three cubes / 三色堆叠</a><br><a href="https://vegetabledogzy.github.io/robo-panda/sim.html?task=stack">Try it / 试一试 →</a></td>
+<td width="50%" valign="top"><a href="https://vegetabledogzy.github.io/robo-panda/media/swap.mp4"><img src="../assets/frames/panda-swap.jpg" width="100%" alt="交换方块" title="预览 00:03" align="absmiddle"></a><br><img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <a href="https://vegetabledogzy.github.io/robo-panda/media/swap.mp4">Swap the blocks / 交换方块</a><br><a href="https://vegetabledogzy.github.io/robo-panda/sim.html?task=swap">Try it / 试一试 →</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://vegetabledogzy.github.io/robo-panda/media/cover.mp4"><img src="../assets/tasks/03-cover.svg" width="100%" alt="Find the hidden colors / 遮挡记忆"></a><br><img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <a href="https://vegetabledogzy.github.io/robo-panda/media/cover.mp4">Find the hidden colors / 遮挡记忆</a><br><a href="https://vegetabledogzy.github.io/robo-panda/sim.html?task=cover">Try it / 试一试 →</a></td>
-<td width="50%" valign="top"><a href="https://vegetabledogzy.github.io/robo-panda/media/tubes.mp4"><img src="../assets/tasks/04-tubes.svg" width="100%" alt="Fill the rack / 试管入架"></a><br><img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <a href="https://vegetabledogzy.github.io/robo-panda/media/tubes.mp4">Fill the rack / 试管入架</a><br><a href="https://vegetabledogzy.github.io/robo-panda/sim.html?task=tubes">Try it / 试一试 →</a></td>
+<td width="50%" valign="top"><a href="https://vegetabledogzy.github.io/robo-panda/media/cover.mp4"><img src="../assets/frames/panda-cover.jpg" width="100%" alt="遮挡记忆" title="预览 00:06" align="absmiddle"></a><br><img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <a href="https://vegetabledogzy.github.io/robo-panda/media/cover.mp4">Find the hidden colors / 遮挡记忆</a><br><a href="https://vegetabledogzy.github.io/robo-panda/sim.html?task=cover">Try it / 试一试 →</a></td>
+<td width="50%" valign="top"><a href="https://vegetabledogzy.github.io/robo-panda/media/tubes.mp4"><img src="../assets/frames/panda-tubes.jpg" width="100%" alt="试管入架" title="预览 00:08" align="absmiddle"></a><br><img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <a href="https://vegetabledogzy.github.io/robo-panda/media/tubes.mp4">Fill the rack / 试管入架</a><br><a href="https://vegetabledogzy.github.io/robo-panda/sim.html?task=tubes">Try it / 试一试 →</a></td>
 </tr>
 </table>
 

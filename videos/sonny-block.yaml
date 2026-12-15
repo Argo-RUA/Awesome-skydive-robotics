@@ -2,7 +2,7 @@ kind: video
 name: Voice-guided pick and place
 name_zh: 语音指令搬积木
 author: Josh Gruenstein
-illustration: assets/demos/voice.svg
+image: https://pbs.twimg.com/amplify_video_thumb/2132676558582116352/img/0Tr7mO2FeR2t56J2?format=jpg&name=medium
 url: https://x.com/joshgruenstein/status/2132690652102037679
 added: 2026-12-15
 description:

@@ -5,11 +5,10 @@ author: 吃不胖火柴人
 url: https://www.xiaohongshu.com/explore/6b20b3c3000000002a010c14
 added: 2026-12-15
 description:
-  en: A wrist camera and keypad guide a simulated FR3 as it moves an orange cylinder onto a target.
-  zh: 结合腕部相机和按键，在 FR3 仿真里将橙色圆柱移到目标圆环。
+  en: Around 8:51 the FR3 grips the orange cylinder beside the teal target. The wrist view shows the gap to the center.
+  zh: 约 08:51，FR3 夹着橙色圆柱移向青色圆环。右上角的腕部视角能看出两者还差多少距离。
 environment: [simulation]
 embodiment: [single-arm]
 tasks: [pick-and-place]
-illustration: assets/demos/dock.svg
 evidence:
   demonstrated: https://www.xiaohongshu.com/explore/6b20b3c3000000002a010c14

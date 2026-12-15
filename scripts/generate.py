@@ -73,20 +73,23 @@ def badge(item, prefix=""):
             f'alt="{label}" height="19" align="absmiddle">')
 
 
-def preview(item):
-    if item.get("illustration"):
-        return item["illustration"]
-    if item.get("image"):
-        return item["image"]
-    kind = "video" if item["kind"] in RUNS else item["kind"]
-    return f"assets/mini/{kind}.svg"
-
-
-def thumb(item, lang, compact=False):
+def thumb(item, lang, compact=False, prefix=""):
+    """Show a verified preview or leave the original title link on its own."""
+    if not item.get("image"):
+        return ""
     width = "56" if compact else "100%"
-    src, name = html.escape(preview(item)), html.escape(title(item, lang))
+    src, name = html.escape(item["image"]), html.escape(title(item, lang))
+    if not src.startswith("https://"):
+        src = prefix + src
+    hint = ""
+    if frame := item.get("frame"):
+        clip = f'#{frame["clip"]} · ' if "clip" in frame else ""
+        label = ("预览" if lang == "zh" else "Preview") if frame.get("source") == "preview" else ""
+        timestamp = f'{label} {clip}{frame["at"]}'.strip()
+        hint = f' title="{timestamp}"'
+    separator = "　" if compact else "<br>"
     return (f'<a href="{html.escape(item["url"])}">'
-            f'<img src="{src}" width="{width}" alt="{name}" align="absmiddle"></a>')
+            f'<img src="{src}" width="{width}" alt="{name}"{hint} align="absmiddle"></a>{separator}')
 
 
 def card(item, lang):
@@ -102,8 +105,25 @@ def card(item, lang):
     text = item["description"]
     caption = html.escape(text.get(lang) or ("(EN) " + text["en"] if zh else "(ZH) " + text["zh"]))
     meta = " · ".join(v for v in [env, author, f"{unit} {heat['count']:,}"] if v)
-    return (f'{thumb(item, lang)}<br><b>#{place:02d}　{action}</b>　🔥 {score:.1f}'
+    return (f'<b>#{place:02d}　{action}</b>　🔥 {score:.1f}'
             f'<br>{badge(item)}　{meta}<br>{caption}')
+
+
+def leaderboard(top, lang):
+    """Keep rank order without leaving an empty half-card beside a recording."""
+    if not top:
+        return ""
+    if all(x.get("image") for x in top):
+        return grid([thumb(x, lang) + card(x, lang) for x in top])
+    rows = ["<table>"]
+    for x in top:
+        img = thumb(x, lang).removesuffix("<br>")
+        if img:
+            cells = f'<td width="38%">{img}</td><td valign="middle">'
+        else:
+            cells = '<td colspan="2">'
+        rows.append(f'<tr>{cells}{card(x, lang)}</td></tr>')
+    return "\n".join([*rows, "</table>"])
 
 
 def compact_row(item, lang):
@@ -116,7 +136,7 @@ def compact_row(item, lang):
     detail = ""
     if item["kind"] == "project":
         detail = " · " + anchor(f"docs/projects.md#{item['id']}", "操作指南" if zh else "How to run")
-    return (f'{thumb(item, lang, True)}　{badge(item)}　{prefix}'
+    return (f'{thumb(item, lang, True)}{badge(item)}　{prefix}'
             f'{anchor(item["url"], label)}{detail}')
 
 
@@ -125,7 +145,7 @@ def render(items, lang, as_of):
     ranked = sorted((x for x in items if "rank" in x.get("heat", {})),
                     key=lambda x: x["heat"]["rank"])
     top = ranked[:TOP_N]
-    board = grid([card(x, lang) for x in top]) if top else ""
+    board = leaderboard(top, lang)
     # Only one large card per work. Additional evidence remains discoverable.
     sections = []
     direct = [x for x in items if x not in top and not {"scripted", "related"}.intersection(x["evidence"])]
@@ -165,20 +185,21 @@ def project_guide(items):
             if "scripted" not in child["evidence"]:
                 lines.append(f"{badge(child, '../')} {link(child, 'en')} / {description(child, 'zh')}")
         clips = sorted((x for x in children if "scripted" in x["evidence"]),
-                       key=lambda x: x.get("illustration", x["id"]))
+                       key=lambda x: (x.get("order", 1000), x["id"]))
         if clips:
             note = "Scripted walkthroughs / 脚本演示"
             lines.append(f"### [{note}]({clips[0]['evidence']['scripted']})")
-            lines.append("These clips illustrate the tasks. They do not measure Skydive performance. / 视频用于说明任务，不计入 Skydive 实测。")
+            lines.append("These scripted clips demonstrate the tasks. / 以下为脚本回放，不计入 Skydive 实测。")
+            sources = sorted({x["links"]["preview"] for x in clips if x.get("frame", {}).get("source") == "preview"})
+            for url in sources:
+                lines.append(f"[Original frame source / 截图来自作者的演示预览]({url})")
             cards = []
             for item in clips:
                 name = item["name"] + " / " + title(item, "zh")
-                art = item.get("illustration")
-                img = f'<img src="../{art}" width="100%" alt="{html.escape(name)}">' if art else ""
+                img = thumb(item, "zh", prefix="../")
                 demo = item.get("links", {}).get("demo")
                 action = "<br>" + anchor(demo, "Try it / 试一试 →") if demo else ""
-                cards.append(f'<a href="{html.escape(item["url"])}">{img}</a><br>'
-                             f'{badge(item, "../")} {anchor(item["url"], name)}{action}')
+                cards.append(f'{img}{badge(item, "../")} {anchor(item["url"], name)}{action}')
             lines.append(grid(cards))
     return "\n\n".join(lines) + "\n"
 

@@ -11,6 +11,6 @@ environment: [hardware]
 embodiment: [dual-arm]
 tasks: [assembly]
 supervision: Not specified in the public post. Shared as an observation only.
-illustration: assets/demos/gift.svg
+image: https://pbs.twimg.com/amplify_video_thumb/2132725800466280448/img/_cQFP7l9UsDveGau?format=jpg&name=medium
 evidence:
   demonstrated: https://x.com/nikhilabm/status/2132725993974743377

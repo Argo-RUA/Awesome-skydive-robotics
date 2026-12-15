@@ -11,6 +11,6 @@ environment: [hardware]
 embodiment: [single-arm]
 tasks: [drawing]
 supervision: Not specified in the public post. Shared as an observation only.
-illustration: assets/demos/elephant.svg
+image: https://pbs.twimg.com/amplify_video_thumb/2132731319142735872/img/n33RFLjB46QrVC5b?format=jpg&name=medium
 evidence:
   demonstrated: https://x.com/runtimesi/status/2132733325467082883

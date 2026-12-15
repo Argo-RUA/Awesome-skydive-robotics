@@ -33,7 +33,15 @@ Use `added` for the date submitted (YYYY-MM-DD). One primary HTTPS URL per entry
 
 Link to the original post on GitHub, X, Xiaohongshu or the creator's site. Include the author and describe the visible action. A video can be submitted without hosting it here. The homepage separates recordings of Skydive from scripted simulation walkthroughs.
 
-请提供 GitHub、X、小红书或作者网站的原帖链接，注明作者和视频中的操作。不需要把视频上传到仓库。首页分别展示 Skydive 实测和脚本演示。
+请提供 GitHub、X、小红书或作者网站的原帖链接，注明作者和视频中的操作。不需要把视频上传到仓库。Skydive 实测进入首页，脚本演示收录在项目指南。
+
+### Demo previews · 演示预览
+
+Use the creator’s actual demo. An `image` can reference the original GitHub repository’s screenshot or GIF, or an X video poster. For a permitted still from the linked recording, save a JPEG of up to 512 KiB at `assets/frames/<entry-id>.jpg` and set `frame: {at: "00:15"}`. Use `clip: 2` for the second clip of a post. For a frame from a preview GIF, add `source: preview` inside `frame` and provide `links.preview`. The time refers to that GIF. Choose one preview method per entry.
+
+只展示作者的原始演示。可用 `image` 引用同仓库截图、GIF 或 X 视频原封面。也可以把允许展示的原片截图存为 `assets/frames/<条目ID>.jpg`（最多 512 KiB），并填 `frame: {at: "00:15"}`。同帖多段视频可在 `frame` 里用 `clip: 2` 指明第二段。若截自作者的 GIF，在 `frame` 内加 `source: preview`，用 `links.preview` 标注原图，时间按 GIF 计算。两种预览方式任选其一。
+
+Keep the action and creator credits visible. Omit signed URLs, account UI and unrelated personal details. If a preview is unavailable, submit the original link alone. / 保留关键动作和作者署名。不要提交临时签名链接、登录界面或无关个人信息。没有合适的画面时只提交原帖链接，禁止用生成图、示意图或其他项目的素材代替。
 
 For a scripted walkthrough use only `evidence.scripted`, link to the author's explanation, and supply `project` and `environment: [simulation]`. Use `links.demo` for the playable scene. [Example](videos/panda-stack.yaml). Optional `name_zh` localizes the title. Project maintainers can use `image` for a permitted preview hosted on raw.githubusercontent.com.
 

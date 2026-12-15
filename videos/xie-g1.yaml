@@ -10,6 +10,6 @@ description:
 environment: [simulation]
 embodiment: [humanoid]
 tasks: [locomotion, manipulation]
-illustration: assets/demos/g1.svg
+image: https://pbs.twimg.com/amplify_video_thumb/2132712363149418496/img/zymwPF5k5aE9NCTE?format=jpg&name=medium
 evidence:
   demonstrated: https://x.com/Shi_Soul/status/2132712395860762666

@@ -179,11 +179,33 @@ class CatalogTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "image"):
             load(self.root)
 
-    def test_missing_illustration(self):
-        self.project("alpha")
-        self.put("videos/entry.yaml", dict(self.example["video"], project="alpha",
-                 illustration="assets/tasks/missing.svg", evidence={"scripted": "https://example.org/source"}))
-        with self.assertRaisesRegex(ValueError, "missing illustration"):
+    def test_demo_frame_belongs_to_one_record(self):
+        self.put("videos/entry.yaml", dict(self.example["video"], frame={"at": "01:17", "clip": 2}))
+        with self.assertRaisesRegex(ValueError, "missing or linked demo frame"):
+            load(self.root)
+        jpg = self.root / "assets/frames/entry.jpg"
+        jpg.parent.mkdir(parents=True)
+        jpg.write_bytes(b"<svg></svg>")
+        with self.assertRaisesRegex(ValueError, "expected a JPEG"):
+            load(self.root)
+        jpg.write_bytes((ROOT / "assets/frames/panda-stack.jpg").read_bytes())
+        views = outputs(load(self.root))
+        for page in PAGES.values():
+            self.assertIn('src="assets/frames/entry.jpg"', views[page])
+            self.assertIn('title="#2 · 01:17"', views[page])
+
+    def test_generated_illustrations_and_unattributed_previews_rejected(self):
+        for changes in (dict(illustration="assets/demos/voice.svg"), dict(frame={"at": "00:65"}),
+                        dict(frame={"at": "00:06", "source": "preview"}),
+                        dict(image="https://pbs.twimg.com/amplify_video_thumb/1/img/abc?format=jpg&name=medium")):
+            with self.subTest(changes=changes):
+                self.put("videos/entry.yaml", dict(self.example["video"], **changes))
+                with self.assertRaises(ValueError):
+                    load(self.root)
+
+    def test_github_image_requires_same_repository(self):
+        self.project("alpha", image="https://raw.githubusercontent.com/test/beta/main/preview.gif")
+        with self.assertRaisesRegex(ValueError, "linked GitHub repository"):
             load(self.root)
 
     def test_plain_text_and_machine_export(self):

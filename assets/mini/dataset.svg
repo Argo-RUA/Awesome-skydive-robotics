@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="134" height="76" viewBox="0 0 134 76">
-<title>dataset</title>
-<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#6c3257"/><stop offset="1" stop-color="#071430"/></linearGradient></defs>
-<rect width="134" height="76" rx="8" fill="url(#g)"/>
-<circle cx="120" cy="5" r="49" fill="#ffc0ba" opacity=".13"/>
-<g stroke-linecap="round" stroke-linejoin="round"><path stroke="#fff" d="M30 50l37 15 37-15M30 38l37 15 37-15" stroke-width="5" fill="none"/><path d="M30 25 67 10 104 25 67 40Z" fill="white"/></g>
-</svg>
