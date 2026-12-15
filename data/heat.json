@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-15",
-  "updated_at": "2026-12-15T22:10:55+08:00",
+  "as_of": "2026-12-16",
+  "updated_at": "2026-12-16T00:23:39+08:00",
   "observations": {
     "drawer-block": {
       "url": "https://www.xiaohongshu.com/explore/6b210103000000002503bf82",
@@ -119,13 +119,13 @@
     "robo-panda": {
       "url": "https://github.com/vegetabledogzy/robo-panda",
       "published": "2026-12-15",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "stars": 9
     },
     "skydive-robot-use": {
       "url": "https://github.com/MuQY1818/Skydive-Robot-Use",
       "published": "2026-12-15",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "stars": 1
     },
     "tangram-rizon": {
@@ -143,19 +143,19 @@
     "dexjoco": {
       "url": "https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo",
       "published": "2026-12-15",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "stars": 1
     },
     "skydive-in-robotics": {
       "url": "https://github.com/619lyz/skydive-in-robotics",
       "published": "2026-12-15",
-      "checked": "2026-12-15",
-      "stars": 0
+      "checked": "2026-12-16",
+      "stars": 4
     },
     "skydive2robot": {
       "url": "https://github.com/Hooraydaydayup/skydive2robot",
       "published": "2026-12-15",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "stars": 1
     },
     "libero-web": {
@@ -199,6 +199,13 @@
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "likes": 11
+    },
+    "embodied-rua-skydive": {
+      "url": "https://github.com/FBddcz/Embodied-RUA-Skydive",
+      "published": "2026-12-15",
+      "checked": "2026-12-16",
+      "stars": 1
     }
-  }
+  },
+  "last_check": "2026-12-16T00:23:39+08:00"
 }

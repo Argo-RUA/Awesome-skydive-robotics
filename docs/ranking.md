@@ -44,13 +44,13 @@ We currently check X, rednote and GitHub every 30 minutes. Look for original Sky
 
 目前每 30 分钟查找 X、rednote 和 GitHub 的新内容。核对原作者、原链、演示画面和项目关联，跳过转载、猜测和重复演示。按[投稿指南](../CONTRIBUTING.md)收录。新帖可先进入列表，待核对公开互动量后再参加热榜。
 
-For a newly accepted X or rednote recording or trial, set `indexed_at` once, for example `"2026-12-15T18:10:28+08:00"`. Use the Beijing time of first inclusion and match the `added` date. Keep this time unchanged during edits, empty checks and count refreshes. GitHub-only projects do not advance the post clock.
+For a newly accepted X or rednote recording or trial, set `indexed_at` once, for example `"2026-12-15T18:10:28+08:00"`. Use the Beijing time of first inclusion and match the `added` date. Keep this time unchanged during edits, empty checks and count refreshes.
 
 新收录的 X 或 rednote 演示与实验在 YAML 里填写一次 `indexed_at`，采用首次收录的北京时间，与 `added` 同日。空巡检、修订、单独新增 GitHub 项目及热度刷新均不改动新帖时间。
 
-The homepage clock links to the latest post. The image service receives only the language and public inclusion timestamp in the URL. It calculates elapsed hours, minutes and seconds on request. Browsers that animate SVGs advance the clock every second. Reload the README to pick up a newer post or resync after a suspended tab.
+The clock links to the latest post and measures time since the last completed check. After a discovery pass, run `python -m scripts.refresh checked --write` even if no new posts were found. Applying verified counts also updates `last_check` in `data/heat.json`. Regenerate both pages after either operation.
 
-点击首页计时牌可打开最近收录的原帖。图片地址只包含语言与公开收录时间戳。服务在加载时计算已过的时、分、秒，支持 SVG 动画的浏览器会逐秒显示。页面长时间挂起或仓库收录了更新的帖子后，刷新首页即可重新同步。
+计时牌仍链接到最近收录的原帖，显示距上次完成检查的时间。每次搜帖结束后运行 `python -m scripts.refresh checked --write`，没有新帖也执行。写入已核实的热度数据时也会更新 `data/heat.json` 中的 `last_check`。两种操作结束后都要重新生成双语首页。
 
 ## Refresh · 维护
 

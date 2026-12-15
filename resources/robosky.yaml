@@ -1,0 +1,11 @@
+kind: tool
+name: RoboSky
+name_zh: RoboSky 双臂仿真工具
+author: phy17
+url: https://github.com/phy17/RoboSky
+added: 2026-12-16
+description:
+  en: RoboSky gives a vision-language model camera views and keyboard controls for two simulated arms. The author cites Skydive as inspiration. The demos use other models.
+  zh: RoboSky 将仿真双臂的相机画面和夹爪状态显示在屏幕上，让视觉语言模型通过按键控制双臂。作者说明设计受 Skydive 启发，演示使用了其他模型。
+evidence:
+  related: https://github.com/phy17/RoboSky

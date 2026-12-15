@@ -3,10 +3,10 @@ name: Skydive-RUA
 url: https://github.com/VisionChengzhuo/skydive-embodied-harness
 added: 2026-12-15
 description:
-  en: See how a LIBERO controller combines model API calls with 3D object positions from the simulator.
-  zh: 展示如何在 LIBERO 中结合模型 API 和仿真器给出的物体三维位置，规划机械臂动作。
+  en: The v4 streaming report uses RGB-D and SAM3 for perception. The authors report 33 completions in 40 LIBERO episodes with the full system.
+  zh: v4 流式评测改用 RGB-D 和 SAM3 感知场景。作者报告完整系统在 40 次 LIBERO 测试中完成了 33 次。
 environment: [simulation]
 tasks: [manipulation]
 platforms: [mujoco, libero]
 evidence:
-  related: https://github.com/VisionChengzhuo/skydive-embodied-harness#current-benchmark-snapshot-v2-40-tasks-across-all-4-libero-suites
+  related: https://github.com/VisionChengzhuo/skydive-embodied-harness/blob/main/outputs/bench_v4_6_streaming/report.md

@@ -1,0 +1,10 @@
+kind: tool
+name: RoboParty RUA 0.2
+author: Roboparty
+url: https://github.com/Roboparty/skydive-RUA
+added: 2026-12-16
+description:
+  en: Two MuJoCo cameras show a tool pressing red and blue pads in sequence. The public replay uses a local RGB controller. The earlier Skydive integration is outside this release.
+  zh: MuJoCo 的俯视和侧视相机记录了工具依次按下红、蓝按键的过程。公开回放使用本地 RGB 控制器，本版未包含早期的 Skydive 接口。
+evidence:
+  related: https://github.com/Roboparty/skydive-RUA

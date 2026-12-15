@@ -1,0 +1,10 @@
+kind: tool
+name: SkyDive Robot Use Agent Interface
+author: jimmy-h16
+url: https://github.com/jimmy-h16/skydive-robot-use-agent-interface
+added: 2026-12-16
+description:
+  en: A Python adapter builds a browser dashboard for joints, grippers and camera views. The default simulator generates its own feedback and camera frames.
+  zh: Python 适配器为关节、夹爪和相机生成网页控制面板。默认模拟器自行生成反馈和相机画面。
+evidence:
+  related: https://github.com/jimmy-h16/skydive-robot-use-agent-interface

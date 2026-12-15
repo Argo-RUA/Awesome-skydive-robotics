@@ -136,7 +136,7 @@ def merge(items, old, readings, now):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["plan", "github", "x", "apply"])
+    parser.add_argument("mode", choices=["plan", "github", "x", "apply", "checked"])
     parser.add_argument("files", nargs="*")
     parser.add_argument("--write", action="store_true")
     args = parser.parse_args()
@@ -160,8 +160,17 @@ def main():
         counts.update(entries)
     with SNAPSHOT.open(encoding="utf-8") as fp:
         old = read_json(fp)
-    updated = merge(items, old, counts, datetime.now(CN))
-    for name, group in targets(items).items():
+    now = datetime.now(CN).replace(microsecond=0)
+    if args.mode == "checked":
+        if args.files:
+            parser.error("checked takes no count files")
+        updated = old.copy()
+    else:
+        updated = merge(items, old, counts, now).copy()
+    if old.get("last_check") and datetime.fromisoformat(old["last_check"]) > now:
+        raise ValueError("Cannot overwrite a newer check")
+    updated["last_check"] = now.isoformat()
+    for name, group in (targets(items).items() if counts else ()):
         missed = [key for key, url in group.items() if url not in counts]
         print(f"{name}: {len(group)-len(missed)}/{len(group)} verified", *missed)
     if updated == old:
@@ -173,7 +182,7 @@ def main():
             json.dump(updated, fp, indent=2, ensure_ascii=False)
             fp.write("\n")
         os.replace(fp.name, SNAPSHOT)
-    print("Updated" if args.write else "Dry run", updated["updated_at"])
+    print("Updated" if args.write else "Dry run", updated["last_check"])
 
 
 if __name__ == "__main__":

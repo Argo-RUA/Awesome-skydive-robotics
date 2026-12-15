@@ -348,14 +348,14 @@ def failure_list(items, lang):
     return "\n".join(lines)
 
 
-def freshness(items, lang):
-    """Only an original social post with a first-inclusion timestamp moves the badge."""
+def freshness(items, lang, checked=None):
+    """Keep the latest post link independent of the last completed check."""
     last = max((x for x in items if "indexed_at" in x and source(x["url"]) in {"X", "小红书"}
                 and x["kind"] in RUNS | {"video"} and not {"scripted", "related"}.intersection(x["evidence"])),
                key=lambda x: (x["indexed_at"], x["id"]), default=None)
     if not last:
         return ""
-    stamp = datetime.fromisoformat(last["indexed_at"])
+    stamp = datetime.fromisoformat(checked or last["indexed_at"])
     label = "最近更新" if lang == "zh" else "Latest update"
     src = f"{POST_CLOCK}/{lang}/{int(stamp.timestamp())}/elapsed.svg"
     exact = stamp.strftime("%Y-%m-%d %H:%M:%S") + " UTC+8"
@@ -368,7 +368,7 @@ def freshness(items, lang):
     return f'{clock}<br>\n{lead} {post}\n\n'
 
 
-def render(items, lang, as_of):
+def render(items, lang, as_of, checked=None):
     zh = lang == "zh"
     items = with_replications(items)
     ranked = sorted((x for x in items if "rank" in x.get("heat", {})),
@@ -402,7 +402,7 @@ def render(items, lang, as_of):
             sections.append(section)
     template = (ROOT / "templates" / PAGES[lang]).read_text(encoding="utf-8")
     return Template(template).substitute(
-        as_of=as_of, freshness=freshness(items, lang), work_count=count_works(items),
+        as_of=as_of, freshness=freshness(items, lang, checked), work_count=count_works(items),
         board=board, more=more, tasks=task_index(items, lang),
         capabilities=capability_table(items, lang), failures=failure_list(items, lang),
         sections="\n\n".join(sections))
@@ -473,7 +473,7 @@ def outputs(items, snapshot=None):
     if snapshot is None:
         snapshot = json.loads((ROOT / "data/heat.json").read_text(encoding="utf-8"))
     records = rank(items, snapshot)
-    pages = {name: render(records, lang, snapshot["as_of"]) for lang, name in PAGES.items()}
+    pages = {name: render(records, lang, snapshot["as_of"], snapshot.get("last_check")) for lang, name in PAGES.items()}
     pages["docs/projects.md"] = project_guide(records)
     pages["data/resources.json"] = json.dumps(
         [export(x) for x in records], indent=2, ensure_ascii=False, allow_nan=False
