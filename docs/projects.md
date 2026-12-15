@@ -54,3 +54,13 @@ Use the same MuJoCo control panel as Skydive to steer a Panda arm, sort cubes or
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Sort two cubes](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt) / 把橙块放进绿框、蓝块放进黄框。等两块都完全入框，松开并抬起夹爪后停止。
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Open the microwave](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt) / 抓住竖把手，把门拉到接近 90°，再松开并退离。遇阻时根据画面调整手腕，不重置场景。
+
+## skydive2robot
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [skydive2robot](https://github.com/Hooraydaydayup/skydive2robot)
+
+Skydive uses clicks or sustained presses to move two simulated ARX X5 arms in RoboDojo. The console shows a head camera and two wrist views. The recorded attempt did not complete the pickup. / Skydive 通过单击或长按网页按钮控制 RoboDojo 中的 ARX X5 仿真双臂。控制台同步显示头部和双腕视角，作者公开的这次尝试未能完成抓取。
+
+[![skydive2robot](../assets/thumbnails/skydive2robot.jpg)](https://github.com/Hooraydaydayup/skydive2robot)
+
+[Controls / 操作说明](https://github.com/Hooraydaydayup/skydive2robot/blob/main/SKYDIVE_PROMPT_HOLD.txt) · [Preview / 原图](https://github.com/Hooraydaydayup/skydive2robot/blob/main/demo/hold-control.png)

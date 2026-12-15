@@ -1,0 +1,20 @@
+kind: project
+name: skydive2robot
+name_zh: skydive2robot 双臂控制台
+author: Hooraydaydayup
+url: https://github.com/Hooraydaydayup/skydive2robot
+added: 2026-12-15
+description:
+  en: Skydive uses clicks or sustained presses to move two simulated ARX X5 arms in RoboDojo. The console shows a head camera and two wrist views. The recorded attempt did not complete the pickup.
+  zh: Skydive 通过单击或长按网页按钮控制 RoboDojo 中的 ARX X5 仿真双臂。控制台同步显示头部和双腕视角，作者公开的这次尝试未能完成抓取。
+image: https://raw.githubusercontent.com/Hooraydaydayup/skydive2robot/main/demo/hold-control.png
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation, grasping]
+platforms: [robodojo, browser, arx-x5]
+controls: [gui, mouse]
+evidence:
+  instructions: https://github.com/Hooraydaydayup/skydive2robot/blob/main/SKYDIVE_PROMPT_HOLD.txt
+  demonstrated: https://github.com/Hooraydaydayup/skydive2robot/blob/main/demo/fde08fd15042002084321fff6d429459.mp4
+links:
+  preview: https://github.com/Hooraydaydayup/skydive2robot/blob/main/demo/hold-control.png
