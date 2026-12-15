@@ -1,0 +1,19 @@
+kind: project
+name: SkyDive × DexJoCo
+name_zh: DexJoCo 灵巧手控制台
+author: Liang-ZX
+url: https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo
+added: 2026-12-15
+description:
+  en: A browser interface and prompts let Skydive control simulated Allegro hands with a keyboard. The preview shows a scripted peg lift, not a completed insertion by Skydive.
+  zh: 项目提供浏览器控制台和提示词，供 Skydive 通过键盘操控仿真 Allegro 灵巧手。预览展示脚本抬起销钉，尚无 Skydive 完成插销的实测结果。
+image: https://raw.githubusercontent.com/Liang-ZX/SkyDive-RUA-DexJoCo/main/preview.png
+environment: [simulation]
+embodiment: [single-arm, dual-arm]
+tasks: [manipulation, grasping, assembly]
+platforms: [dexjoco, mujoco, browser]
+controls: [keyboard]
+evidence:
+  instructions: https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo/blob/main/Skydive.md
+links:
+  preview: https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo/blob/main/preview.png

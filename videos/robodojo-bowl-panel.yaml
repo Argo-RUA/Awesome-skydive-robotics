@@ -1,0 +1,18 @@
+kind: video
+name: RoboDojo bowl stacking with on-screen controls
+name_zh: RoboDojo 按钮操控双臂叠碗
+author: 穆尧_YaoMarkMu
+url: https://www.xiaohongshu.com/explore/6b2130e6000000000a03d9a3
+added: 2026-12-15
+indexed_at: "2026-12-15T22:03:59+08:00"
+frame: {at: "00:17"}
+description:
+  en: The lab tests Skydive on a three-bowl task with separate controls for each arm. At 01:36 the right gripper is over a bowl. The clip does not establish a completed stack.
+  zh: 实验室用 Skydive 测试三碗堆叠，左右臂各有一组控制按钮。01:36，右侧夹爪位于碗的上方，录像未能确认最终是否叠好。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [stacking, manipulation]
+platforms: [robodojo]
+controls: [gui]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2130e6000000000a03d9a3

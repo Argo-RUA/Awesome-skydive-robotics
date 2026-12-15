@@ -75,6 +75,52 @@
     "zh": "作者称，Skydive 通过浏览器面板控制双臂组装好圣诞礼盒，途中还自行纠正了操作失误。"
   },
   {
+    "kind": "project",
+    "name": "SkyDive × DexJoCo",
+    "name_zh": "DexJoCo 灵巧手控制台",
+    "author": "Liang-ZX",
+    "url": "https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo",
+    "added": "2026-12-15",
+    "description": {
+      "en": "A browser interface and prompts let Skydive control simulated Allegro hands with a keyboard. The preview shows a scripted peg lift, not a completed insertion by Skydive.",
+      "zh": "项目提供浏览器控制台和提示词，供 Skydive 通过键盘操控仿真 Allegro 灵巧手。预览展示脚本抬起销钉，尚无 Skydive 完成插销的实测结果。"
+    },
+    "image": "https://raw.githubusercontent.com/Liang-ZX/SkyDive-RUA-DexJoCo/main/preview.png",
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm",
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "grasping",
+      "assembly"
+    ],
+    "platforms": [
+      "dexjoco",
+      "mujoco",
+      "browser"
+    ],
+    "controls": [
+      "keyboard"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo/blob/main/Skydive.md"
+    },
+    "links": {
+      "preview": "https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo/blob/main/preview.png"
+    },
+    "thumbnail": "assets/thumbnails/dexjoco.jpg",
+    "id": "dexjoco",
+    "source": "projects/dexjoco/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "A browser interface and prompts let Skydive control simulated Allegro hands with a keyboard. The preview shows a scripted peg lift, not a completed insertion by Skydive.",
+    "zh": "项目提供浏览器控制台和提示词，供 Skydive 通过键盘操控仿真 Allegro 灵巧手。预览展示脚本抬起销钉，尚无 Skydive 完成插销的实测结果。"
+  },
+  {
     "kind": "video",
     "name": "Put a block in a drawer and close it",
     "name_zh": "双臂拉开抽屉收积木",
@@ -1122,6 +1168,49 @@
     "category": "research",
     "en": "Compare manipulation policies on 42 simulated and 18 real-world tasks under shared scoring rules.",
     "zh": "提供 42 项仿真任务和 18 项真机任务，方便按统一规则比较不同操作策略。"
+  },
+  {
+    "kind": "video",
+    "name": "RoboDojo bowl stacking with on-screen controls",
+    "name_zh": "RoboDojo 按钮操控双臂叠碗",
+    "author": "穆尧_YaoMarkMu",
+    "url": "https://www.xiaohongshu.com/explore/6b2130e6000000000a03d9a3",
+    "added": "2026-12-15",
+    "indexed_at": "2026-12-15T22:03:59+08:00",
+    "frame": {
+      "at": "00:17"
+    },
+    "description": {
+      "en": "The lab tests Skydive on a three-bowl task with separate controls for each arm. At 01:36 the right gripper is over a bowl. The clip does not establish a completed stack.",
+      "zh": "实验室用 Skydive 测试三碗堆叠，左右臂各有一组控制按钮。01:36，右侧夹爪位于碗的上方，录像未能确认最终是否叠好。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "stacking",
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2130e6000000000a03d9a3"
+    },
+    "image": "assets/frames/robodojo-bowl-panel.jpg",
+    "id": "robodojo-bowl-panel",
+    "source": "videos/robodojo-bowl-panel.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The lab tests Skydive on a three-bowl task with separate controls for each arm. At 01:36 the right gripper is over a bowl. The clip does not establish a completed stack.",
+    "zh": "实验室用 Skydive 测试三碗堆叠，左右臂各有一组控制按钮。01:36，右侧夹爪位于碗的上方，录像未能确认最终是否叠好。"
   },
   {
     "kind": "video",
