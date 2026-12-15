@@ -1,0 +1,26 @@
+kind: video
+name: Galbot G1 handles a glasses case and an apple
+name_zh: 银河通用 G1 尝试依次搬放眼镜盒和苹果
+author: John Cat
+url: https://www.xiaohongshu.com/explore/6b217fe9000000001203b0a3
+added: '2026-12-16'
+indexed_at: '2026-12-16T02:42:33+08:00'
+description:
+  en: The operator identifies the robot as a physical Galbot G1 despite the SIM label. Skydive was asked to put a glasses case on a baking tray, then an apple on a plate. The operator shared the best take and reported repeated missed grasps.
+  zh: 界面标有 SIM，作者称实际使用银河通用 G1 真机。语音任务是先把眼镜盒放上烤盘，再把苹果放进盘子。作者只展示了表现最好的一段，并报告多次抓空。
+tasks:
+- grasping
+- pick-and-place
+controls:
+- gui
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b217fe9000000001203b0a3
+environment:
+- hardware
+embodiment:
+- dual-arm
+- mobile-robot
+supervision: The operator gave camera guidance and manually moved the arm when the gripper jammed. The task was reset between runs without resetting the robot.
+incident:
+  en: The operator reports manually moving the arm after a gripper jam and prompting Skydive to use the other hand’s camera after missed grasps.
+  zh: 作者报告，夹爪卡住后有人手动移动机械臂。多次抓空后，操作者还提示 Skydive 使用另一只手的相机。

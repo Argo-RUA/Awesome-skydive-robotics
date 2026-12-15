@@ -152,6 +152,48 @@
   },
   {
     "kind": "video",
+    "name": "Galbot G1 handles a glasses case and an apple",
+    "name_zh": "银河通用 G1 尝试依次搬放眼镜盒和苹果",
+    "author": "John Cat",
+    "url": "https://www.xiaohongshu.com/explore/6b217fe9000000001203b0a3",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T02:42:33+08:00",
+    "description": {
+      "en": "The operator identifies the robot as a physical Galbot G1 despite the SIM label. Skydive was asked to put a glasses case on a baking tray, then an apple on a plate. The operator shared the best take and reported repeated missed grasps.",
+      "zh": "界面标有 SIM，作者称实际使用银河通用 G1 真机。语音任务是先把眼镜盒放上烤盘，再把苹果放进盘子。作者只展示了表现最好的一段，并报告多次抓空。"
+    },
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b217fe9000000001203b0a3"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm",
+      "mobile-robot"
+    ],
+    "supervision": "The operator gave camera guidance and manually moved the arm when the gripper jammed. The task was reset between runs without resetting the robot.",
+    "incident": {
+      "en": "The operator reports manually moving the arm after a gripper jam and prompting Skydive to use the other hand’s camera after missed grasps.",
+      "zh": "作者报告，夹爪卡住后有人手动移动机械臂。多次抓空后，操作者还提示 Skydive 使用另一只手的相机。"
+    },
+    "id": "galbot-case-apple",
+    "source": "videos/galbot-case-apple.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The operator identifies the robot as a physical Galbot G1 despite the SIM label. Skydive was asked to put a glasses case on a baking tray, then an apple on a plate. The operator shared the best take and reported repeated missed grasps.",
+    "zh": "界面标有 SIM，作者称实际使用银河通用 G1 真机。语音任务是先把眼镜盒放上烤盘，再把苹果放进盘子。作者只展示了表现最好的一段，并报告多次抓空。"
+  },
+  {
+    "kind": "video",
     "name": "Real arm retries after empty grasps",
     "name_zh": "真机夹爪抓空后反复下降重试",
     "author": "汉英小词典",
@@ -295,6 +337,35 @@
     "category": "video",
     "en": "ORIBOT reports that Skydive used multiple camera views, a 3D model and a Cartesian control panel to pick up and stack physical blocks on OpenArmX.",
     "zh": "ORIBOT 团队报告，Skydive 结合多路相机画面和三维模型，通过笛卡尔控制界面操控 OpenArmX 双臂真机，完成方块抓取和堆叠。"
+  },
+  {
+    "kind": "video",
+    "name": "Hold-to-move control before and after a demonstration",
+    "name_zh": "按住移动、松开停止：示教前后的操作对比",
+    "author": "厂长李同学",
+    "url": "https://www.xiaohongshu.com/explore/6b214e23000000001100cd42",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T02:42:33+08:00",
+    "description": {
+      "en": "The operator removed guide lines and numeric step sizes. Skydive had difficulty moving by holding and releasing buttons. The operator reports success on the next attempt after one demonstration.",
+      "zh": "作者去掉辅助线和数值步长，只允许按住按钮移动、松开停止。作者称，Skydive 在没有示范时很难完成操作，看过一次示范后，下一次尝试就成功了。"
+    },
+    "tasks": [
+      "manipulation"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b214e23000000001100cd42"
+    },
+    "id": "relative-motion-teaching",
+    "source": "videos/relative-motion-teaching.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The operator removed guide lines and numeric step sizes. Skydive had difficulty moving by holding and releasing buttons. The operator reports success on the next attempt after one demonstration.",
+    "zh": "作者去掉辅助线和数值步长，只允许按住按钮移动、松开停止。作者称，Skydive 在没有示范时很难完成操作，看过一次示范后，下一次尝试就成功了。"
   },
   {
     "kind": "tool",
