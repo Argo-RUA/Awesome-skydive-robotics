@@ -2,7 +2,7 @@
 import json
 import math
 import re
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -52,6 +52,11 @@ def url_key(value):
         raise ValueError("use a public HTTPS URL without credentials")
     host = parsed.hostname
     path = parsed.path.rstrip("/")
+    if source(value) == "X" and (m := re.fullmatch(r"/(?:[^/]+|i/web)/status/([0-9]+)", path)):
+        return "x.com", 443, "/status/" + m[1], "", ""
+    if source(value) == "小红书" and (m := re.fullmatch(
+            r"/(?:explore|search_result|discovery/item)/([0-9a-f]{24})", path)):
+        return "xiaohongshu.com", 443, "/explore/" + m[1], "", ""
     if host in ("github.com", "www.github.com"):
         host = "github.com"
         pieces = path.split("/")
@@ -77,6 +82,11 @@ def validate(entry):
         url_key(url)
     kind = entry["kind"]
     evidence = set(entry["evidence"])
+    if "indexed_at" in entry:
+        if (kind not in RUNS | {"video"} or source(entry["url"]) not in {"X", "小红书"}
+                or evidence.intersection({"scripted", "related"})
+                or datetime.fromisoformat(entry["indexed_at"]).date().isoformat() != entry["added"]):
+            raise ValueError("indexed_at requires an original social post and its first catalog date")
     if "image" in entry:
         image = urlsplit(entry["image"])
         origin = urlsplit(entry["url"])

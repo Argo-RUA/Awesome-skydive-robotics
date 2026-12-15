@@ -2,7 +2,9 @@
 import html
 import json
 import re
+from datetime import datetime
 from itertools import groupby
+from urllib.parse import quote
 from string import Template
 from .ranking import TOP_N, rank, source
 
@@ -82,8 +84,9 @@ def anchor(url, label):
 
 
 def badge(item, prefix=""):
-    label = item["source_platform"]
-    return (f'<img src="{prefix}assets/labels/{BADGES[label]}.svg" '
+    platform = item["source_platform"]
+    label = "rednote" if platform == "小红书" else platform
+    return (f'<img src="{prefix}assets/labels/{BADGES[platform]}.svg" '
             f'alt="{label}" height="19" align="absmiddle">')
 
 
@@ -325,6 +328,24 @@ def failure_list(items, lang):
     return "\n".join(lines)
 
 
+def freshness(items, lang):
+    """Only an original social post with a first-inclusion timestamp moves the badge."""
+    last = max((x for x in items if "indexed_at" in x and source(x["url"]) in {"X", "小红书"}
+                and x["kind"] in RUNS | {"video"} and not {"scripted", "related"}.intersection(x["evidence"])),
+               key=lambda x: (x["indexed_at"], x["id"]), default=None)
+    if not last:
+        return ""
+    stamp = datetime.fromisoformat(last["indexed_at"])
+    label = "最近收录新帖" if lang == "zh" else "last post added"
+    cadence = "目前每 15 分钟查找新帖" if lang == "zh" else "Currently checking for new posts every 15 min"
+    src = (f"https://img.shields.io/date/{int(stamp.timestamp())}?label={quote(label)}"
+           "&color=168354&cacheSeconds=300")
+    exact = stamp.strftime("%Y-%m-%d %H:%M") + " UTC+8"
+    return (f'<a href="{html.escape(last["url"])}"><img src="{html.escape(src)}" '
+            f'alt="{label} {exact}" title="{exact}" height="20" align="absmiddle"></a> '
+            f'<sub>{cadence}</sub>\n\n')
+
+
 def render(items, lang, as_of):
     zh = lang == "zh"
     items = with_replications(items)
@@ -359,7 +380,8 @@ def render(items, lang, as_of):
             sections.append(section)
     template = (ROOT / "templates" / PAGES[lang]).read_text(encoding="utf-8")
     return Template(template).substitute(
-        as_of=as_of, work_count=count_works(items), board=board, more=more, tasks=task_index(items, lang),
+        as_of=as_of, freshness=freshness(items, lang), work_count=count_works(items),
+        board=board, more=more, tasks=task_index(items, lang),
         capabilities=capability_table(items, lang), failures=failure_list(items, lang),
         sections="\n\n".join(sections))
 

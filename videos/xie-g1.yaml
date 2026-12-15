@@ -4,6 +4,7 @@ name_zh: G1 行走与搬瓶子
 author: Weiji Xie
 url: https://x.com/Shi_Soul/status/2132712395860762666
 added: 2026-12-15
+indexed_at: "2026-12-15T17:04:03+08:00"
 description:
   en: Skydive steers a simulated G1 by keyboard. A locomotion policy handles walking and inverse kinematics controls the hands. The author reports moving a bottle into the green zone after several attempts.
   zh: Skydive 用键盘指挥仿真 G1，行走由运动策略执行，手部由逆运动学控制。作者称，经过几次尝试后，G1 把瓶子移到了绿色区域。

@@ -12,7 +12,7 @@ Drag the gripper in a browser. Try one of 42 instructions with the mouse or hand
 
 [Launch / 在线体验](https://vegetabledogzy.github.io/robo-panda/bench.html) · [Protocol / 评测规则](https://github.com/vegetabledogzy/robo-panda/blob/main/docs/BLIND.md) · [Controls / 操作说明](https://github.com/vegetabledogzy/robo-panda#在-mac-上交给-skydive)
 
-<img src="../assets/labels/red.svg" alt="小红书" height="19" align="absmiddle"> [Stack three colors with two arms](https://www.xiaohongshu.com/explore/6b20b6b1000000001100de51) / 作者参照 RoboDojo 搭建了 MuJoCo 场景。00:35，右臂把蓝块移到红绿两块上方，腕部视角显示对齐情况。
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [Stack three colors with two arms](https://www.xiaohongshu.com/explore/6b20b6b1000000001100de51) / 作者参照 RoboDojo 搭建了 MuJoCo 场景。00:35，右臂把蓝块移到红绿两块上方，腕部视角显示对齐情况。
 
 ### [Scripted walkthroughs / 脚本演示](https://github.com/vegetabledogzy/robo-panda#视频与练习)
 
@@ -30,6 +30,16 @@ These scripted clips demonstrate the tasks. / 以下为脚本回放，不计入 
 <td width="50%" valign="top"><a href="https://vegetabledogzy.github.io/robo-panda/media/tubes.mp4"><img src="../assets/frames/panda-tubes.jpg" width="100%" alt="试管入架" title="预览 00:08" align="absmiddle"></a><br><img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <a href="https://vegetabledogzy.github.io/robo-panda/media/tubes.mp4">Fill the rack / 试管入架</a><br><a href="https://vegetabledogzy.github.io/robo-panda/sim.html?task=tubes">Try it / 试一试 →</a></td>
 </tr>
 </table>
+
+## skydive-in-robotics
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive in Robotics](https://github.com/619lyz/skydive-in-robotics)
+
+Try five MuJoCo tasks in a browser. Compare the main and wrist camera views as you guide a Panda arm with drag handles or buttons. / 浏览器中可选 5 个 MuJoCo 任务。对照主视角和腕部相机，用拖拽或按钮操控 Panda 机械臂，也可以用项目提供的提示词测试 Skydive。
+
+[![Skydive in Robotics](../assets/thumbnails/skydive-in-robotics.jpg)](https://github.com/619lyz/skydive-in-robotics)
+
+[Launch / 在线体验](https://619lyz.github.io/skydive-in-robotics/#sim) · [Controls / 操作说明](https://github.com/619lyz/skydive-in-robotics/blob/main/docs/guide.zh-CN.md) · [Preview / 原图](https://github.com/619lyz/skydive-in-robotics/blob/main/docs/preview.png)
 
 ## skydive-robot-use
 

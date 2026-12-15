@@ -5,7 +5,7 @@
 
 Explore **$work_count Skydive projects and demos** with real and simulated robots.
 
-[简体中文](README.zh-CN.md)　·　[Browse by task](#browse-by-task)　·　[Capabilities](#what-can-skydive-do)　·　[Failures](#failures-and-recoveries)　·　[Try a project](docs/projects.md)　·　[Share a demo](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)
+${freshness}[简体中文](README.zh-CN.md)　·　[Browse by task](#browse-by-task)　·　[Capabilities](#what-can-skydive-do)　·　[Failures](#failures-and-recoveries)　·　[Try a project](docs/projects.md)　·　[Share a demo](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)
 
 </div>
 

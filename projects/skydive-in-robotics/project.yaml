@@ -1,0 +1,19 @@
+kind: project
+name: Skydive in Robotics
+author: 619lyz
+url: https://github.com/619lyz/skydive-in-robotics
+added: 2026-12-15
+description:
+  en: Try five MuJoCo tasks in a browser. Compare the main and wrist camera views as you guide a Panda arm with drag handles or buttons.
+  zh: 浏览器中可选 5 个 MuJoCo 任务。对照主视角和腕部相机，用拖拽或按钮操控 Panda 机械臂，也可以用项目提供的提示词测试 Skydive。
+image: https://raw.githubusercontent.com/619lyz/skydive-in-robotics/main/docs/preview.png
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [manipulation, grasping]
+platforms: [mujoco, browser]
+controls: [mouse, gui]
+evidence:
+  instructions: https://github.com/619lyz/skydive-in-robotics/blob/main/docs/guide.zh-CN.md
+links:
+  demo: https://619lyz.github.io/skydive-in-robotics/#sim
+  preview: https://github.com/619lyz/skydive-in-robotics/blob/main/docs/preview.png

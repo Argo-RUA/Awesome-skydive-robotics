@@ -4,6 +4,7 @@ name_zh: RoboDojo 排数字与传送带抓取
 author: olivervia
 url: https://www.xiaohongshu.com/explore/6b21040d000000000e002a57
 added: 2026-12-15
+indexed_at: "2026-12-15T18:10:28+08:00"
 frame: {at: "02:43"}
 description:
   en: The author reports arranging the digits into the largest number, then missing the matching object on a moving conveyor. The post includes both prompts.

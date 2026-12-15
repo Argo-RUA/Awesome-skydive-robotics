@@ -4,6 +4,7 @@ name_zh: RoboDojo 按键、麻将与拧螺丝
 author: wz7in
 url: https://www.xiaohongshu.com/explore/6b210fed000000000d007b2e
 added: 2026-12-15
+indexed_at: "2026-12-15T18:10:28+08:00"
 frame: {at: "00:14"}
 description:
   en: The author maps keyboard inputs to gripper motion and tests numbered buttons, a mahjong move and screw turning. At 00:14 the wrist view shows a button close up.
