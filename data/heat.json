@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-16",
-  "updated_at": "2026-12-16T00:39:33+08:00",
+  "updated_at": "2026-12-16T00:50:03+08:00",
   "observations": {
     "drawer-block": {
       "url": "https://www.xiaohongshu.com/explore/6b210103000000002503bf82",
@@ -60,7 +60,7 @@
       "url": "https://x.com/runtimesi/status/2132733325467082883",
       "published": "2026-12-15",
       "checked": "2026-12-16",
-      "likes": 86
+      "likes": 88
     },
     "xie-g1": {
       "url": "https://x.com/Shi_Soul/status/2132712395860762666",
@@ -84,7 +84,7 @@
       "url": "https://x.com/nikhilabm/status/2132725993974743377",
       "published": "2026-12-15",
       "checked": "2026-12-16",
-      "likes": 732
+      "likes": 758
     },
     "fr3-docking": {
       "url": "https://www.xiaohongshu.com/explore/6b20b3c3000000002a010c14",
@@ -96,13 +96,13 @@
       "url": "https://x.com/DJiafei/status/2132760093397492181",
       "published": "2026-12-15",
       "checked": "2026-12-16",
-      "likes": 66
+      "likes": 69
     },
     "sonny-block": {
       "url": "https://x.com/joshgruenstein/status/2132690652102037679",
       "published": "2026-12-15",
       "checked": "2026-12-16",
-      "likes": 854
+      "likes": 874
     },
     "panda-color": {
       "url": "https://www.xiaohongshu.com/explore/6b20af66000000000c00c488",
@@ -114,7 +114,7 @@
       "url": "https://x.com/aravindr93/status/2132662449820336511",
       "published": "2026-12-15",
       "checked": "2026-12-16",
-      "likes": 183
+      "likes": 186
     },
     "robo-panda": {
       "url": "https://github.com/vegetabledogzy/robo-panda",
@@ -207,5 +207,5 @@
       "stars": 1
     }
   },
-  "last_check": "2026-12-16T00:39:33+08:00"
+  "last_check": "2026-12-16T00:50:03+08:00"
 }
