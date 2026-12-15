@@ -1,0 +1,22 @@
+kind: video
+name: Real arm retries after empty grasps
+name_zh: 真机夹爪抓空后反复下降重试
+author: 汉英小词典
+url: https://www.xiaohongshu.com/explore/6b2161a00000000013005ff7
+added: '2026-12-16'
+indexed_at: '2026-12-16T01:39:30+08:00'
+description:
+  en: The operator built a web panel with trajectory drawing and end-effector buttons. Skydive aligns the gripper, closes it and lifts to check the grasp, repeating after misses.
+  zh: 作者自建的网页支持画轨迹和点击按钮控制末端。Skydive 对齐目标后下降、闭合夹爪、抬起检查，多次抓空后继续尝试。
+tasks:
+- grasping
+- reaching
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2161a00000000013005ff7
+environment:
+- hardware
+embodiment:
+- single-arm
+controls:
+- gui
+supervision: Not specified in the public post. Shared as an observation only.

@@ -3,10 +3,14 @@ name: Skydive-RUA
 url: https://github.com/VisionChengzhuo/skydive-embodied-harness
 added: 2026-12-15
 description:
-  en: The v4 streaming report uses RGB-D and SAM3 for perception. The authors report 33 completions in 40 LIBERO episodes with the full system.
-  zh: v4 流式评测改用 RGB-D 和 SAM3 感知场景。作者报告完整系统在 40 次 LIBERO 测试中完成了 33 次。
-environment: [simulation]
-tasks: [manipulation]
-platforms: [mujoco, libero]
+  en: The v4 streaming benchmark uses RGB-D and SAM3. The authors report 33 completions in 40 LIBERO episodes with GPT-6.2 Astra.
+  zh: v4 流式评测使用 RGB-D 和 SAM3 感知场景。作者报告，使用 GPT-6.2 Astra 的完整系统在 40 次 LIBERO 测试中完成了 33 次。
+environment:
+- simulation
+tasks:
+- manipulation
+platforms:
+- mujoco
+- libero
 evidence:
-  related: https://github.com/VisionChengzhuo/skydive-embodied-harness/blob/main/outputs/bench_v4_6_streaming/report.md
+  related: https://github.com/VisionChengzhuo/skydive-embodied-harness/blob/main/outputs/benchmark/report.md

@@ -1,23 +1,131 @@
 [
   {
+    "kind": "video",
+    "name": "Real arm retries after empty grasps",
+    "name_zh": "真机夹爪抓空后反复下降重试",
+    "author": "汉英小词典",
+    "url": "https://www.xiaohongshu.com/explore/6b2161a00000000013005ff7",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T01:39:30+08:00",
+    "description": {
+      "en": "The operator built a web panel with trajectory drawing and end-effector buttons. Skydive aligns the gripper, closes it and lifts to check the grasp, repeating after misses.",
+      "zh": "作者自建的网页支持画轨迹和点击按钮控制末端。Skydive 对齐目标后下降、闭合夹爪、抬起检查，多次抓空后继续尝试。"
+    },
+    "tasks": [
+      "grasping",
+      "reaching"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2161a00000000013005ff7"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "Not specified in the public post. Shared as an observation only.",
+    "id": "gripper-retries",
+    "source": "videos/gripper-retries.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The operator built a web panel with trajectory drawing and end-effector buttons. Skydive aligns the gripper, closes it and lifts to check the grasp, repeating after misses.",
+    "zh": "作者自建的网页支持画轨迹和点击按钮控制末端。Skydive 对齐目标后下降、闭合夹爪、抬起检查，多次抓空后继续尝试。"
+  },
+  {
+    "kind": "video",
+    "name": "Drive a mobile base while moving both arms",
+    "name_zh": "轮式双臂在家居环境中边走边操作",
+    "author": "3白",
+    "url": "https://www.xiaohongshu.com/explore/6b215b53000000000401aeea",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T01:39:30+08:00",
+    "description": {
+      "en": "The operator reports coordinating a wheeled base, torso and two arms with Skydive in a home setting. They note network delays and inverse kinematics issues.",
+      "zh": "作者在家居环境中用 Skydive 协调轮式底盘、躯干和双臂，报告了网络延迟和双臂逆运动学问题。"
+    },
+    "tasks": [
+      "locomotion",
+      "manipulation"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b215b53000000000401aeea"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "supervision": "Not specified in the public post. Shared as an observation only.",
+    "id": "mobile-dual-arm",
+    "source": "videos/mobile-dual-arm.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The operator reports coordinating a wheeled base, torso and two arms with Skydive in a home setting. They note network delays and inverse kinematics issues.",
+    "zh": "作者在家居环境中用 Skydive 协调轮式底盘、躯干和双臂，报告了网络延迟和双臂逆运动学问题。"
+  },
+  {
+    "kind": "video",
+    "name": "OpenArmX picks and stacks blocks",
+    "name_zh": "OpenArmX 双臂真机抓取并堆叠方块",
+    "author": "ORIBOT原初智能R＆D",
+    "url": "https://www.xiaohongshu.com/explore/6b21747c000000002a005cc1",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T01:39:30+08:00",
+    "description": {
+      "en": "ORIBOT reports that Skydive used multiple camera views, a 3D model and a Cartesian control panel to pick up and stack physical blocks on OpenArmX.",
+      "zh": "ORIBOT 团队报告，Skydive 结合多路相机画面和三维模型，通过笛卡尔控制界面操控 OpenArmX 双臂真机，完成方块抓取和堆叠。"
+    },
+    "tasks": [
+      "grasping",
+      "stacking"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b21747c000000002a005cc1"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "outcome": "success",
+    "supervision": "Not specified in the public post. Shared as an observation only.",
+    "id": "openarmx-stack",
+    "source": "videos/openarmx-stack.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "ORIBOT reports that Skydive used multiple camera views, a 3D model and a Cartesian control panel to pick up and stack physical blocks on OpenArmX.",
+    "zh": "ORIBOT 团队报告，Skydive 结合多路相机画面和三维模型，通过笛卡尔控制界面操控 OpenArmX 双臂真机，完成方块抓取和堆叠。"
+  },
+  {
     "kind": "tool",
     "name": "RoboParty RUA 0.2",
     "author": "Roboparty",
     "url": "https://github.com/Roboparty/skydive-RUA",
     "added": "2026-12-16",
     "description": {
-      "en": "Two MuJoCo cameras show a tool pressing red and blue pads in sequence. The public replay uses a local RGB controller. The earlier Skydive integration is outside this release.",
-      "zh": "MuJoCo 的俯视和侧视相机记录了工具依次按下红、蓝按键的过程。公开回放使用本地 RGB 控制器，本版未包含早期的 Skydive 接口。"
+      "en": "RoboParty reports one bottle transfer in seven RP1 simulation runs with a grasp routine. The only direct-control run timed out. Prompts differed. The public pad replay uses a local RGB controller.",
+      "zh": "RoboParty 报告，早期 RP1 仿真中，Skydive 调用抓取子程序后，7 次有 1 次把瓶子放入箱中。直接控制仅试 1 次，超时。两组提示不同。公开按键回放使用本地 RGB 控制器。"
     },
     "evidence": {
-      "related": "https://github.com/Roboparty/skydive-RUA"
+      "related": "https://github.com/Roboparty/skydive-RUA#research-context"
     },
     "id": "roboparty-rua",
     "source": "resources/roboparty-rua.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "Two MuJoCo cameras show a tool pressing red and blue pads in sequence. The public replay uses a local RGB controller. The earlier Skydive integration is outside this release.",
-    "zh": "MuJoCo 的俯视和侧视相机记录了工具依次按下红、蓝按键的过程。公开回放使用本地 RGB 控制器，本版未包含早期的 Skydive 接口。"
+    "en": "RoboParty reports one bottle transfer in seven RP1 simulation runs with a grasp routine. The only direct-control run timed out. Prompts differed. The public pad replay uses a local RGB controller.",
+    "zh": "RoboParty 报告，早期 RP1 仿真中，Skydive 调用抓取子程序后，7 次有 1 次把瓶子放入箱中。直接控制仅试 1 次，超时。两组提示不同。公开按键回放使用本地 RGB 控制器。"
   },
   {
     "kind": "tool",
@@ -105,7 +213,7 @@
     "zh": "在 Skydive in Robotics 双相机画面旁加入双指接触热图，也可接入外部触觉图像流。取碗放盘测试使用鼠标操作回放，未调用 Skydive 客户端。"
   },
   {
-    "kind": "tool",
+    "kind": "project",
     "name": "SkyRUA",
     "author": "HexaFuture",
     "url": "https://github.com/HexaFuture/SkyRUA",
@@ -115,14 +223,118 @@
       "zh": "网页并排显示 RoboDojo 相机画面和 Python 编辑器，操作者可编写代码控制双臂。代码执行间隙仿真暂停，便于观察场景。"
     },
     "evidence": {
-      "related": "https://github.com/HexaFuture/SkyRUA"
+      "instructions": "https://github.com/HexaFuture/SkyRUA",
+      "demonstrated": "https://github.com/HexaFuture/SkyRUA/blob/main/docs/skyrua_demo1.mp4"
     },
+    "name_zh": "SkyRUA 双臂编程控制台",
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "pick-and-place"
+    ],
+    "platforms": [
+      "robodojo",
+      "browser"
+    ],
+    "controls": [
+      "gui",
+      "python"
+    ],
+    "links": {
+      "preview": "https://github.com/HexaFuture/SkyRUA/blob/main/docs/skyrua_demo1.webp"
+    },
+    "image": "https://raw.githubusercontent.com/HexaFuture/SkyRUA/main/docs/skyrua_demo1.webp",
     "id": "skyrua",
-    "source": "resources/skyrua.yaml",
+    "source": "projects/skyrua/project.yaml",
     "source_platform": "GitHub",
-    "category": "building",
+    "category": "simulation",
     "en": "A browser shows RoboDojo camera views and a Python editor for controlling two arms. The simulation pauses between commands while the operator inspects the scene.",
     "zh": "网页并排显示 RoboDojo 相机画面和 Python 编辑器，操作者可编写代码控制双臂。代码执行间隙仿真暂停，便于观察场景。"
+  },
+  {
+    "kind": "video",
+    "name": "Run two RoboDojo tasks side by side",
+    "name_zh": "双臂并行挑战揭杯和数字排序",
+    "author": "樱花雪",
+    "url": "https://www.xiaohongshu.com/explore/6b215b36000000000401c17b",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T01:39:30+08:00",
+    "description": {
+      "en": "Skydive writes Python for two simulations on one page. It uncovers blocks in red, green, blue order and arranges digits into the largest number. RoboDojo scores both runs 100.",
+      "zh": "Skydive 在同一网页为两个仿真场景编写 Python，按红、绿、蓝顺序揭杯，并把数字排成最大数。RoboDojo 两项均给出 100 分。"
+    },
+    "tasks": [
+      "manipulation",
+      "pick-and-place"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b215b36000000000401c17b"
+    },
+    "project": "skyrua",
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "platforms": [
+      "robodojo"
+    ],
+    "controls": [
+      "gui",
+      "python"
+    ],
+    "outcome": "success",
+    "links": {
+      "video": "https://github.com/HexaFuture/SkyRUA/blob/main/docs/skyrua_demo1.mp4",
+      "preview": "https://github.com/HexaFuture/SkyRUA/blob/main/docs/skyrua_demo1.webp"
+    },
+    "frame": {
+      "at": "00:12",
+      "source": "preview"
+    },
+    "image": "assets/frames/skyrua-parallel.jpg",
+    "id": "skyrua-parallel",
+    "source": "videos/skyrua-parallel.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "Skydive writes Python for two simulations on one page. It uncovers blocks in red, green, blue order and arranges digits into the largest number. RoboDojo scores both runs 100.",
+    "zh": "Skydive 在同一网页为两个仿真场景编写 Python，按红、绿、蓝顺序揭杯，并把数字排成最大数。RoboDojo 两项均给出 100 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Three cups and a guided apple pickup",
+    "name_zh": "三杯堆叠失败与示教后的苹果入碗",
+    "author": "Sphinx",
+    "url": "https://www.xiaohongshu.com/explore/6b217037000000001b029905",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T01:39:30+08:00",
+    "description": {
+      "en": "Sphinx reports that Skydive could not stack three cups despite multiple views and depth maps. After a person demonstrated alignment and motion, it picked up a repositioned apple and put it in a bowl.",
+      "zh": "作者报告，多视角和深度图仍未帮助 Skydive 叠好三只杯子。人先示范对齐和移动，随后换了苹果的位置，Skydive 抓起苹果，并完成了未示范的放入碗中步骤。"
+    },
+    "tasks": [
+      "stacking",
+      "pick-and-place"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2170a6000000000c00c257"
+    },
+    "controls": [
+      "gui"
+    ],
+    "id": "sphinx-cups-apple",
+    "source": "videos/sphinx-cups-apple.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Sphinx reports that Skydive could not stack three cups despite multiple views and depth maps. After a person demonstrated alignment and motion, it picked up a repositioned apple and put it in a bowl.",
+    "zh": "作者报告，多视角和深度图仍未帮助 Skydive 叠好三只杯子。人先示范对齐和移动，随后换了苹果的位置，Skydive 抓起苹果，并完成了未示范的放入碗中步骤。"
   },
   {
     "kind": "guide",
@@ -2172,8 +2384,8 @@
     "url": "https://github.com/VisionChengzhuo/skydive-embodied-harness",
     "added": "2026-12-15",
     "description": {
-      "en": "The v4 streaming report uses RGB-D and SAM3 for perception. The authors report 33 completions in 40 LIBERO episodes with the full system.",
-      "zh": "v4 流式评测改用 RGB-D 和 SAM3 感知场景。作者报告完整系统在 40 次 LIBERO 测试中完成了 33 次。"
+      "en": "The v4 streaming benchmark uses RGB-D and SAM3. The authors report 33 completions in 40 LIBERO episodes with GPT-6.2 Astra.",
+      "zh": "v4 流式评测使用 RGB-D 和 SAM3 感知场景。作者报告，使用 GPT-6.2 Astra 的完整系统在 40 次 LIBERO 测试中完成了 33 次。"
     },
     "environment": [
       "simulation"
@@ -2186,14 +2398,14 @@
       "libero"
     ],
     "evidence": {
-      "related": "https://github.com/VisionChengzhuo/skydive-embodied-harness/blob/main/outputs/bench_v4_6_streaming/report.md"
+      "related": "https://github.com/VisionChengzhuo/skydive-embodied-harness/blob/main/outputs/benchmark/report.md"
     },
     "id": "skydive-rua",
     "source": "resources/skydive-rua.yaml",
     "source_platform": "GitHub",
     "category": "research",
-    "en": "The v4 streaming report uses RGB-D and SAM3 for perception. The authors report 33 completions in 40 LIBERO episodes with the full system.",
-    "zh": "v4 流式评测改用 RGB-D 和 SAM3 感知场景。作者报告完整系统在 40 次 LIBERO 测试中完成了 33 次。"
+    "en": "The v4 streaming benchmark uses RGB-D and SAM3. The authors report 33 completions in 40 LIBERO episodes with GPT-6.2 Astra.",
+    "zh": "v4 流式评测使用 RGB-D 和 SAM3 感知场景。作者报告，使用 GPT-6.2 Astra 的完整系统在 40 次 LIBERO 测试中完成了 33 次。"
   },
   {
     "kind": "guide",

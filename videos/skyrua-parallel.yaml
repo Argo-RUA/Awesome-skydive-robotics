@@ -1,0 +1,32 @@
+kind: video
+name: Run two RoboDojo tasks side by side
+name_zh: 双臂并行挑战揭杯和数字排序
+author: 樱花雪
+url: https://www.xiaohongshu.com/explore/6b215b36000000000401c17b
+added: '2026-12-16'
+indexed_at: '2026-12-16T01:39:30+08:00'
+description:
+  en: Skydive writes Python for two simulations on one page. It uncovers blocks in red, green, blue order and arranges digits into the largest number. RoboDojo scores both runs 100.
+  zh: Skydive 在同一网页为两个仿真场景编写 Python，按红、绿、蓝顺序揭杯，并把数字排成最大数。RoboDojo 两项均给出 100 分。
+tasks:
+- manipulation
+- pick-and-place
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b215b36000000000401c17b
+project: skyrua
+environment:
+- simulation
+embodiment:
+- dual-arm
+platforms:
+- robodojo
+controls:
+- gui
+- python
+outcome: success
+links:
+  video: https://github.com/HexaFuture/SkyRUA/blob/main/docs/skyrua_demo1.mp4
+  preview: https://github.com/HexaFuture/SkyRUA/blob/main/docs/skyrua_demo1.webp
+frame:
+  at: 00:12
+  source: preview

@@ -1,0 +1,23 @@
+kind: video
+name: OpenArmX picks and stacks blocks
+name_zh: OpenArmX 双臂真机抓取并堆叠方块
+author: ORIBOT原初智能R＆D
+url: https://www.xiaohongshu.com/explore/6b21747c000000002a005cc1
+added: '2026-12-16'
+indexed_at: '2026-12-16T01:39:30+08:00'
+description:
+  en: ORIBOT reports that Skydive used multiple camera views, a 3D model and a Cartesian control panel to pick up and stack physical blocks on OpenArmX.
+  zh: ORIBOT 团队报告，Skydive 结合多路相机画面和三维模型，通过笛卡尔控制界面操控 OpenArmX 双臂真机，完成方块抓取和堆叠。
+tasks:
+- grasping
+- stacking
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b21747c000000002a005cc1
+environment:
+- hardware
+embodiment:
+- dual-arm
+controls:
+- gui
+outcome: success
+supervision: Not specified in the public post. Shared as an observation only.

@@ -1,0 +1,20 @@
+kind: video
+name: Drive a mobile base while moving both arms
+name_zh: 轮式双臂在家居环境中边走边操作
+author: 3白
+url: https://www.xiaohongshu.com/explore/6b215b53000000000401aeea
+added: '2026-12-16'
+indexed_at: '2026-12-16T01:39:30+08:00'
+description:
+  en: The operator reports coordinating a wheeled base, torso and two arms with Skydive in a home setting. They note network delays and inverse kinematics issues.
+  zh: 作者在家居环境中用 Skydive 协调轮式底盘、躯干和双臂，报告了网络延迟和双臂逆运动学问题。
+tasks:
+- locomotion
+- manipulation
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b215b53000000000401aeea
+environment:
+- hardware
+embodiment:
+- dual-arm
+supervision: Not specified in the public post. Shared as an observation only.

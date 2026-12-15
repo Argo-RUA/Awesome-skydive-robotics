@@ -12,6 +12,18 @@ This extension of Skydive in Robotics adds fingertip contact maps and external t
 
 [Controls / 操作说明](https://github.com/gulucaptain/skydive-GUI/blob/main/docs/guide.zh-CN.md) · [Preview / 原图](https://github.com/gulucaptain/skydive-GUI/blob/main/docs/preview.png)
 
+## skyrua
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [SkyRUA](https://github.com/HexaFuture/SkyRUA)
+
+A browser shows RoboDojo camera views and a Python editor for controlling two arms. The simulation pauses between commands while the operator inspects the scene. / 网页并排显示 RoboDojo 相机画面和 Python 编辑器，操作者可编写代码控制双臂。代码执行间隙仿真暂停，便于观察场景。
+
+[![SkyRUA](https://raw.githubusercontent.com/HexaFuture/SkyRUA/main/docs/skyrua_demo1.webp)](https://github.com/HexaFuture/SkyRUA)
+
+[Controls / 操作说明](https://github.com/HexaFuture/SkyRUA) · [Preview / 原图](https://github.com/HexaFuture/SkyRUA/blob/main/docs/skyrua_demo1.webp)
+
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [Run two RoboDojo tasks side by side](https://www.xiaohongshu.com/explore/6b215b36000000000401c17b) / Skydive 在同一网页为两个仿真场景编写 Python，按红、绿、蓝顺序揭杯，并把数字排成最大数。RoboDojo 两项均给出 100 分。
+
 ## dexjoco
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [SkyDive × DexJoCo](https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo)

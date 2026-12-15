@@ -4,7 +4,7 @@ author: Roboparty
 url: https://github.com/Roboparty/skydive-RUA
 added: 2026-12-16
 description:
-  en: Two MuJoCo cameras show a tool pressing red and blue pads in sequence. The public replay uses a local RGB controller. The earlier Skydive integration is outside this release.
-  zh: MuJoCo 的俯视和侧视相机记录了工具依次按下红、蓝按键的过程。公开回放使用本地 RGB 控制器，本版未包含早期的 Skydive 接口。
+  en: RoboParty reports one bottle transfer in seven RP1 simulation runs with a grasp routine. The only direct-control run timed out. Prompts differed. The public pad replay uses a local RGB controller.
+  zh: RoboParty 报告，早期 RP1 仿真中，Skydive 调用抓取子程序后，7 次有 1 次把瓶子放入箱中。直接控制仅试 1 次，超时。两组提示不同。公开按键回放使用本地 RGB 控制器。
 evidence:
-  related: https://github.com/Roboparty/skydive-RUA
+  related: https://github.com/Roboparty/skydive-RUA#research-context

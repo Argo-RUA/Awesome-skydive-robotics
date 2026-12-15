@@ -1,0 +1,17 @@
+kind: video
+name: Three cups and a guided apple pickup
+name_zh: 三杯堆叠失败与示教后的苹果入碗
+author: Sphinx
+url: https://www.xiaohongshu.com/explore/6b217037000000001b029905
+added: '2026-12-16'
+indexed_at: '2026-12-16T01:39:30+08:00'
+description:
+  en: Sphinx reports that Skydive could not stack three cups despite multiple views and depth maps. After a person demonstrated alignment and motion, it picked up a repositioned apple and put it in a bowl.
+  zh: 作者报告，多视角和深度图仍未帮助 Skydive 叠好三只杯子。人先示范对齐和移动，随后换了苹果的位置，Skydive 抓起苹果，并完成了未示范的放入碗中步骤。
+tasks:
+- stacking
+- pick-and-place
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2170a6000000000c00c257
+controls:
+- gui
