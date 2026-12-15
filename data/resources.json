@@ -66,6 +66,42 @@
   },
   {
     "kind": "video",
+    "name": "Adjusting the ARX right gripper with three camera views",
+    "name_zh": "三路相机下调节 ARX 右臂夹爪",
+    "author": "Cyrus",
+    "url": "https://www.xiaohongshu.com/explore/6b219a910000000028010b5c",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T04:06:01+08:00",
+    "description": {
+      "en": "In this Skydive hardware test, Cyrus shows the overhead and wrist views side by side. With ARX-R selected in Robot Pilot, the operator interface shows the gripper closing and reopening above the worktable.",
+      "zh": "Cyrus 的 Skydive 真机录屏同时展示了俯视和双腕相机画面。Robot Pilot 面板选中 ARX 右臂后，桌面上方的夹爪先收拢再张开。"
+    },
+    "tasks": [
+      "manipulation"
+    ],
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b219a910000000028010b5c"
+    },
+    "supervision": "The author does not specify the level of human supervision.",
+    "id": "cyrus-arx-gripper",
+    "source": "videos/cyrus-arx-gripper.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "In this Skydive hardware test, Cyrus shows the overhead and wrist views side by side. With ARX-R selected in Robot Pilot, the operator interface shows the gripper closing and reopening above the worktable.",
+    "zh": "Cyrus 的 Skydive 真机录屏同时展示了俯视和双腕相机画面。Robot Pilot 面板选中 ARX 右臂后，桌面上方的夹爪先收拢再张开。"
+  },
+  {
+    "kind": "video",
     "name": "DexJoCo hand reaches for a tablet keypad",
     "name_zh": "DexJoCo 灵巧手点击虚拟平板数字键",
     "author": "梁志烜 Zhixuan Liang",
