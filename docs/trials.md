@@ -60,7 +60,8 @@ trial:
 
 ## Interpreting a trial · 如何解读
 
-- Use `success`, `failure`, `timeout`, `interrupted` or `unknown`. Failure entries accept only `failure`, `timeout` and `interrupted`. / 失败案例限失败、超时或中断。结果未确定的尝试可以记为实验。
+- Use `success`, `partial`, `failure`, `timeout`, `interrupted` or `unknown`. Reserve `partial` for a confirmed subset of goals at the end of the run. Failure entries accept only `failure`, `timeout` and `interrupted`. / 尝试结束时明确完成了部分目标才填 `partial`。失败案例限失败、超时或中断。结局不明的尝试填 `unknown`，放在实验目录。
+- For an independent test of a catalog entry, set top-level `replication_of` to its video or project ID. Point `evidence.reproduced` to the new report. Only `trial.outcome: success` earns a blue replication label. Other attempts keep their own outcome. / 复测已有演示或项目时，在顶层用 `replication_of` 填原条目 ID，在 `evidence.reproduced` 中填独立报告链接。只有成功的复测才显示蓝色复现标签，其他复测按实际结果展示。
 - Record one environment per file. Include `supervision` for hardware. In `trial`, `version`, `task`, `outcome`, `interventions` and `observation` are required. `seconds` measures wall time. Put a prompt URL in `trial.prompt` if public. / 每条记录只对应一种环境。真机需说明监督方式。保留版本、任务、结果、干预次数和观察记录。用时按实际经过时间计算，可附公开提示词链接。
 - Keep the first attempt even when a retry works. Put action units, simulation time, full scoring data and raw counts in the linked report. A drag may contain many pointer updates. / 重试成功后仍应保留首试结果。动作统计口径、仿真时间、原始分数与总次数写进链接中的报告。一次拖动可能包含许多指针更新。
 - Link an existing supervised hardware report only. These instructions cover reporting and simulation. / 真机条目请引用已有的受监督实验，本文只涉及记录方式与仿真。

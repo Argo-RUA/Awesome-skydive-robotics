@@ -43,8 +43,18 @@ body:
         - Scored evaluation / 量化评测
         - Scripted task walkthrough / 脚本演示
         - Background only / 仅背景资料
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Reported outcome for a demo / 演示中的任务结果
+      description: Choose unknown if only an intermediate step is visible. / 只能看到中间步骤时，请选结果未知。
+      options:
+        - Unknown / 结果未知
+        - Author reports success / 作者报告成功
+        - Partially completed / 部分完成
+        - Failure / 失败
   - type: textarea
     id: sources
     attributes:
       label: Evidence and credits / 证据与署名
-      description: Link the relevant section or timestamp. For hardware, describe supervision. Remove private data. / 可以附章节或时间戳。真机请说明监督方式，移除隐私信息。
+      description: Include the source or timestamp for the outcome and any corrections. For hardware, describe supervision. Remove private data. / 请附结果和纠错过程的原文或时间戳。真机请说明监督方式，移除隐私信息。

@@ -5,8 +5,9 @@ author: Runtime
 url: https://x.com/runtimesi/status/2132733325467082883
 added: 2026-12-15
 description:
-  en: Runtime asks a physical arm to finish an elephant drawing and compares the stroke with other controllers.
-  zh: Runtime 让真机补画象鼻，并对比不同控制方法画出的线条。
+  en: Runtime reports that the arm took 106 seconds to draw the trunk. The post compares strokes from several controllers.
+  zh: 据 Runtime 记录，机械臂用 106 秒补画了象鼻。原帖还对比了不同控制方法画出的线条。
+outcome: success
 environment: [hardware]
 embodiment: [single-arm]
 tasks: [drawing]

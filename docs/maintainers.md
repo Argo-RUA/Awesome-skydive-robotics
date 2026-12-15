@@ -2,6 +2,7 @@
 
 ## Review
 
+- Verify the final outcome separately from the observed action. For `replication_of`, compare the task, environment and success criterion with the original and check that an independent operator published the linked report. / 区分过程动作和最终结果。审核 `replication_of` 时，请对照原任务、环境与成功标准，并确认复测报告来自独立操作者。
 - Compare every preview against the original recording, repository or linked GIF. Check timestamps and attribution before merging. Leave the title linked if no usable preview exists. / 逐条对照原片、项目仓库或作者 GIF，确认画面、时间和来源一致。缺图时保留标题和原帖链接，禁止用生成图补位。
 - Check the primary source, actual operator, inputs, task, environment and evidence. Inspect any switch between `simulation` and `hardware`. A schema cannot verify a video or distinguish a scripted replay from Skydive. / 核对一手来源、操作者、输入、任务、环境和证据。特别关注仿真与真机的切换，人工判断演示是否属于脚本回放。
 - Keep adjacent robotics work under `related`. Do not turn an operator's self-report into independent verification. Retain failures, interventions, resets and missing measurements. / 相邻研究使用背景标签。作者自述不能直接标为第三方复现。完整保留失败、介入、重置和缺失数据。

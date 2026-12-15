@@ -5,11 +5,20 @@ author: Nikhil Abraham
 url: https://x.com/nikhilabm/status/2132725993974743377
 added: 2026-12-15
 description:
-  en: Two arms work on a Christmas box through a browser control panel. The author describes a mid-task correction.
-  zh: 通过浏览器控制双臂组装圣诞礼盒，作者还记录了操作中的纠错。
+  en: The author reports that Skydive assembled a Christmas box by clicking controls in a browser, correcting a mistake along the way.
+  zh: 作者称，Skydive 通过浏览器面板控制双臂组装好圣诞礼盒，途中还自行纠正了操作失误。
+outcome: success
+capability:
+  topic: bimanual
+  observation:
+    en: The author reports completing the box on a dual-arm setup.
+    zh: 作者报告在双臂平台上完成了礼盒组装。
+incident:
+  en: The author reports that Skydive noticed and corrected a mistake during assembly. The box was finished.
+  zh: 作者称，Skydive 在装配中发现并纠正了失误，最后完成了礼盒。
 environment: [hardware]
 embodiment: [dual-arm]
-tasks: [assembly]
+tasks: [assembly, long-horizon]
 supervision: Not specified in the public post. Shared as an observation only.
 image: https://pbs.twimg.com/amplify_video_thumb/2132725800466280448/img/_cQFP7l9UsDveGau?format=jpg&name=medium
 evidence:

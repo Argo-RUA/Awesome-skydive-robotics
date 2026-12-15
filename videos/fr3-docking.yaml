@@ -8,6 +8,11 @@ added: 2026-12-15
 description:
   en: Around 8:51 the FR3 grips the orange cylinder beside the teal target. The wrist view shows the gap to the center.
   zh: 约 08:51，FR3 夹着橙色圆柱移向青色圆环。右上角的腕部视角能看出两者还差多少距离。
+capability:
+  topic: alignment
+  observation:
+    en: At 08:51 the wrist camera shows the offset between the cylinder and the target ring.
+    zh: 08:51 的腕部视角能看到圆柱与目标环中心的偏差。
 environment: [simulation]
 embodiment: [single-arm]
 tasks: [pick-and-place]

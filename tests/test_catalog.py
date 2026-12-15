@@ -121,6 +121,36 @@ class CatalogTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "outcome"):
             load(self.root)
 
+    def test_replication_needs_a_valid_original_and_independent_evidence(self):
+        trial = dict(self.example["experiment"], replication_of="demo")
+        self.put("experiments/replication.yaml", trial)
+        with self.assertRaisesRegex(ValueError, "replication target"):
+            load(self.root)
+        original = self.example["video"]
+        self.put("videos/demo.yaml", original)
+        views = outputs(load(self.root))
+        self.assertIn(f'href="{trial["url"]}">🔵 社区已复现', views["README.zh-CN.md"])
+        trial["evidence"]["reproduced"] = original["url"]
+        self.put("experiments/replication.yaml", trial)
+        with self.assertRaisesRegex(ValueError, "independent evidence"):
+            load(self.root)
+
+    def test_partial_is_a_valid_trial_but_not_a_failure(self):
+        trial = self.example["experiment"]
+        trial["trial"]["outcome"] = "partial"
+        self.put("experiments/run.yaml", trial)
+        self.assertIn("🟡 部分完成", outputs(load(self.root))["README.zh-CN.md"])
+        failure = self.example["failure"]
+        failure["trial"]["outcome"] = "partial"
+        self.put("failures/partial.yaml", failure)
+        with self.assertRaisesRegex(ValueError, "a failure needs outcome"):
+            load(self.root)
+        (self.root / "failures/partial.yaml").unlink()
+        trial["outcome"] = "success"
+        self.put("experiments/run.yaml", trial)
+        with self.assertRaisesRegex(ValueError, "trial.outcome"):
+            load(self.root)
+
     def test_no_trial_without_observation_or_evidence(self):
         item = self.example["experiment"]
         item["evidence"] = {"instructions": item["url"]}

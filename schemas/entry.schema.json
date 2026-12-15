@@ -13,6 +13,15 @@
       "maxLength": 400,
       "pattern": "^\\S([^\\r\\n]*\\S)?$"
     },
+    "translation": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "en": {"$ref": "#/$defs/line"},
+        "zh": {"$ref": "#/$defs/line"}
+      }
+    },
     "url": {
       "type": "string",
       "maxLength": 2048,
@@ -73,17 +82,27 @@
       "format": "date"
     },
     "description": {
+      "$ref": "#/$defs/translation"
+    },
+    "outcome": {
+      "enum": ["success", "partial", "failure", "unknown"]
+    },
+    "replication_of": {
+      "$ref": "#/$defs/slug"
+    },
+    "capability": {
       "type": "object",
       "additionalProperties": false,
+      "required": ["topic", "observation"],
       "properties": {
-        "en": {
-          "$ref": "#/$defs/line"
+        "topic": {
+          "enum": ["retargeting", "alignment", "long-horizon", "bimanual", "hardware"]
         },
-        "zh": {
-          "$ref": "#/$defs/line"
-        }
-      },
-      "minProperties": 1
+        "observation": {"$ref": "#/$defs/translation"}
+      }
+    },
+    "incident": {
+      "$ref": "#/$defs/translation"
     },
     "project": {
       "$ref": "#/$defs/slug"
@@ -176,7 +195,7 @@
           "$ref": "#/$defs/line"
         },
         "outcome": {
-          "enum": ["success", "failure", "timeout", "interrupted", "unknown"]
+          "enum": ["success", "partial", "failure", "timeout", "interrupted", "unknown"]
         },
         "interventions": {
           "type": "integer",

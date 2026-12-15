@@ -31,7 +31,8 @@ def check_links(rendered):
             if parts.fragment:
                 page = docs.get(target.relative_to(ROOT).as_posix())
                 if page is not None:
-                    ids = {h.lower().replace(" ", "-") for h in re.findall(r"^#+ (.+)$", page, re.M)}
+                    ids = {h.rstrip("?？").lower().replace(" ", "-")
+                           for h in re.findall(r"^#+ (.+)$", page, re.M)}
                     if parts.fragment not in ids:
                         raise ValueError(f"{name}: missing heading {url}")
     for diagram in (ROOT / "assets").rglob("*.svg"):

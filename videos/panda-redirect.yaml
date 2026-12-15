@@ -8,6 +8,14 @@ added: 2026-12-15
 description:
   en: Around 1:17, the operator asks for yellow instead of red while building a five-block tower. Most of the footage runs at 2× speed.
   zh: 约 1 分 17 秒时，操作者在搭五层积木塔的途中要求把红块换成黄块。多数片段为两倍速。
+capability:
+  topic: retargeting
+  observation:
+    en: At 01:17 the operator asks for yellow. The author reports that Skydive adapts mid-task.
+    zh: 01:17 操作者临时要求换成黄块，作者称 Skydive 随即调整了操作。
+incident:
+  en: The author points out a slow-connection warning around 00:58. Its effect on the tower is unclear.
+  zh: 作者指出，约 00:58 出现了网络连接缓慢的提示。它对搭塔结果的影响尚不明确。
 environment: [simulation]
 embodiment: [single-arm]
 tasks: [sorting, stacking]

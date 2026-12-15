@@ -8,6 +8,11 @@ added: 2026-12-15
 description:
   en: A voice request starts a real-time pick-and-place attempt using a multi-camera interface.
   zh: 从一句语音指令开始，通过多相机界面控制夹爪，把积木移向纸盒。
+capability:
+  topic: hardware
+  observation:
+    en: After a voice request, a real gripper moves a block toward a carton using a multi-camera interface.
+    zh: 操作者下达语音指令后，真机夹爪在多相机界面中把积木移向纸盒。
 environment: [hardware]
 embodiment: [dual-arm]
 tasks: [pick-and-place]

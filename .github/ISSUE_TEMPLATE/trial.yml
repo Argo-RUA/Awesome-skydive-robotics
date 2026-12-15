@@ -31,12 +31,18 @@ body:
       label: Outcome / 结果
       options:
         - Success / 成功
+        - Partially completed / 部分完成
         - Failure / 失败
         - Timeout / 超时
         - Interrupted / 中断
         - Unknown / 未确定
     validations:
       required: true
+  - type: input
+    id: replication
+    attributes:
+      label: Original demo or project for an independent run / 独立复测对应的原演示或项目
+      description: Link the original separately from your report above. / 请提供原帖链接，与上面的复测报告分开。
   - type: textarea
     id: report
     attributes:

@@ -6,6 +6,7 @@ from string import Template
 from .ranking import TOP_N, rank
 
 from .catalog import ROOT, RUNS
+from .discovery import CAPABILITIES, FAILURES, outcome, task_groups, with_replications
 
 PAGES = {"en": "README.md", "zh": "README.zh-CN.md"}
 SECTIONS = {
@@ -24,9 +25,14 @@ BADGES = {"X": "x", "小红书": "red", "GitHub": "github", "Others": "others"}
 ENV = {"simulation": ("Simulation", "仿真"), "hardware": ("Hardware", "真机")}
 RESULTS = {
     "success": ("Success", "成功"), "failure": ("Failure", "失败"),
+    "partial": ("Partially completed", "部分完成"),
     "timeout": ("Timeout", "超时"), "interrupted": ("Interrupted", "中断"),
-    "unknown": ("Unknown", "未确定"),
+    "unknown": ("Outcome unknown", "结果未知"),
 }
+STATUS = {"success": "🟢", "partial": "🟡", "failure": "🔴", "unknown": "⚪",
+          "timeout": "🔴", "interrupted": "🔴"}
+BODY = {"single-arm": ("Single arm", "单臂"), "dual-arm": ("Dual arm", "双臂"),
+        "humanoid": ("Humanoid", "人形")}
 
 
 def plain(text):
@@ -34,12 +40,15 @@ def plain(text):
     return re.sub(r"([\\|\[\]*_~\x60])", r"\\\1", html.escape(text, quote=False))
 
 
-def localized_description(item, lang):
-    texts = item["description"]
+def localized(texts, lang):
     if lang in texts:
         return texts[lang]
     other = "zh" if lang == "en" else "en"
     return f"({other.upper()}) {texts[other]}"
+
+
+def localized_description(item, lang):
+    return localized(item["description"], lang)
 
 
 def description(item, lang):
@@ -99,6 +108,47 @@ def thumb(item, lang, compact=False, prefix="", *, align="absmiddle"):
             f'<img src="{src}" width="{width}" alt="{name}"{hint} align="{align}"></a>{separator}')
 
 
+def result_label(item, lang):
+    zh = lang == "zh"
+    result = outcome(item)
+    if not result:
+        return ""
+    label = RESULTS[result][zh]
+    evidence = item["evidence"]
+    if result == "success" and "demonstrated" in evidence and "reproduced" not in evidence:
+        label = "作者报告成功" if zh else "Author reports success"
+    return f"{STATUS[result]} {label}"
+
+
+def replication_links(item, lang):
+    """A failed independent attempt is evidence, but does not confirm success."""
+    zh = lang == "zh"
+    attempts = item.get("replications", [])
+    if item["kind"] in RUNS and "reproduced" in item["evidence"]:
+        attempts = [item]
+    links = []
+    for report in attempts:
+        if outcome(report) == "success":
+            label = "🔵 社区已复现" if zh else "🔵 Independently reproduced"
+        else:
+            label = "独立复测" if zh else "Independent run"
+            if report is not item:
+                label += " · " + result_label(report, lang)
+        links.append(anchor(report["evidence"]["reproduced"], label))
+    return links
+
+
+def demo_details(item, lang):
+    zh = lang == "zh"
+    body = [BODY[b][zh] for b in item.get("embodiment", []) if b in BODY]
+    labels = body + [result_label(item, lang)]
+    if item["kind"] == "project":
+        labels.append("项目" if zh else "Project")
+    if reports := replication_links(item, lang):
+        labels.append(folded_links(reports, lang, 1))
+    return " · ".join(label for label in labels if label)
+
+
 def card(item, lang):
     zh = lang == "zh"
     heat = item["heat"]
@@ -111,8 +161,10 @@ def card(item, lang):
     action = anchor(item["url"], name)
     caption = html.escape(localized_description(item, lang))
     meta = " · ".join(v for v in [env, author, f"{unit} {heat['count']:,}"] if v)
+    details = demo_details(item, lang)
+    status = f'<br>{details}' if details else ""
     return (f'<b>#{place:02d}　{action}</b>　🔥 {score:.1f}'
-            f'<br>{badge(item)}　{meta}<br>{caption}')
+            f'<br>{badge(item)}　{meta}{status}<br>{caption}')
 
 
 def leaderboard(top, lang):
@@ -139,8 +191,12 @@ def compact_row(item, lang, projects):
     prefix = f"#{place:02d} " if place else ""
     label = title(item, lang)
     if item["kind"] in RUNS:
-        label = RESULTS[item["trial"]["outcome"]][zh] + " · " + label
+        label = result_label(item, lang) + " · " + label
     details = [ENV[e][zh] for e in item.get("environment", [])]
+    if item["kind"] in RUNS:
+        details.extend(replication_links(item, lang))
+    elif item["kind"] in {"project", "video"} and (info := demo_details(item, lang)):
+        details.append(info)
     if item["kind"] == "project":
         details.append(anchor(f"docs/projects.md#{item['id']}", "操作指南" if zh else "How to run"))
     elif item.get("project") in projects:
@@ -164,14 +220,82 @@ def reference_row(item, lang):
             f'  {description(item, lang)}')
 
 
+def folded_links(links, lang, limit=2):
+    visible = " · ".join(links[:limit])
+    if len(links) <= limit:
+        return visible
+    count = len(links) - limit
+    more = f"另有 {count} 条" if lang == "zh" else f"{count} more"
+    return visible + f'<details><summary>{more}</summary>' + "<br>".join(links[limit:]) + "</details>"
+
+
+def task_index(items, lang):
+    zh = lang == "zh"
+    headings = ("任务", "看点", "项目与原帖") if zh else ("Task", "What to look for", "Original sources")
+    rows = ["<table>", f'<tr><th width="20%">{headings[0]}</th><th width="38%">{headings[1]}</th>'
+                       f'<th width="42%">{headings[2]}</th></tr>']
+    for names, prompts, group in task_groups(items):
+        links = [anchor(x["url"], title(x, lang)) for x in group]
+        rows.append(f'<tr><td><b>{names[zh]}</b> · {len(links)}</td><td>{prompts[zh]}</td>'
+                    f'<td>{folded_links(links, lang)}</td></tr>')
+    return "\n".join([*rows, "</table>"]) if len(rows) > 2 else ""
+
+
+def capability_table(items, lang):
+    zh = lang == "zh"
+    headings = ("能力", "原帖与观察", "还需验证") if zh else (
+        "Capability", "What the source shows", "Open question")
+    rows = ["<table>", f'<tr><th width="{15 if zh else 20}%">{headings[0]}</th>'
+                       f'<th width="46%">{headings[1]}</th><th>{headings[2]}</th></tr>']
+    for topic, (names, questions) in CAPABILITIES.items():
+        observations = []
+        for item in items:
+            if item.get("capability", {}).get("topic") != topic:
+                continue
+            name = anchor(item["url"], title(item, lang))
+            note = html.escape(localized(item["capability"]["observation"], lang))
+            details = [name]
+            if outcome(item) in FAILURES or item["kind"] in RUNS:
+                details.append(result_label(item, lang))
+            if reports := replication_links(item, lang):
+                details.append(folded_links(reports, lang, 1))
+            observations.append(" · ".join(details) + "<br>" + note)
+        if observations:
+            rows.append(f'<tr><td><b>{names[zh]}</b></td><td>{folded_links(observations, lang, 1)}</td>'
+                        f'<td>{questions[zh]}</td></tr>')
+    return "\n".join([*rows, "</table>"]) if len(rows) > 2 else ""
+
+
+def failure_list(items, lang):
+    zh = lang == "zh"
+    failed, incidents = [], []
+    for item in items:
+        if outcome(item) in FAILURES:
+            failed.append(f'{result_label(item, lang)} · {link(item, lang)} — {description(item, lang)}')
+        elif "incident" in item:
+            note = plain(localized(item["incident"], lang))
+            incidents.append(f'{link(item, lang)} — {note}')
+    lines = []
+    if failed:
+        lines.extend(f"- {line}" for line in failed)
+    else:
+        lines.append("暂未收录明确失败、超时或中断的记录。" if zh else
+                     "No confirmed failures, timeouts or interrupted runs have been submitted yet.")
+    if incidents:
+        lines.append("\n**过程中出现的问题**\n" if zh else "\n**Issues during a run**\n")
+        lines.extend(f"- {line}" for line in incidents)
+    return "\n".join(lines)
+
+
 def render(items, lang, as_of):
     zh = lang == "zh"
+    items = with_replications(items)
     ranked = sorted((x for x in items if "rank" in x.get("heat", {})),
                     key=lambda x: x["heat"]["rank"])
     top = ranked[:TOP_N]
     board = leaderboard(top, lang)
     # Only one large card per work. Additional evidence remains discoverable.
-    sections = []
+    sections, more = [], ""
     direct = [x for x in items if x not in top and not {"scripted", "related"}.intersection(x["evidence"])]
     direct.sort(key=lambda x: x.get("heat", {}).get("rank", float("inf")))
     pool = direct + [x for x in items if "related" in x["evidence"]]
@@ -190,9 +314,16 @@ def render(items, lang, as_of):
             body = "\n".join(["<table>", *rows, "</table>"])
         else:
             body = "\n\n".join(reference_row(x, lang) for x in records)
-        sections.append("## " + names[zh] + "\n\n" + body)
+        section = "## " + names[zh] + "\n\n" + body
+        if "video" in kinds:
+            more = section + "\n\n"
+        else:
+            sections.append(section)
     template = (ROOT / "templates" / PAGES[lang]).read_text(encoding="utf-8")
-    return Template(template).substitute(as_of=as_of, board=board, sections="\n\n".join(sections))
+    return Template(template).substitute(
+        as_of=as_of, board=board, more=more, tasks=task_index(items, lang),
+        capabilities=capability_table(items, lang), failures=failure_list(items, lang),
+        sections="\n\n".join(sections))
 
 
 def project_guide(items):
@@ -249,6 +380,8 @@ def export(item):
     else:
         category = kind
     entry["category"] = category
+    if kind == "video" and outcome(item) is not None:
+        entry["outcome"] = outcome(item)
     for lang in PAGES:
         entry[lang] = item["description"].get(lang) or next(iter(item["description"].values()))
     return entry

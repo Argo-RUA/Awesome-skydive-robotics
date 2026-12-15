@@ -5,7 +5,7 @@
 
 See how people use Skydive to control real and simulated robots.
 
-[简体中文](README.zh-CN.md)　·　[Try a project](docs/projects.md)　·　[Share a demo](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)　·　[Report a failure](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=trial.yml)
+[简体中文](README.zh-CN.md)　·　[Browse by task](#browse-by-task)　·　[Capabilities](#what-can-skydive-do)　·　[Failures](#failures-and-recoveries)　·　[Try a project](docs/projects.md)　·　[Share a demo](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)
 
 </div>
 
@@ -16,6 +16,33 @@ Open the original demo by clicking its preview or title.　♥ Likes　★ Stars
 $board
 
 <sub>Previews come from the linked demos and repositories. Scores reflect recent community interest. Some posts require sign-in.</sub>
+
+${more}## Browse by task
+
+A project can appear in several categories. Each row shows the two highest-ranked examples first. Titles link to the original sources.
+
+$tasks
+
+## What can Skydive do?
+
+Times refer to the original recordings. Each observation describes one attempt. A single clip cannot establish a success rate.
+
+$capabilities
+
+<details>
+<summary>How to read outcomes and replication reports</summary>
+
+🟢 Author reports success · 🟡 Partially completed · 🔴 Failure, timeout or interruption · ⚪ Outcome unknown
+
+If the footage only shows an intermediate step, the final outcome stays unknown. 🔵 Independently reproduced links to a successful community run. [Record an independent attempt](docs/trials.md)
+
+</details>
+
+## Failures and recoveries
+
+$failures
+
+[Report a failure or replication](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=trial.yml) · [See examples](docs/trials.md)
 
 $sections
 

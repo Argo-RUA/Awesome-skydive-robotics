@@ -26,8 +26,20 @@
     "url": "https://x.com/nikhilabm/status/2132725993974743377",
     "added": "2026-12-15",
     "description": {
-      "en": "Two arms work on a Christmas box through a browser control panel. The author describes a mid-task correction.",
-      "zh": "通过浏览器控制双臂组装圣诞礼盒，作者还记录了操作中的纠错。"
+      "en": "The author reports that Skydive assembled a Christmas box by clicking controls in a browser, correcting a mistake along the way.",
+      "zh": "作者称，Skydive 通过浏览器面板控制双臂组装好圣诞礼盒，途中还自行纠正了操作失误。"
+    },
+    "outcome": "success",
+    "capability": {
+      "topic": "bimanual",
+      "observation": {
+        "en": "The author reports completing the box on a dual-arm setup.",
+        "zh": "作者报告在双臂平台上完成了礼盒组装。"
+      }
+    },
+    "incident": {
+      "en": "The author reports that Skydive noticed and corrected a mistake during assembly. The box was finished.",
+      "zh": "作者称，Skydive 在装配中发现并纠正了失误，最后完成了礼盒。"
     },
     "environment": [
       "hardware"
@@ -36,7 +48,8 @@
       "dual-arm"
     ],
     "tasks": [
-      "assembly"
+      "assembly",
+      "long-horizon"
     ],
     "supervision": "Not specified in the public post. Shared as an observation only.",
     "image": "https://pbs.twimg.com/amplify_video_thumb/2132725800466280448/img/_cQFP7l9UsDveGau?format=jpg&name=medium",
@@ -57,8 +70,8 @@
       "rank": 3
     },
     "category": "video",
-    "en": "Two arms work on a Christmas box through a browser control panel. The author describes a mid-task correction.",
-    "zh": "通过浏览器控制双臂组装圣诞礼盒，作者还记录了操作中的纠错。"
+    "en": "The author reports that Skydive assembled a Christmas box by clicking controls in a browser, correcting a mistake along the way.",
+    "zh": "作者称，Skydive 通过浏览器面板控制双臂组装好圣诞礼盒，途中还自行纠正了操作失误。"
   },
   {
     "kind": "video",
@@ -73,6 +86,13 @@
     "description": {
       "en": "Around 8:51 the FR3 grips the orange cylinder beside the teal target. The wrist view shows the gap to the center.",
       "zh": "约 08:51，FR3 夹着橙色圆柱移向青色圆环。右上角的腕部视角能看出两者还差多少距离。"
+    },
+    "capability": {
+      "topic": "alignment",
+      "observation": {
+        "en": "At 08:51 the wrist camera shows the offset between the cylinder and the target ring.",
+        "zh": "08:51 的腕部视角能看到圆柱与目标环中心的偏差。"
+      }
     },
     "environment": [
       "simulation"
@@ -101,6 +121,7 @@
       "rank": 7
     },
     "category": "video",
+    "outcome": "unknown",
     "en": "Around 8:51 the FR3 grips the orange cylinder beside the teal target. The wrist view shows the gap to the center.",
     "zh": "约 08:51，FR3 夹着橙色圆柱移向青色圆环。右上角的腕部视角能看出两者还差多少距离。"
   },
@@ -242,6 +263,7 @@
       "rank": 4
     },
     "category": "video",
+    "outcome": "unknown",
     "en": "At 0:15 the Panda lifts the blue cube. Compare the wide view with the wrist camera to see how the fingers line up.",
     "zh": "约 00:15，Panda 夹起蓝色方块。左侧全景显示移动方向，右侧腕部相机能看清夹爪如何对齐。"
   },
@@ -332,6 +354,17 @@
       "en": "Around 1:17, the operator asks for yellow instead of red while building a five-block tower. Most of the footage runs at 2× speed.",
       "zh": "约 1 分 17 秒时，操作者在搭五层积木塔的途中要求把红块换成黄块。多数片段为两倍速。"
     },
+    "capability": {
+      "topic": "retargeting",
+      "observation": {
+        "en": "At 01:17 the operator asks for yellow. The author reports that Skydive adapts mid-task.",
+        "zh": "01:17 操作者临时要求换成黄块，作者称 Skydive 随即调整了操作。"
+      }
+    },
+    "incident": {
+      "en": "The author points out a slow-connection warning around 00:58. Its effect on the tower is unclear.",
+      "zh": "作者指出，约 00:58 出现了网络连接缓慢的提示。它对搭塔结果的影响尚不明确。"
+    },
     "environment": [
       "simulation"
     ],
@@ -359,6 +392,7 @@
       "rank": 5
     },
     "category": "video",
+    "outcome": "unknown",
     "en": "Around 1:17, the operator asks for yellow instead of red while building a five-block tower. Most of the footage runs at 2× speed.",
     "zh": "约 1 分 17 秒时，操作者在搭五层积木塔的途中要求把红块换成黄块。多数片段为两倍速。"
   },
@@ -606,6 +640,7 @@
       "rank": 10
     },
     "category": "video",
+    "outcome": "unknown",
     "en": "At 0:31 the right gripper closes on the light block. The head and wrist cameras show the same attempt from three angles.",
     "zh": "约 00:31，右爪正夹住浅色方块。自制面板同时展示头部和双腕视角，记录三种材质方块的堆叠尝试。"
   },
@@ -642,9 +677,10 @@
     "url": "https://x.com/runtimesi/status/2132733325467082883",
     "added": "2026-12-15",
     "description": {
-      "en": "Runtime asks a physical arm to finish an elephant drawing and compares the stroke with other controllers.",
-      "zh": "Runtime 让真机补画象鼻，并对比不同控制方法画出的线条。"
+      "en": "Runtime reports that the arm took 106 seconds to draw the trunk. The post compares strokes from several controllers.",
+      "zh": "据 Runtime 记录，机械臂用 106 秒补画了象鼻。原帖还对比了不同控制方法画出的线条。"
     },
+    "outcome": "success",
     "environment": [
       "hardware"
     ],
@@ -672,8 +708,8 @@
       "rank": 6
     },
     "category": "video",
-    "en": "Runtime asks a physical arm to finish an elephant drawing and compares the stroke with other controllers.",
-    "zh": "Runtime 让真机补画象鼻，并对比不同控制方法画出的线条。"
+    "en": "Runtime reports that the arm took 106 seconds to draw the trunk. The post compares strokes from several controllers.",
+    "zh": "据 Runtime 记录，机械臂用 106 秒补画了象鼻。原帖还对比了不同控制方法画出的线条。"
   },
   {
     "kind": "video",
@@ -689,6 +725,13 @@
       "en": "At 0:15 the gripper carries a RAM module toward slot B2. The checklist on the right shows which assembly steps remain.",
       "zh": "约 00:15，夹爪提起内存条，对准主板上的 B2 插槽。右侧清单同步显示装配进度。"
     },
+    "capability": {
+      "topic": "long-horizon",
+      "observation": {
+        "en": "At 00:15 the arm moves RAM toward B2. The panel shows 3 of 17 checks and a menu of preset skills.",
+        "zh": "00:15 机械臂把内存条移向 B2，清单显示 3/17，面板提供预设技能。"
+      }
+    },
     "environment": [
       "simulation"
     ],
@@ -696,7 +739,8 @@
       "single-arm"
     ],
     "tasks": [
-      "assembly"
+      "assembly",
+      "long-horizon"
     ],
     "evidence": {
       "demonstrated": "https://www.xiaohongshu.com/explore/6b20c01f000000001203d729"
@@ -716,6 +760,7 @@
       "rank": 2
     },
     "category": "video",
+    "outcome": "unknown",
     "en": "At 0:15 the gripper carries a RAM module toward slot B2. The checklist on the right shows which assembly steps remain.",
     "zh": "约 00:15，夹爪提起内存条，对准主板上的 B2 插槽。右侧清单同步显示装配进度。"
   },
@@ -832,6 +877,13 @@
       "en": "A voice request starts a real-time pick-and-place attempt using a multi-camera interface.",
       "zh": "从一句语音指令开始，通过多相机界面控制夹爪，把积木移向纸盒。"
     },
+    "capability": {
+      "topic": "hardware",
+      "observation": {
+        "en": "After a voice request, a real gripper moves a block toward a carton using a multi-camera interface.",
+        "zh": "操作者下达语音指令后，真机夹爪在多相机界面中把积木移向纸盒。"
+      }
+    },
     "environment": [
       "hardware"
     ],
@@ -859,6 +911,7 @@
       "rank": 1
     },
     "category": "video",
+    "outcome": "unknown",
     "en": "A voice request starts a real-time pick-and-place attempt using a multi-camera interface.",
     "zh": "从一句语音指令开始，通过多相机界面控制夹爪，把积木移向纸盒。"
   },
@@ -906,7 +959,7 @@
     ],
     "tasks": [
       "locomotion",
-      "manipulation"
+      "reaching"
     ],
     "image": "https://pbs.twimg.com/amplify_video_thumb/2132712363149418496/img/zymwPF5k5aE9NCTE?format=jpg&name=medium",
     "evidence": {
@@ -926,6 +979,7 @@
       "rank": 9
     },
     "category": "video",
+    "outcome": "unknown",
     "en": "Keyboard inputs steer a simulated G1. A locomotion policy handles walking and inverse kinematics controls its hands.",
     "zh": "Skydive 用键盘指挥 G1，行走由运动策略执行，手部由逆运动学控制。"
   },
@@ -967,6 +1021,7 @@
       "rank": 12
     },
     "category": "video",
+    "outcome": "unknown",
     "en": "Watch a simulated pair of arms pack a brick, then a ball. Four camera views show each move alongside the joint controls.",
     "zh": "从俯视、侧视和双腕相机观察仿真双臂，看看如何用关节滑杆先装入积木，再装入小球。"
   }

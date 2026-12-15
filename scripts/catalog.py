@@ -111,6 +111,13 @@ def validate(entry):
             raise ValueError("a project cannot be a child of another project")
     if kind == "video" and not evidence.intersection({"demonstrated", "reproduced", "benchmarked", "scripted"}):
         raise ValueError("a video needs demo or run evidence")
+    if "outcome" in entry and (kind != "video" or "scripted" in evidence):
+        raise ValueError("outcome is for recorded demos only, use trial.outcome for trials")
+    if {"capability", "incident"}.intersection(entry) and (
+            kind not in RUNS | {"video"} or "scripted" in evidence):
+        raise ValueError("a capability or incident needs a recording or trial")
+    if "replication_of" in entry and (kind not in RUNS or "reproduced" not in evidence):
+        raise ValueError("replication_of requires an independent trial with reproduced evidence")
     if kind in RUNS:
         require(entry, ["environment", "controls", "trial"])
         if len(entry["environment"]) != 1:
@@ -201,6 +208,14 @@ def load(root=ROOT):
             except (ValueError, yaml.YAMLError, OSError, RecursionError, OverflowError) as exc:
                 errors.append(f"{rel}: {exc}")
     for item in entries.values():
+        if "replication_of" in item:
+            original = entries.get(item["replication_of"])
+            if not original or original["kind"] not in {"video", "project"} or "scripted" in original["evidence"]:
+                errors.append(f"{item['source']}: unknown or invalid replication target {item['replication_of']}")
+            elif not set(item["environment"]) <= set(original.get("environment", item["environment"])):
+                errors.append(f"{item['source']}: replication environment differs from original")
+            elif url_key(item["evidence"]["reproduced"]) == url_key(original["url"]):
+                errors.append(f"{item['source']}: independent evidence must differ from the original source")
         if "project" in item:
             parent = entries.get(item["project"])
             if not parent or parent["kind"] != "project":

@@ -8,8 +8,13 @@ added: 2026-12-15
 description:
   en: At 0:15 the gripper carries a RAM module toward slot B2. The checklist on the right shows which assembly steps remain.
   zh: 约 00:15，夹爪提起内存条，对准主板上的 B2 插槽。右侧清单同步显示装配进度。
+capability:
+  topic: long-horizon
+  observation:
+    en: At 00:15 the arm moves RAM toward B2. The panel shows 3 of 17 checks and a menu of preset skills.
+    zh: 00:15 机械臂把内存条移向 B2，清单显示 3/17，面板提供预设技能。
 environment: [simulation]
 embodiment: [single-arm]
-tasks: [assembly]
+tasks: [assembly, long-horizon]
 evidence:
   demonstrated: https://www.xiaohongshu.com/explore/6b20c01f000000001203d729

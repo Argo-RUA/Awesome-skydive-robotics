@@ -35,6 +35,18 @@ Link to the original post on GitHub, X, Xiaohongshu or the creator's site. Inclu
 
 请提供 GitHub、X、小红书或作者网站的原帖链接，注明作者和视频中的操作。不需要把视频上传到仓库。Skydive 实测进入首页，脚本演示收录在项目指南。
 
+### Outcomes and observations · 结果与观察
+
+For a recorded demo, use `outcome` only when the source establishes the final result. Choose `success`, `partial` or `failure` and cite the source in `evidence`. A mid-task clip defaults to `unknown`. A correction or a warning can go in `incident` without changing the final result. Scripted walkthroughs have no result label.
+
+演示视频的 `outcome` 依据原帖中的最终结果填写，成功用 `success`，部分完成用 `partial`，失败用 `failure`。在 `evidence` 中附来源。只有中间片段时留空，默认标为 `unknown`。可用 `incident` 记录纠错或异常，单独描述它与最终结果的关系。脚本回放不标结果。
+
+To contribute a capability observation, use `capability.topic` with one of `retargeting`, `alignment`, `long-horizon`, `bimanual` or `hardware`. Describe the action and time in `capability.observation`. Both `observation` and `incident` accept `en`, `zh` or both. See [a change of goal](videos/panda-redirect.yaml) and [a recovered error](videos/christmas-box.yaml).
+
+能力观察用 `capability.topic` 选择实时改指令、空间对位、长程规划、双臂协作或真机泛化，在 `capability.observation` 中描述能核对的动作和时间。`observation` 和 `incident` 均支持 `zh` 和 `en`。参考[临时换目标](videos/panda-redirect.yaml)和[中途纠错](videos/christmas-box.yaml)。
+
+Use [the trial format](docs/trials.md) to report a replication, including failed attempts. / 独立复测请按[实验记录格式](docs/trials.md)投稿，失败的尝试也欢迎。
+
 ### Demo previews · 演示预览
 
 Use the creator’s actual demo. An `image` can reference the original GitHub repository’s screenshot or GIF, or an X video poster. For a permitted still from the linked recording, save a JPEG of up to 512 KiB at `assets/frames/<entry-id>.jpg` and set `frame: {at: "00:15"}`. Use `clip: 2` for the second clip of a post. For a frame from a preview GIF, add `source: preview` inside `frame` and provide `links.preview`. The time refers to that GIF. Choose one preview method per entry.
@@ -87,6 +99,10 @@ Each project needs `environment`, `embodiment`, `tasks` and `controls`. Add `pla
 | tasks | `[manipulation, navigation, locomotion, long-horizon, data-collection]` |
 | platforms | `[mujoco, isaac-sim, genesis, ros2, browser]` |
 | controls | `[keyboard, mouse, gui, teleoperation]` |
+
+The task index uses `tasks`, `embodiment` and `kind`. A demo may match several groups. Use `dual-arm` for a two-arm platform, `humanoid` for a humanoid, `locomotion` for walking and `long-horizon` for a sequence of dependent steps. [Grouping rules](scripts/discovery.py)
+
+任务索引按 `tasks`、`embodiment` 和 `kind` 自动归类。同一条目可归入多个任务。双臂平台和人形机器人分别用 `dual-arm` 和 `humanoid` 标明形态，行走和多步骤长程任务分别用 `locomotion` 和 `long-horizon` 标明任务。[查看分组规则](scripts/discovery.py)
 
 Except for environment, tags can be extended with lowercase words and hyphens. For Skydive work involving hardware add `supervision` and describe human oversight. A maintainer checks the underlying evidence before accepting a claim. / 除环境外，标签可以用小写字母、数字和连字符扩展。涉及 Skydive 真机操作的记录请用 `supervision` 说明人工监督情况，维护者会审核证据。
 

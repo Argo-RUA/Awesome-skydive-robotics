@@ -9,7 +9,7 @@ description:
   zh: Skydive 用键盘指挥 G1，行走由运动策略执行，手部由逆运动学控制。
 environment: [simulation]
 embodiment: [humanoid]
-tasks: [locomotion, manipulation]
+tasks: [locomotion, reaching]
 image: https://pbs.twimg.com/amplify_video_thumb/2132712363149418496/img/zymwPF5k5aE9NCTE?format=jpg&name=medium
 evidence:
   demonstrated: https://x.com/Shi_Soul/status/2132712395860762666
