@@ -12,6 +12,8 @@ Drag the gripper in a browser. Try one of 42 instructions with the mouse or hand
 
 [Launch / 在线体验](https://vegetabledogzy.github.io/robo-panda/bench.html) · [Protocol / 评测规则](https://github.com/vegetabledogzy/robo-panda/blob/main/docs/BLIND.md) · [Controls / 操作说明](https://github.com/vegetabledogzy/robo-panda#在-mac-上交给-skydive)
 
+<img src="../assets/labels/red.svg" alt="小红书" height="19" align="absmiddle"> [Stack three colors with two arms](https://www.xiaohongshu.com/explore/6b20b6b1000000001100de51) / 作者参照 RoboDojo 搭建了 MuJoCo 场景。00:35，右臂把蓝块移到红绿两块上方，腕部视角显示对齐情况。
+
 ### [Scripted walkthroughs / 脚本演示](https://github.com/vegetabledogzy/robo-panda#视频与练习)
 
 These scripted clips demonstrate the tasks. / 以下为脚本回放，不计入 Skydive 实测。

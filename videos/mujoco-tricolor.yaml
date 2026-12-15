@@ -1,0 +1,18 @@
+kind: video
+name: Stack three colors with two arms
+name_zh: MuJoCo 双臂三色堆叠
+author: 柠
+url: https://www.xiaohongshu.com/explore/6b20b6b1000000001100de51
+added: 2026-12-15
+frame: {at: "00:35"}
+description:
+  en: In a MuJoCo scene inspired by RoboDojo, the right arm brings the blue cube over the red and green pair. Wrist views show the remaining offset.
+  zh: 作者参照 RoboDojo 搭建了 MuJoCo 场景。00:35，右臂把蓝块移到红绿两块上方，腕部视角显示对齐情况。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [stacking, manipulation]
+project: robo-panda
+platforms: [mujoco]
+controls: [gui]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b20b6b1000000001100de51

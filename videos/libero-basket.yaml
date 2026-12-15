@@ -1,0 +1,20 @@
+kind: video
+name: Move butter into a basket in LIBERO
+name_zh: LIBERO 黄油入篮练习
+author: 魂小人
+url: https://www.xiaohongshu.com/explore/6b20f6f1000000001b02a686
+added: 2026-12-15
+frame: {at: "00:34"}
+description:
+  en: The arm carries a butter packet toward a basket. The practice run allows 500 steps, and the display shows it passing the original 280-step limit.
+  zh: 夹爪把黄油移向篮子。练习模式允许 500 步，视频后段已超过原任务的 280 步上限。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [pick-and-place]
+platforms: [libero]
+controls: [gui]
+incident:
+  en: At 00:45 the panel says the original 280-step budget was exceeded. The clip continues in practice mode.
+  zh: 00:45，面板显示已经超出原任务的 280 步限制，随后继续在练习模式下操作。
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b20f6f1000000001b02a686

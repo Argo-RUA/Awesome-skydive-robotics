@@ -1,0 +1,21 @@
+kind: video
+name: Arrange digits and match a moving object
+name_zh: RoboDojo 排数字与传送带抓取
+author: olivervia
+url: https://www.xiaohongshu.com/explore/6b21040d000000000e002a57
+added: 2026-12-15
+frame: {at: "02:43"}
+description:
+  en: The author reports arranging the digits into the largest number, then missing the matching object on a moving conveyor. The post includes both prompts.
+  zh: 作者用两条提示词分别测试数字排列和传送带抓取。最大数排列成功，移动中的匹配物体没抓到。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation, sorting, grasping]
+outcome: partial
+platforms: [robodojo]
+controls: [gui]
+incident:
+  en: The author reports that the conveyor grasp failed at real-time simulation speed. The digit arrangement in the same post succeeded.
+  zh: 作者报告，在与现实时间同步的仿真中，机械臂没能抓住传送带上的目标。同帖中的数字排列任务成功。
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b21040d000000000e002a57

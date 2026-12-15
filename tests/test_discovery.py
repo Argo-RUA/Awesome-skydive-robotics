@@ -148,6 +148,15 @@ class DiscoveryTests(unittest.TestCase):
         self.assertIn("🔴 Timeout", failure_list(items, "en"))
         self.assertNotIn("example.org/partial", failure_list(items, "en"))
 
+    def test_mixed_tasks_keep_the_reported_issue_without_failing_the_whole_post(self):
+        example = demo("two-tasks", outcome="partial",
+                       incident={"en": "Sorted the digits but missed the moving object."})
+        section = failure_list([example], "en")
+        self.assertIn("🟡 Partially completed", section)
+        self.assertIn("missed the moving object", section)
+        self.assertNotIn("No confirmed failures", section)
+        self.assertNotIn("🔴", section)
+
     def test_topics_match_schema_and_reject_invalid_claims(self):
         topics = SCHEMA["properties"]["capability"]["properties"]["topic"]["enum"]
         self.assertEqual(set(topics), set(CAPABILITIES))

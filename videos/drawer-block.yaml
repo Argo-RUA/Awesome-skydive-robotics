@@ -1,0 +1,23 @@
+kind: video
+name: Put a block in a drawer and close it
+name_zh: 双臂拉开抽屉收积木
+author: Zheng Geng
+url: https://www.xiaohongshu.com/explore/6b210103000000002503bf82
+added: 2026-12-15
+frame: {at: "01:10"}
+description:
+  en: At 01:10 one arm has opened the drawer while the other holds a red cube. The author reports putting the cube inside and closing the drawer.
+  zh: 01:10，一只夹爪拉开抽屉，另一只夹着红块。作者报告随后把方块放入并关上抽屉。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation, pick-and-place, door-opening, long-horizon]
+outcome: success
+platforms: [aloha, browser]
+controls: [gui]
+capability:
+  topic: bimanual
+  observation:
+    en: At 01:10 one gripper holds the block while the other pulls the handle. The interface shows a main camera and two wrist views.
+    zh: 01:10，一臂拉抽屉，一臂夹住红块，主相机和两个腕部相机同时显示动作。
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b210103000000002503bf82

@@ -1,0 +1,16 @@
+kind: video
+name: Load a cabinet in RoboTwin
+name_zh: RoboTwin 开柜收纳
+author: 实名上网
+url: https://www.xiaohongshu.com/explore/6b21044e000000002a0101fe
+added: 2026-12-15
+frame: {at: "00:14"}
+description:
+  en: Watch the lower drawer slide open as the other gripper approaches a tabletop object. The recording combines a wide view with a head camera.
+  zh: 下层抽屉拉开时，另一只夹爪靠近桌面上的物体。画面并排展示外部全景和头部视角。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation, pick-and-place, long-horizon]
+platforms: [robotwin]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b21044e000000002a0101fe

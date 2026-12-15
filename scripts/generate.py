@@ -293,16 +293,19 @@ def capability_table(items, lang):
 
 def failure_list(items, lang):
     zh = lang == "zh"
-    failed, incidents = [], []
+    failed, partial, incidents = [], [], []
     for item in items:
         if outcome(item) in FAILURES:
             failed.append(f'{result_label(item, lang)} · {link(item, lang)} — {description(item, lang)}')
         elif "incident" in item:
             note = plain(localized(item["incident"], lang))
-            incidents.append(f'{link(item, lang)} — {note}')
+            if outcome(item) == "partial":
+                partial.append(f'{result_label(item, lang)} · {link(item, lang)} — {note}')
+            else:
+                incidents.append(f'{link(item, lang)} — {note}')
     lines = []
-    if failed:
-        lines.extend(f"- {line}" for line in failed)
+    if failed or partial:
+        lines.extend(f"- {line}" for line in failed + partial)
     else:
         lines.append("暂未收录明确失败、超时或中断的记录。" if zh else
                      "No confirmed failures, timeouts or interrupted runs have been submitted yet.")

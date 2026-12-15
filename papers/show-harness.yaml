@@ -1,0 +1,13 @@
+kind: paper
+name: "Show-Harness: Just a VLM Agent Can Play Robots"
+url: https://arxiv.org/abs/2609.10522
+added: 2026-12-15
+description:
+  en: Show-Harness translates a shared set of actions into commands for different robots. Its GUMI interface provides background for comparing GUI-based robot control with Skydive.
+  zh: Show-Harness 将通用动作转换成不同机器人的控制指令。配套的 GUMI 图形界面可用来对比不同智能体如何通过界面操控机器人。
+tasks: [manipulation]
+links:
+  code: https://github.com/showlab/Show-Harness
+  demo: https://showlab.github.io/Show-Harness/
+evidence:
+  related: https://arxiv.org/abs/2609.10522

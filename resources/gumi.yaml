@@ -1,0 +1,15 @@
+kind: tool
+name: GUMI
+url: https://github.com/showlab/Show-Harness/blob/main/gumi/README.md
+added: 2026-12-15
+description:
+  en: Show-Harness provides browser controls for one or two arms. Each key or button press records the camera observation and the corresponding action for later comparison.
+  zh: Show-Harness 的单臂和双臂网页面板将动作映射为按键或按钮，并逐步保存观察和动作，方便回看同一界面下人和智能体的操作差异。
+embodiment: [single-arm, dual-arm]
+tasks: [manipulation, data-collection]
+platforms: [browser]
+controls: [keyboard, gui]
+links:
+  paper: https://arxiv.org/abs/2609.10522
+evidence:
+  related: https://github.com/showlab/Show-Harness/blob/main/gumi/README.md

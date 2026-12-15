@@ -1,0 +1,22 @@
+kind: video
+name: Fit tangram pieces with a Rizon 4s
+name_zh: Rizon 4s 拼七巧板
+author: Zane
+url: https://www.xiaohongshu.com/explore/6b210df5000000000202ea02
+added: 2026-12-15
+frame: {at: "00:13"}
+description:
+  en: A simulated Rizon 4s moves colored tiles into a square frame. The author reports 983 commands in 59 min 51 s, shown at 10× speed.
+  zh: 在 Isaac Sim 里，非夕 Rizon 4s 尝试将七巧板拼进方框。作者记录了 59 分 51 秒和 983 条命令，视频为 10 倍速。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [manipulation, assembly, long-horizon]
+platforms: [isaac-sim]
+controls: [python]
+capability:
+  topic: long-horizon
+  observation:
+    en: The author reports 983 commands over nearly an hour, with head and wrist cameras and a Python sandbox.
+    zh: 作者提供头部与腕部相机和 Python 沙箱，近一小时的尝试共记录 983 条命令。
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b210df5000000000202ea02

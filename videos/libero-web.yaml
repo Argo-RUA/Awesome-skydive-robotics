@@ -1,0 +1,17 @@
+kind: video
+name: Steer a LIBERO arm in a browser
+name_zh: 网页版 LIBERO 桌面操作
+author: 这条鱼好咸啊
+url: https://www.xiaohongshu.com/explore/6b21071d000000001b029093
+added: 2026-12-15
+frame: {at: "00:09"}
+description:
+  en: The browser displays a tabletop, a gripper and position controls. The author reports that Skydive mostly issued translation commands during this attempt.
+  zh: 网页把桌面场景和末端位置控件放在一起。作者观察到，这次尝试中 Skydive 主要发出平移指令。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [manipulation, reaching]
+platforms: [libero, browser]
+controls: [gui]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b21071d000000001b029093

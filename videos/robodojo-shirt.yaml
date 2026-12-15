@@ -1,0 +1,17 @@
+kind: video
+name: Fold a shirt in RoboDojo
+name_zh: RoboDojo 双臂叠衣
+author: thinking
+url: https://www.xiaohongshu.com/explore/6b20dc9a000000000c00eec4
+added: 2026-12-15
+frame: {at: "00:15"}
+description:
+  en: Two grippers approach the sleeves of a pink shirt. The main view shows a grid over the table, with both wrist views beside it.
+  zh: 两只夹爪靠近粉色上衣的袖口。主视角叠加了桌面网格，旁边的双腕画面可以观察布料随夹爪移动的变化。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation, cloth-folding]
+platforms: [robodojo]
+controls: [gui]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b20dc9a000000000c00eec4

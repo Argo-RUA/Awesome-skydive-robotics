@@ -67,11 +67,72 @@
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
       "score": 82.0,
-      "rank": 3
+      "rank": 4
     },
     "category": "video",
     "en": "The author reports that Skydive assembled a Christmas box by clicking controls in a browser, correcting a mistake along the way.",
     "zh": "作者称，Skydive 通过浏览器面板控制双臂组装好圣诞礼盒，途中还自行纠正了操作失误。"
+  },
+  {
+    "kind": "video",
+    "name": "Put a block in a drawer and close it",
+    "name_zh": "双臂拉开抽屉收积木",
+    "author": "Zheng Geng",
+    "url": "https://www.xiaohongshu.com/explore/6b210103000000002503bf82",
+    "added": "2026-12-15",
+    "frame": {
+      "at": "01:10"
+    },
+    "description": {
+      "en": "At 01:10 one arm has opened the drawer while the other holds a red cube. The author reports putting the cube inside and closing the drawer.",
+      "zh": "01:10，一只夹爪拉开抽屉，另一只夹着红块。作者报告随后把方块放入并关上抽屉。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "pick-and-place",
+      "door-opening",
+      "long-horizon"
+    ],
+    "outcome": "success",
+    "platforms": [
+      "aloha",
+      "browser"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "capability": {
+      "topic": "bimanual",
+      "observation": {
+        "en": "At 01:10 one gripper holds the block while the other pulls the handle. The interface shows a main camera and two wrist views.",
+        "zh": "01:10，一臂拉抽屉，一臂夹住红块，主相机和两个腕部相机同时显示动作。"
+      }
+    },
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b210103000000002503bf82"
+    },
+    "image": "assets/frames/drawer-block.jpg",
+    "id": "drawer-block",
+    "source": "videos/drawer-block.yaml",
+    "source_platform": "小红书",
+    "heat": {
+      "metric": "likes",
+      "count": 21,
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "as_of": "2026-12-15",
+      "score": 64.4,
+      "rank": 8
+    },
+    "category": "video",
+    "en": "At 01:10 one arm has opened the drawer while the other holds a red cube. The author reports putting the cube inside and closing the drawer.",
+    "zh": "01:10，一只夹爪拉开抽屉，另一只夹着红块。作者报告随后把方块放入并关上抽屉。"
   },
   {
     "kind": "video",
@@ -113,17 +174,54 @@
     "source_platform": "小红书",
     "heat": {
       "metric": "likes",
-      "count": 22,
+      "count": 26,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 52.2,
+      "score": 69.8,
       "rank": 7
     },
     "category": "video",
     "outcome": "unknown",
     "en": "Around 8:51 the FR3 grips the orange cylinder beside the teal target. The wrist view shows the gap to the center.",
     "zh": "约 08:51，FR3 夹着橙色圆柱移向青色圆环。右上角的腕部视角能看出两者还差多少距离。"
+  },
+  {
+    "kind": "tool",
+    "name": "GUMI",
+    "url": "https://github.com/showlab/Show-Harness/blob/main/gumi/README.md",
+    "added": "2026-12-15",
+    "description": {
+      "en": "Show-Harness provides browser controls for one or two arms. Each key or button press records the camera observation and the corresponding action for later comparison.",
+      "zh": "Show-Harness 的单臂和双臂网页面板将动作映射为按键或按钮，并逐步保存观察和动作，方便回看同一界面下人和智能体的操作差异。"
+    },
+    "embodiment": [
+      "single-arm",
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "data-collection"
+    ],
+    "platforms": [
+      "browser"
+    ],
+    "controls": [
+      "keyboard",
+      "gui"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2609.10522"
+    },
+    "evidence": {
+      "related": "https://github.com/showlab/Show-Harness/blob/main/gumi/README.md"
+    },
+    "id": "gumi",
+    "source": "resources/gumi.yaml",
+    "source_platform": "GitHub",
+    "category": "building",
+    "en": "Show-Harness provides browser controls for one or two arms. Each key or button press records the camera observation and the corresponding action for later comparison.",
+    "zh": "Show-Harness 的单臂和双臂网页面板将动作映射为按键或按钮，并逐步保存观察和动作，方便回看同一界面下人和智能体的操作差异。"
   },
   {
     "kind": "video",
@@ -173,17 +271,169 @@
     "source_platform": "小红书",
     "heat": {
       "metric": "likes",
-      "count": 17,
+      "count": 18,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 42.1,
-      "rank": 8
+      "score": 59.2,
+      "rank": 9
     },
     "category": "video",
     "outcome": "unknown",
     "en": "Three camera views follow a JAKA arm as it moves a bowl. At 00:35 the bowl is in the air. By 02:29 it rests on the white plate.",
     "zh": "三路相机记录 JAKA 机械臂搬碗的过程。00:35，夹爪提着碗移向右侧。到 02:29，碗已放在白盘上。"
+  },
+  {
+    "kind": "video",
+    "name": "Move butter into a basket in LIBERO",
+    "name_zh": "LIBERO 黄油入篮练习",
+    "author": "魂小人",
+    "url": "https://www.xiaohongshu.com/explore/6b20f6f1000000001b02a686",
+    "added": "2026-12-15",
+    "frame": {
+      "at": "00:34"
+    },
+    "description": {
+      "en": "The arm carries a butter packet toward a basket. The practice run allows 500 steps, and the display shows it passing the original 280-step limit.",
+      "zh": "夹爪把黄油移向篮子。练习模式允许 500 步，视频后段已超过原任务的 280 步上限。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "pick-and-place"
+    ],
+    "platforms": [
+      "libero"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "incident": {
+      "en": "At 00:45 the panel says the original 280-step budget was exceeded. The clip continues in practice mode.",
+      "zh": "00:45，面板显示已经超出原任务的 280 步限制，随后继续在练习模式下操作。"
+    },
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b20f6f1000000001b02a686"
+    },
+    "image": "assets/frames/libero-basket.jpg",
+    "id": "libero-basket",
+    "source": "videos/libero-basket.yaml",
+    "source_platform": "小红书",
+    "heat": {
+      "metric": "likes",
+      "count": 6,
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "as_of": "2026-12-15",
+      "score": 33.5,
+      "rank": 16
+    },
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The arm carries a butter packet toward a basket. The practice run allows 500 steps, and the display shows it passing the original 280-step limit.",
+    "zh": "夹爪把黄油移向篮子。练习模式允许 500 步，视频后段已超过原任务的 280 步上限。"
+  },
+  {
+    "kind": "video",
+    "name": "Pack soup and tomato sauce in LIBERO-10",
+    "name_zh": "LIBERO-10 汤罐与番茄酱入篮",
+    "author": "Kun Song",
+    "url": "https://www.xiaohongshu.com/explore/6b21064d000000000401a744",
+    "added": "2026-12-15",
+    "frame": {
+      "at": "00:10"
+    },
+    "description": {
+      "en": "The task calls for alphabet soup and tomato sauce. Compare the wrist camera with the scene view as the gripper selects an item among several packages.",
+      "zh": "目标是把字母汤和番茄酱放进篮子。视频并排展示全景和腕部视角，可以看夹爪如何在多种包装中选取目标。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "pick-and-place",
+      "sorting"
+    ],
+    "platforms": [
+      "libero"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "incident": {
+      "en": "The author reports that Skydive searched the web to identify the requested object after an incomplete attempt. This matters when comparing runs with different access to outside information.",
+      "zh": "作者称，Skydive 在未完成任务后上网查找目标物体。与其他测试比较时，需要留意实验是否允许外部查询。"
+    },
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b21064d000000000401a744"
+    },
+    "image": "assets/frames/libero-soup.jpg",
+    "id": "libero-soup",
+    "source": "videos/libero-soup.yaml",
+    "source_platform": "小红书",
+    "heat": {
+      "metric": "likes",
+      "count": 9,
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "as_of": "2026-12-15",
+      "score": 38.9,
+      "rank": 14
+    },
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The task calls for alphabet soup and tomato sauce. Compare the wrist camera with the scene view as the gripper selects an item among several packages.",
+    "zh": "目标是把字母汤和番茄酱放进篮子。视频并排展示全景和腕部视角，可以看夹爪如何在多种包装中选取目标。"
+  },
+  {
+    "kind": "video",
+    "name": "Steer a LIBERO arm in a browser",
+    "name_zh": "网页版 LIBERO 桌面操作",
+    "author": "这条鱼好咸啊",
+    "url": "https://www.xiaohongshu.com/explore/6b21071d000000001b029093",
+    "added": "2026-12-15",
+    "frame": {
+      "at": "00:09"
+    },
+    "description": {
+      "en": "The browser displays a tabletop, a gripper and position controls. The author reports that Skydive mostly issued translation commands during this attempt.",
+      "zh": "网页把桌面场景和末端位置控件放在一起。作者观察到，这次尝试中 Skydive 主要发出平移指令。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "reaching"
+    ],
+    "platforms": [
+      "libero",
+      "browser"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b21071d000000001b029093"
+    },
+    "image": "assets/frames/libero-web.jpg",
+    "id": "libero-web",
+    "source": "videos/libero-web.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The browser displays a tabletop, a gripper and position controls. The author reports that Skydive mostly issued translation commands during this attempt.",
+    "zh": "网页把桌面场景和末端位置控件放在一起。作者观察到，这次尝试中 Skydive 主要发出平移指令。"
   },
   {
     "kind": "guide",
@@ -247,6 +497,58 @@
     "category": "building",
     "en": "Try the same task on different robots using ready-to-run MuJoCo models and example scenes.",
     "zh": "提供可直接加载的 MuJoCo 模型和示例场景，方便换用不同机器人尝试同一任务。"
+  },
+  {
+    "kind": "video",
+    "name": "Stack three colors with two arms",
+    "name_zh": "MuJoCo 双臂三色堆叠",
+    "author": "柠",
+    "url": "https://www.xiaohongshu.com/explore/6b20b6b1000000001100de51",
+    "added": "2026-12-15",
+    "frame": {
+      "at": "00:35"
+    },
+    "description": {
+      "en": "In a MuJoCo scene inspired by RoboDojo, the right arm brings the blue cube over the red and green pair. Wrist views show the remaining offset.",
+      "zh": "作者参照 RoboDojo 搭建了 MuJoCo 场景。00:35，右臂把蓝块移到红绿两块上方，腕部视角显示对齐情况。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "stacking",
+      "manipulation"
+    ],
+    "project": "robo-panda",
+    "platforms": [
+      "mujoco"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b20b6b1000000001100de51"
+    },
+    "image": "assets/frames/mujoco-tricolor.jpg",
+    "id": "mujoco-tricolor",
+    "source": "videos/mujoco-tricolor.yaml",
+    "source_platform": "小红书",
+    "heat": {
+      "metric": "likes",
+      "count": 74,
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "as_of": "2026-12-15",
+      "score": 79.9,
+      "rank": 5
+    },
+    "category": "video",
+    "outcome": "unknown",
+    "en": "In a MuJoCo scene inspired by RoboDojo, the right arm brings the blue cube over the red and green pair. Wrist views show the remaining offset.",
+    "zh": "作者参照 RoboDojo 搭建了 MuJoCo 场景。00:35，右臂把蓝块移到红绿两块上方，腕部视角显示对齐情况。"
   },
   {
     "kind": "prompt",
@@ -315,12 +617,12 @@
     "source_platform": "小红书",
     "heat": {
       "metric": "likes",
-      "count": 102,
+      "count": 112,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 74.8,
-      "rank": 4
+      "score": 86.5,
+      "rank": 3
     },
     "category": "video",
     "outcome": "unknown",
@@ -449,7 +751,7 @@
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
       "score": 70.0,
-      "rank": 5
+      "rank": 6
     },
     "category": "video",
     "outcome": "unknown",
@@ -619,12 +921,11 @@
     "source_platform": "GitHub",
     "heat": {
       "metric": "stars",
-      "count": 2,
+      "count": 3,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 39.3,
-      "rank": 9
+      "score": 40.4
     },
     "category": "simulation",
     "en": "Drag the gripper in a browser. Try one of 42 instructions with the mouse or hand the controls to Skydive.",
@@ -661,6 +962,169 @@
   },
   {
     "kind": "video",
+    "name": "Arrange digits and match a moving object",
+    "name_zh": "RoboDojo 排数字与传送带抓取",
+    "author": "olivervia",
+    "url": "https://www.xiaohongshu.com/explore/6b21040d000000000e002a57",
+    "added": "2026-12-15",
+    "frame": {
+      "at": "02:43"
+    },
+    "description": {
+      "en": "The author reports arranging the digits into the largest number, then missing the matching object on a moving conveyor. The post includes both prompts.",
+      "zh": "作者用两条提示词分别测试数字排列和传送带抓取。最大数排列成功，移动中的匹配物体没抓到。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "sorting",
+      "grasping"
+    ],
+    "outcome": "partial",
+    "platforms": [
+      "robodojo"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "incident": {
+      "en": "The author reports that the conveyor grasp failed at real-time simulation speed. The digit arrangement in the same post succeeded.",
+      "zh": "作者报告，在与现实时间同步的仿真中，机械臂没能抓住传送带上的目标。同帖中的数字排列任务成功。"
+    },
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b21040d000000000e002a57"
+    },
+    "image": "assets/frames/robodojo-conveyor.jpg",
+    "id": "robodojo-conveyor",
+    "source": "videos/robodojo-conveyor.yaml",
+    "source_platform": "小红书",
+    "heat": {
+      "metric": "likes",
+      "count": 17,
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "as_of": "2026-12-15",
+      "score": 52.3,
+      "rank": 11
+    },
+    "category": "video",
+    "en": "The author reports arranging the digits into the largest number, then missing the matching object on a moving conveyor. The post includes both prompts.",
+    "zh": "作者用两条提示词分别测试数字排列和传送带抓取。最大数排列成功，移动中的匹配物体没抓到。"
+  },
+  {
+    "kind": "video",
+    "name": "Press buttons, play mahjong and turn a screw",
+    "name_zh": "RoboDojo 按键、麻将与拧螺丝",
+    "author": "wz7in",
+    "url": "https://www.xiaohongshu.com/explore/6b210fed000000000d007b2e",
+    "added": "2026-12-15",
+    "frame": {
+      "at": "00:14"
+    },
+    "description": {
+      "en": "The author maps keyboard inputs to gripper motion and tests numbered buttons, a mahjong move and screw turning. At 00:14 the wrist view shows a button close up.",
+      "zh": "作者用键盘控制夹爪，测试按数字按钮、麻将杠牌与拧螺丝。00:14，腕部视角能看到夹爪正对按钮。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "button-pressing",
+      "memory"
+    ],
+    "platforms": [
+      "robodojo"
+    ],
+    "controls": [
+      "keyboard"
+    ],
+    "incident": {
+      "en": "The author reports occasional early gripper closure before reaching the object and suspects a depth estimation error.",
+      "zh": "作者观察到夹爪偶尔还没接触物体就提前闭合，推测与深度判断有关。"
+    },
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b210fed000000000d007b2e"
+    },
+    "image": "assets/frames/robodojo-memory.jpg",
+    "id": "robodojo-memory",
+    "source": "videos/robodojo-memory.yaml",
+    "source_platform": "小红书",
+    "heat": {
+      "metric": "likes",
+      "count": 1,
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "as_of": "2026-12-15",
+      "score": 24.9,
+      "rank": 19
+    },
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The author maps keyboard inputs to gripper motion and tests numbered buttons, a mahjong move and screw turning. At 00:14 the wrist view shows a button close up.",
+    "zh": "作者用键盘控制夹爪，测试按数字按钮、麻将杠牌与拧螺丝。00:14，腕部视角能看到夹爪正对按钮。"
+  },
+  {
+    "kind": "video",
+    "name": "Fold a shirt in RoboDojo",
+    "name_zh": "RoboDojo 双臂叠衣",
+    "author": "thinking",
+    "url": "https://www.xiaohongshu.com/explore/6b20dc9a000000000c00eec4",
+    "added": "2026-12-15",
+    "frame": {
+      "at": "00:15"
+    },
+    "description": {
+      "en": "Two grippers approach the sleeves of a pink shirt. The main view shows a grid over the table, with both wrist views beside it.",
+      "zh": "两只夹爪靠近粉色上衣的袖口。主视角叠加了桌面网格，旁边的双腕画面可以观察布料随夹爪移动的变化。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "cloth-folding"
+    ],
+    "platforms": [
+      "robodojo"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b20dc9a000000000c00eec4"
+    },
+    "image": "assets/frames/robodojo-shirt.jpg",
+    "id": "robodojo-shirt",
+    "source": "videos/robodojo-shirt.yaml",
+    "source_platform": "小红书",
+    "heat": {
+      "metric": "likes",
+      "count": 15,
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "as_of": "2026-12-15",
+      "score": 45.1,
+      "rank": 13
+    },
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Two grippers approach the sleeves of a pink shirt. The main view shows a grid over the table, with both wrist views beside it.",
+    "zh": "两只夹爪靠近粉色上衣的袖口。主视角叠加了桌面网格，旁边的双腕画面可以观察布料随夹爪移动的变化。"
+  },
+  {
+    "kind": "video",
     "frame": {
       "at": "00:31"
     },
@@ -692,12 +1156,12 @@
     "source_platform": "小红书",
     "heat": {
       "metric": "likes",
-      "count": 12,
+      "count": 17,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 31.7,
-      "rank": 11
+      "score": 52.3,
+      "rank": 12
     },
     "category": "video",
     "outcome": "unknown",
@@ -728,6 +1192,55 @@
     "category": "research",
     "en": "Inspect GPT-6 Astra’s results by scene layout and rerun a single RoboDojo task to test a change.",
     "zh": "按场景布局查看 GPT-6 Astra 的结果，修改策略后可单独复测一项 RoboDojo 任务。"
+  },
+  {
+    "kind": "video",
+    "name": "Load a cabinet in RoboTwin",
+    "name_zh": "RoboTwin 开柜收纳",
+    "author": "实名上网",
+    "url": "https://www.xiaohongshu.com/explore/6b21044e000000002a0101fe",
+    "added": "2026-12-15",
+    "frame": {
+      "at": "00:14"
+    },
+    "description": {
+      "en": "Watch the lower drawer slide open as the other gripper approaches a tabletop object. The recording combines a wide view with a head camera.",
+      "zh": "下层抽屉拉开时，另一只夹爪靠近桌面上的物体。画面并排展示外部全景和头部视角。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "pick-and-place",
+      "long-horizon"
+    ],
+    "platforms": [
+      "robotwin"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b21044e000000002a0101fe"
+    },
+    "image": "assets/frames/robotwin-cabinet.jpg",
+    "id": "robotwin-cabinet",
+    "source": "videos/robotwin-cabinet.yaml",
+    "source_platform": "小红书",
+    "heat": {
+      "metric": "likes",
+      "count": 1,
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "as_of": "2026-12-15",
+      "score": 24.9,
+      "rank": 20
+    },
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Watch the lower drawer slide open as the other gripper approaches a tabletop object. The recording combines a wide view with a head camera.",
+    "zh": "下层抽屉拉开时，另一只夹爪靠近桌面上的物体。画面并排展示外部全景和头部视角。"
   },
   {
     "kind": "video",
@@ -765,7 +1278,7 @@
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
       "score": 54.6,
-      "rank": 6
+      "rank": 10
     },
     "category": "video",
     "en": "Runtime reports that the arm took 106 seconds to draw the trunk. The post compares strokes from several controllers.",
@@ -812,17 +1325,43 @@
     "source_platform": "小红书",
     "heat": {
       "metric": "likes",
-      "count": 153,
+      "count": 174,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 86.1,
+      "score": 92.8,
       "rank": 2
     },
     "category": "video",
     "outcome": "unknown",
     "en": "At 0:15 the gripper carries a RAM module toward slot B2. The checklist on the right shows which assembly steps remain.",
     "zh": "约 00:15，夹爪提起内存条，对准主板上的 B2 插槽。右侧清单同步显示装配进度。"
+  },
+  {
+    "kind": "paper",
+    "name": "Show-Harness: Just a VLM Agent Can Play Robots",
+    "url": "https://arxiv.org/abs/2609.10522",
+    "added": "2026-12-15",
+    "description": {
+      "en": "Show-Harness translates a shared set of actions into commands for different robots. Its GUMI interface provides background for comparing GUI-based robot control with Skydive.",
+      "zh": "Show-Harness 将通用动作转换成不同机器人的控制指令。配套的 GUMI 图形界面可用来对比不同智能体如何通过界面操控机器人。"
+    },
+    "tasks": [
+      "manipulation"
+    ],
+    "links": {
+      "code": "https://github.com/showlab/Show-Harness",
+      "demo": "https://showlab.github.io/Show-Harness/"
+    },
+    "evidence": {
+      "related": "https://arxiv.org/abs/2609.10522"
+    },
+    "id": "show-harness",
+    "source": "papers/show-harness.yaml",
+    "source_platform": "Others",
+    "category": "research",
+    "en": "Show-Harness translates a shared set of actions into commands for different robots. Its GUMI interface provides background for comparing GUI-based robot control with Skydive.",
+    "zh": "Show-Harness 将通用动作转换成不同机器人的控制指令。配套的 GUMI 图形界面可用来对比不同智能体如何通过界面操控机器人。"
   },
   {
     "kind": "project",
@@ -871,7 +1410,7 @@
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
       "score": 26.8,
-      "rank": 12
+      "rank": 17
     },
     "category": "simulation",
     "en": "Use the same MuJoCo control panel as Skydive to steer a Panda arm, sort cubes or pull open a microwave door.",
@@ -976,6 +1515,56 @@
     "zh": "从一句语音指令开始，通过多相机界面控制夹爪，把积木移向纸盒。"
   },
   {
+    "kind": "video",
+    "name": "Fit tangram pieces with a Rizon 4s",
+    "name_zh": "Rizon 4s 拼七巧板",
+    "author": "Zane",
+    "url": "https://www.xiaohongshu.com/explore/6b210df5000000000202ea02",
+    "added": "2026-12-15",
+    "frame": {
+      "at": "00:13"
+    },
+    "description": {
+      "en": "A simulated Rizon 4s moves colored tiles into a square frame. The author reports 983 commands in 59 min 51 s, shown at 10× speed.",
+      "zh": "在 Isaac Sim 里，非夕 Rizon 4s 尝试将七巧板拼进方框。作者记录了 59 分 51 秒和 983 条命令，视频为 10 倍速。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "assembly",
+      "long-horizon"
+    ],
+    "platforms": [
+      "isaac-sim"
+    ],
+    "controls": [
+      "python"
+    ],
+    "capability": {
+      "topic": "long-horizon",
+      "observation": {
+        "en": "The author reports 983 commands over nearly an hour, with head and wrist cameras and a Python sandbox.",
+        "zh": "作者提供头部与腕部相机和 Python 沙箱，近一小时的尝试共记录 983 条命令。"
+      }
+    },
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b210df5000000000202ea02"
+    },
+    "image": "assets/frames/tangram-rizon.jpg",
+    "id": "tangram-rizon",
+    "source": "videos/tangram-rizon.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "A simulated Rizon 4s moves colored tiles into a square frame. The author reports 983 commands in 59 min 51 s, shown at 10× speed.",
+    "zh": "在 Isaac Sim 里，非夕 Rizon 4s 尝试将七巧板拼进方框。作者记录了 59 分 51 秒和 983 条命令，视频为 10 倍速。"
+  },
+  {
     "kind": "paper",
     "name": "An Unexpected Robot Policy",
     "url": "https://arxiv.org/abs/2609.24170",
@@ -1036,7 +1625,7 @@
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
       "score": 37.5,
-      "rank": 10
+      "rank": 15
     },
     "category": "video",
     "outcome": "unknown",
@@ -1078,7 +1667,7 @@
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
       "score": 25.7,
-      "rank": 13
+      "rank": 18
     },
     "category": "video",
     "outcome": "unknown",

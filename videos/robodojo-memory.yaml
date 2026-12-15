@@ -1,0 +1,20 @@
+kind: video
+name: Press buttons, play mahjong and turn a screw
+name_zh: RoboDojo 按键、麻将与拧螺丝
+author: wz7in
+url: https://www.xiaohongshu.com/explore/6b210fed000000000d007b2e
+added: 2026-12-15
+frame: {at: "00:14"}
+description:
+  en: The author maps keyboard inputs to gripper motion and tests numbered buttons, a mahjong move and screw turning. At 00:14 the wrist view shows a button close up.
+  zh: 作者用键盘控制夹爪，测试按数字按钮、麻将杠牌与拧螺丝。00:14，腕部视角能看到夹爪正对按钮。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation, button-pressing, memory]
+platforms: [robodojo]
+controls: [keyboard]
+incident:
+  en: The author reports occasional early gripper closure before reaching the object and suspects a depth estimation error.
+  zh: 作者观察到夹爪偶尔还没接触物体就提前闭合，推测与深度判断有关。
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b210fed000000000d007b2e

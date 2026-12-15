@@ -1,0 +1,20 @@
+kind: video
+name: Pack soup and tomato sauce in LIBERO-10
+name_zh: LIBERO-10 汤罐与番茄酱入篮
+author: Kun Song
+url: https://www.xiaohongshu.com/explore/6b21064d000000000401a744
+added: 2026-12-15
+frame: {at: "00:10"}
+description:
+  en: The task calls for alphabet soup and tomato sauce. Compare the wrist camera with the scene view as the gripper selects an item among several packages.
+  zh: 目标是把字母汤和番茄酱放进篮子。视频并排展示全景和腕部视角，可以看夹爪如何在多种包装中选取目标。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [pick-and-place, sorting]
+platforms: [libero]
+controls: [gui]
+incident:
+  en: The author reports that Skydive searched the web to identify the requested object after an incomplete attempt. This matters when comparing runs with different access to outside information.
+  zh: 作者称，Skydive 在未完成任务后上网查找目标物体。与其他测试比较时，需要留意实验是否允许外部查询。
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b21064d000000000401a744
