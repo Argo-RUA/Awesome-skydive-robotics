@@ -775,8 +775,8 @@
     "url": "https://github.com/ShengqianChen/Skydive-Humanoid",
     "added": "2026-12-16",
     "description": {
-      "en": "Skydive uses a browser console to guide a simulated Unitree G1 as it picks up a soda can and moves it to an open drawer or a blue plate. Each click refreshes the head camera’s color and depth views.",
-      "zh": "Skydive 通过网页控制仿真宇树 G1，任务是抓起饮料罐，放进打开的抽屉或放到蓝色盘子上。每次点击后，头部相机都会刷新彩色画面和深度图。"
+      "en": "Skydive uses a browser console to guide a simulated Unitree G1 as it picks up a soda can and moves it to an open drawer or a blue plate. After five attempts, the team reports that G1 placed the can in the drawer in 37 seconds but could not close it in the next 118 seconds.",
+      "zh": "Skydive 通过网页控制仿真宇树 G1，任务是抓起饮料罐，放进打开的抽屉或放到蓝色盘子上。团队报告，经过五次试错，G1 用 37 秒将罐子放入抽屉，随后 118 秒内未能关上抽屉。"
     },
     "image": "https://raw.githubusercontent.com/ShengqianChen/Skydive-Humanoid/main/docs/media/carry.webp",
     "environment": [
@@ -803,15 +803,16 @@
     },
     "links": {
       "demo": "https://shengqianchen.github.io/Skydive-Humanoid/",
-      "preview": "https://github.com/ShengqianChen/Skydive-Humanoid/blob/main/docs/media/carry.webp"
+      "preview": "https://github.com/ShengqianChen/Skydive-Humanoid/blob/main/docs/media/carry.webp",
+      "video": "https://www.xiaohongshu.com/explore/6b218dbd00000000280231f7"
     },
     "thumbnail": "assets/thumbnails/skydive-humanoid.jpg",
     "id": "skydive-humanoid",
     "source": "projects/skydive-humanoid/project.yaml",
     "source_platform": "GitHub",
     "category": "simulation",
-    "en": "Skydive uses a browser console to guide a simulated Unitree G1 as it picks up a soda can and moves it to an open drawer or a blue plate. Each click refreshes the head camera’s color and depth views.",
-    "zh": "Skydive 通过网页控制仿真宇树 G1，任务是抓起饮料罐，放进打开的抽屉或放到蓝色盘子上。每次点击后，头部相机都会刷新彩色画面和深度图。"
+    "en": "Skydive uses a browser console to guide a simulated Unitree G1 as it picks up a soda can and moves it to an open drawer or a blue plate. After five attempts, the team reports that G1 placed the can in the drawer in 37 seconds but could not close it in the next 118 seconds.",
+    "zh": "Skydive 通过网页控制仿真宇树 G1，任务是抓起饮料罐，放进打开的抽屉或放到蓝色盘子上。团队报告，经过五次试错，G1 用 37 秒将罐子放入抽屉，随后 118 秒内未能关上抽屉。"
   },
   {
     "kind": "project",
