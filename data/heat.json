@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-16",
-  "updated_at": "2026-12-16T00:23:39+08:00",
+  "updated_at": "2026-12-16T00:32:42+08:00",
   "observations": {
     "drawer-block": {
       "url": "https://www.xiaohongshu.com/explore/6b210103000000002503bf82",
@@ -59,14 +59,14 @@
     "runtime-trunk": {
       "url": "https://x.com/runtimesi/status/2132733325467082883",
       "published": "2026-12-15",
-      "checked": "2026-12-15",
-      "likes": 75
+      "checked": "2026-12-16",
+      "likes": 86
     },
     "xie-g1": {
       "url": "https://x.com/Shi_Soul/status/2132712395860762666",
       "published": "2026-12-15",
-      "checked": "2026-12-15",
-      "likes": 30
+      "checked": "2026-12-16",
+      "likes": 37
     },
     "robodojo-stack": {
       "url": "https://www.xiaohongshu.com/explore/6b20ea2f000000000b0396fa",
@@ -83,8 +83,8 @@
     "christmas-box": {
       "url": "https://x.com/nikhilabm/status/2132725993974743377",
       "published": "2026-12-15",
-      "checked": "2026-12-15",
-      "likes": 534
+      "checked": "2026-12-16",
+      "likes": 732
     },
     "fr3-docking": {
       "url": "https://www.xiaohongshu.com/explore/6b20b3c3000000002a010c14",
@@ -95,14 +95,14 @@
     "yam-two-objects": {
       "url": "https://x.com/DJiafei/status/2132760093397492181",
       "published": "2026-12-15",
-      "checked": "2026-12-15",
-      "likes": 52
+      "checked": "2026-12-16",
+      "likes": 66
     },
     "sonny-block": {
       "url": "https://x.com/joshgruenstein/status/2132690652102037679",
       "published": "2026-12-15",
-      "checked": "2026-12-15",
-      "likes": 747
+      "checked": "2026-12-16",
+      "likes": 854
     },
     "panda-color": {
       "url": "https://www.xiaohongshu.com/explore/6b20af66000000000c00c488",
@@ -113,8 +113,8 @@
     "panda-redirect": {
       "url": "https://x.com/aravindr93/status/2132662449820336511",
       "published": "2026-12-15",
-      "checked": "2026-12-15",
-      "likes": 163
+      "checked": "2026-12-16",
+      "likes": 183
     },
     "robo-panda": {
       "url": "https://github.com/vegetabledogzy/robo-panda",
@@ -137,7 +137,7 @@
     "robotwin-keyboard": {
       "url": "https://x.com/PLUS_W8VE/status/2132810554477867477",
       "published": "2026-12-15",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "likes": 2
     },
     "dexjoco": {
@@ -207,5 +207,5 @@
       "stars": 1
     }
   },
-  "last_check": "2026-12-16T00:23:39+08:00"
+  "last_check": "2026-12-16T00:32:42+08:00"
 }

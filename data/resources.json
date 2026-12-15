@@ -144,11 +144,11 @@
     "source_platform": "X",
     "heat": {
       "metric": "likes",
-      "count": 534,
+      "count": 732,
       "published": "2026-12-15",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "as_of": "2026-12-16",
-      "score": 78.9,
+      "score": 79.6,
       "rank": 5
     },
     "category": "video",
@@ -374,7 +374,7 @@
       "checked": "2026-12-15",
       "as_of": "2026-12-16",
       "score": 58.1,
-      "rank": 12
+      "rank": 13
     },
     "category": "video",
     "outcome": "unknown",
@@ -1062,11 +1062,11 @@
     "source_platform": "X",
     "heat": {
       "metric": "likes",
-      "count": 163,
+      "count": 183,
       "published": "2026-12-15",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "as_of": "2026-12-16",
-      "score": 68.4,
+      "score": 69.0,
       "rank": 7
     },
     "category": "video",
@@ -1880,7 +1880,7 @@
       "metric": "likes",
       "count": 2,
       "published": "2026-12-15",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 22.3,
       "rank": 32
@@ -1922,12 +1922,12 @@
     "source_platform": "X",
     "heat": {
       "metric": "likes",
-      "count": 75,
+      "count": 86,
       "published": "2026-12-15",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "as_of": "2026-12-16",
-      "score": 57.4,
-      "rank": 13
+      "score": 58.3,
+      "rank": 12
     },
     "category": "video",
     "en": "Runtime reports that the arm took 106 seconds to draw the trunk. The post compares strokes from several controllers.",
@@ -2063,7 +2063,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 50.2,
-      "rank": 16
+      "rank": 17
     },
     "category": "simulation",
     "en": "Try five MuJoCo tasks in a browser. Compare the main and wrist camera views as you guide a Panda arm with drag handles or buttons.",
@@ -2310,11 +2310,11 @@
     "source_platform": "X",
     "heat": {
       "metric": "likes",
-      "count": 747,
+      "count": 854,
       "published": "2026-12-15",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "as_of": "2026-12-16",
-      "score": 85.7,
+      "score": 85.9,
       "rank": 2
     },
     "category": "video",
@@ -2448,11 +2448,11 @@
     "source_platform": "X",
     "heat": {
       "metric": "likes",
-      "count": 30,
+      "count": 37,
       "published": "2026-12-15",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "as_of": "2026-12-16",
-      "score": 38.5,
+      "score": 40.0,
       "rank": 21
     },
     "category": "video",
@@ -2490,12 +2490,12 @@
     "source_platform": "X",
     "heat": {
       "metric": "likes",
-      "count": 52,
+      "count": 66,
       "published": "2026-12-15",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "as_of": "2026-12-16",
-      "score": 48.6,
-      "rank": 17
+      "score": 50.4,
+      "rank": 16
     },
     "category": "video",
     "outcome": "unknown",
