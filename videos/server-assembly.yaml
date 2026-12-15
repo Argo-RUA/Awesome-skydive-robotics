@@ -1,4 +1,5 @@
 kind: video
+frame: {at: "00:15"}
 name: Assemble a server
 name_zh: 按清单装服务器
 author: Yusenthebot

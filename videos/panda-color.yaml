@@ -1,4 +1,5 @@
 kind: video
+frame: {at: "00:15"}
 name: Sort colored blocks
 name_zh: 按颜色搬方块
 author: Embodied Momo

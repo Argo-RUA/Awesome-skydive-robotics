@@ -61,6 +61,9 @@
   },
   {
     "kind": "video",
+    "frame": {
+      "at": "08:51"
+    },
     "name": "Dock a cylinder",
     "name_zh": "圆柱精准对位",
     "author": "吃不胖火柴人",
@@ -82,6 +85,7 @@
     "evidence": {
       "demonstrated": "https://www.xiaohongshu.com/explore/6b20b3c3000000002a010c14"
     },
+    "image": "assets/frames/fr3-docking.jpg",
     "id": "fr3-docking",
     "source": "videos/fr3-docking.yaml",
     "source_platform": "小红书",
@@ -196,6 +200,9 @@
   },
   {
     "kind": "video",
+    "frame": {
+      "at": "00:15"
+    },
     "name": "Sort colored blocks",
     "name_zh": "按颜色搬方块",
     "author": "Embodied Momo",
@@ -217,6 +224,7 @@
     "evidence": {
       "demonstrated": "https://www.xiaohongshu.com/explore/6b20af66000000000c00c488"
     },
+    "image": "assets/frames/panda-color.jpg",
     "id": "panda-color",
     "source": "videos/panda-color.yaml",
     "source_platform": "小红书",
@@ -553,6 +561,9 @@
   },
   {
     "kind": "video",
+    "frame": {
+      "at": "00:31"
+    },
     "name": "Stack blocks in RoboDojo",
     "name_zh": "RoboDojo 异材质堆叠",
     "author": "荣花直辉",
@@ -574,6 +585,7 @@
     "evidence": {
       "demonstrated": "https://www.xiaohongshu.com/explore/6b20ea2f000000000b0396fa"
     },
+    "image": "assets/frames/robodojo-stack.jpg",
     "id": "robodojo-stack",
     "source": "videos/robodojo-stack.yaml",
     "source_platform": "小红书",
@@ -658,6 +670,9 @@
   },
   {
     "kind": "video",
+    "frame": {
+      "at": "00:15"
+    },
     "name": "Assemble a server",
     "name_zh": "按清单装服务器",
     "author": "Yusenthebot",
@@ -679,6 +694,7 @@
     "evidence": {
       "demonstrated": "https://www.xiaohongshu.com/explore/6b20c01f000000001203d729"
     },
+    "image": "assets/frames/server-assembly.jpg",
     "id": "server-assembly",
     "source": "videos/server-assembly.yaml",
     "source_platform": "小红书",
