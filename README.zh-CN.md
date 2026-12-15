@@ -1,68 +1,72 @@
+<!-- Generated from templates and catalog entries. Edit one YAML file, then run python3 check.py. -->
 ![Awesome Skydive Robotics](assets/cover.svg)
 
 <div align="center">
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [Trial protocol / 实验记录](docs/trials.md) · [JSON](data/resources.json) · [Contribute / 投稿](CONTRIBUTING.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [JSON](data/resources.json) · [Contribute / 投稿](CONTRIBUTING.md)
 
 </div>
 
 # Awesome Skydive Robotics
 
-只给 Skydive 看屏幕，用人类也能操作的控件，它能让机器人完成什么任务？这里收集项目入口、提示词、复现方法和可核查的实验记录。
+**只给 Skydive 看屏幕和操作控件，它能让机器人完成哪些任务？** 这里是社区共建的 Skydive 具身智能知识库，收录仿真与真机项目、实验、论文、视频、提示词和失败案例。
 
-**[浏览器直接挑战一题 →](https://vegetabledogzy.github.io/robo-panda/sim.html#lang=zh&blind=1&n=1&by=agent)** · [查看开门时的夹爪画面](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/screenshots/opening.png) · [记录一次实验](docs/trials.md)
+[浏览器挑战一题](docs/start.md#browser) · [本地运行仿真](docs/start.md#local) · **[推荐资源](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)** · **[提交实验或失败案例](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=trial.yml)**
 
-## 从一个任务开始
+**共 12 条** · 4 条直接涉及 Skydive 机器人操作 · 8 条背景资料
 
-| 任务 | 操作方式 | 入口 | 建议保留 |
+[项目 (2)](#项目) · [提示词 (2)](#提示词) · [论文 (1)](#论文) · [基准与评测 (2)](#基准与评测) · [使用指南 (3)](#使用指南) · [工具 (2)](#工具)
+
+**最近收录** · 2026-12-15 [Sort two cubes](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt) / [Open the microwave](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt) / [robo-panda](https://github.com/vegetabledogzy/robo-panda)
+
+## 如何看证据
+
+点击证据链接可以查阅原始材料。操作说明记录了如何尝试，作者演示展示了选定的过程，独立复现和量化评测各需提供记录。失败也可以被复现。标为“背景资料”的条目不代表已有 Skydive 实验。
+
+## 项目
+
+| 项目 | 环境与操作 | 任务 | 入口与证据 |
 | --- | --- | --- | --- |
-| 双色方块分拣 | 步长按钮或键盘 | [分拣提示词](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt) | 最终画面、方块落区日志 |
-| 拉开微波炉门 | 平移、转腕、开合 | [开门提示词](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt) | 门角度、夹爪松开时的画面 |
-| 随机桌面盲测 | 鼠标拖动 | [盲测大厅](https://vegetabledogzy.github.io/robo-panda/bench.html?lang=zh) | [首试报告](https://github.com/vegetabledogzy/robo-panda/blob/main/docs/BLIND.md) |
+| **[robo-panda](https://github.com/vegetabledogzy/robo-panda)** | 仿真 · 双臂 · 鼠标 | 在浏览器拖动夹爪。盲测从 28 种模板、42 条指令中抽题，支持导出 JSON 或 CSV。 | [在线体验](https://vegetabledogzy.github.io/robo-panda/bench.html) · [评测规则](https://github.com/vegetabledogzy/robo-panda/blob/main/docs/BLIND.md) · [操作说明](https://github.com/vegetabledogzy/robo-panda#在-mac-上交给-skydive) · [记录](projects/robo-panda/project.yaml) |
+| **[Skydive Robot Use](https://github.com/MuQY1818/Skydive-Robot-Use)** | 仿真 · 单臂 · 键盘 · 鼠标 | 用按键或按钮控制 Franka Panda。先分拣两个方块，再转动手腕拉开微波炉门。 | [画面预览](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/screenshots/opening.png) · [操作说明](https://github.com/MuQY1818/Skydive-Robot-Use#用桌面智能体测试) · [记录](projects/skydive-robot-use/project.yaml) |
 
-### 已提供 Skydive 操作说明的项目
+## 提示词
 
-- **[Skydive Robot Use](https://github.com/MuQY1818/Skydive-Robot-Use)** — 本地 Franka Panda 仿真。先用定步幅按钮分拣两个方块，再转动手腕拉开微波炉门。
-- **[robo-panda](https://github.com/vegetabledogzy/robo-panda)** — 在浏览器拖动夹爪。盲测从 28 种模板、42 条指令中抽题，支持导出 JSON 或 CSV。
+- **[Sort two cubes](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt)** — 把两个方块放进各自的目标区域，松开并抬起夹爪后停止。<br>
+  [Skydive Robot Use](https://github.com/MuQY1818/Skydive-Robot-Use) · [操作说明](https://github.com/MuQY1818/Skydive-Robot-Use#用桌面智能体测试) · [记录](prompts/panda-blocks.yaml)
+- **[Open the microwave](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt)** — 抓住竖把手拉开微波炉门，松开后退离。<br>
+  [Skydive Robot Use](https://github.com/MuQY1818/Skydive-Robot-Use) · [操作说明](https://github.com/MuQY1818/Skydive-Robot-Use#用桌面智能体测试) · [记录](prompts/panda-microwave.yaml)
 
-截至 2026-12-15，已查阅两个项目的操作说明。本合集暂未独立验证 Skydive 成功率或真机实验。固定脚本能验证物理行为，无法证明智能体自主完成任务。
+## 论文
 
-### 在 Mac 上运行本地场景
+- **[An Unexpected Robot Policy](https://arxiv.org/abs/2609.24170)** — GPT-6 Astra 在 RoboDojo 上的研究。论文使用工具调用，成绩需与桌面实验分开统计。<br>
+  [背景资料](https://arxiv.org/abs/2609.24170) · [记录](papers/unexpected-robot-policy.yaml)
 
-前两项任务需要图形桌面和带 Tk 的 Python。原项目记录的环境是 macOS 和 Python 3.13。
+## 基准与评测
 
-```bash
-git clone https://github.com/MuQY1818/Skydive-Robot-Use.git
-cd Skydive-Robot-Use
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python stride.py
-```
+- **[RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo)** — 官方仿真任务与判分，可作为未来桌面适配的目标。<br>
+  [背景资料](https://github.com/RoboDojo-Benchmark/RoboDojo) · [记录](resources/robodojo.yaml)
+- **[RoboProbe](https://github.com/RoboProbe/RoboProbe)** — 可用来对照桌面操作与模型直接输出末端位姿两种方式。<br>
+  [背景资料](https://github.com/RoboProbe/RoboProbe) · [记录](resources/roboprobe.yaml)
 
-关闭分拣窗口后，用 `python microwave.py` 切换到微波炉。单独启动 Mac 版 ChatGPT 的 Skydive，只展示仿真窗口，发送表里的对应提示词。做盲测时新开会话，使用大厅生成的指令，避免提前展示解题过程。
+## 使用指南
 
-## Skydive 使用指南
+- **[Awesome Skydive](https://github.com/Wanli-Lee/awesome-skydive)** — 对照其他桌面任务，寻找可迁移的交互方式。<br>
+  [背景资料](https://github.com/Wanli-Lee/awesome-skydive) · [记录](resources/awesome-skydive.yaml)
+- **[Meet Skydive](https://openai.com/index/meet-skydive/)** — 了解桌面视频、语音和鼠标操作如何配合。<br>
+  [背景资料](https://openai.com/index/meet-skydive/) · [记录](resources/meet-skydive.yaml)
+- **[Skydive setup](https://learn.chatgpt.com/docs/features/skydive)** — 检查账号是否可用，配置 Mac 客户端。<br>
+  [背景资料](https://learn.chatgpt.com/docs/features/skydive) · [记录](resources/skydive-setup.yaml)
 
-- **[Meet Skydive](https://openai.com/index/meet-skydive/)** — 了解桌面视频、语音和鼠标操作如何配合。
-- **[Skydive setup](https://learn.chatgpt.com/docs/features/skydive)** — 检查账号是否可用，配置 Mac 客户端。
-- **[Awesome Skydive](https://github.com/Wanli-Lee/awesome-skydive)** — 对照其他桌面任务，寻找可迁移的交互方式。
+## 工具
 
-## 评测与相关研究
-
-[robo-panda 题库](https://vegetabledogzy.github.io/robo-panda/tasks.html)中的 RoboDojo Lite 使用独立场景和判分规则，成绩要与官方 RoboDojo 分开记录。
-
-- **[RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo)** — 官方仿真任务与判分，可作为未来桌面适配的目标。
-- **[RoboProbe](https://github.com/RoboProbe/RoboProbe)** — 可用来对照桌面操作与模型直接输出末端位姿两种方式。
-- **[An Unexpected Robot Policy](https://arxiv.org/abs/2609.24170)** — GPT-6 Astra 在 RoboDojo 上的研究。论文使用工具调用，成绩需与桌面实验分开统计。
-
-## 搭建新场景
-
-- **[MuJoCo](https://github.com/google-deepmind/mujoco)** — 两个项目共用的物理引擎，便于研究接触和摩擦导致的失败。
-- **[MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie)** — 可用来搭建新场景的机器人模型，二次分发前请检查各模型的许可。
+- **[MuJoCo](https://github.com/google-deepmind/mujoco)** — Skydive Robot Use 和 robo-panda 使用的物理引擎，便于研究接触和摩擦导致的失败。<br>
+  [背景资料](https://github.com/google-deepmind/mujoco) · [记录](resources/mujoco.yaml)
+- **[MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie)** — 可用来搭建新场景的机器人模型，二次分发前请检查各模型的许可。<br>
+  [背景资料](https://github.com/google-deepmind/mujoco_menagerie) · [记录](resources/mujoco-menagerie.yaml)
 
 ## 参与共建
 
-欢迎提交失败案例、新的控制界面、移动机器人和有人监督的真机实验。请在[投稿](CONTRIBUTING.md)时附原始来源，写清智能体看到了什么、能操作哪些控件。
+有公开链接和一段中文或英文介绍，就可以[推荐资源](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)。通过 PR 投稿只需[新增一份 YAML 文件](CONTRIBUTING.md)，合并后自动生成目录。分享实验时，请[记录智能体看到了什么、做了什么、在哪一步停止](docs/trials.md)。请只分享有权公开的材料。
 
-本项目由社区独立整理，与 OpenAI 和收录团队无隶属关系。原创目录和文档采用 [CC0](LICENSE)，外部项目保留各自的许可。
+本项目由社区独立整理，与 OpenAI 及收录团队无隶属关系。[CC0](LICENSE) 适用于原创目录和文档，外部内容保留各自许可。

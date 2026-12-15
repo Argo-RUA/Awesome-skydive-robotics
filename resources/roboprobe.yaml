@@ -1,0 +1,11 @@
+kind: benchmark
+name: RoboProbe
+url: https://github.com/RoboProbe/RoboProbe
+added: 2026-12-15
+description:
+  en: Compare desktop inputs with model-generated end-effector targets.
+  zh: 可用来对照桌面操作与模型直接输出末端位姿两种方式。
+tasks: [manipulation]
+platforms: [robodojo]
+evidence:
+  related: https://github.com/RoboProbe/RoboProbe

@@ -1,0 +1,183 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Awesome Skydive Robotics entry",
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 72
+    },
+    "line": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 400,
+      "pattern": "^\\S([^\\r\\n]*\\S)?$"
+    },
+    "url": {
+      "type": "string",
+      "maxLength": 2048,
+      "pattern": "^https://[^\\s<>\"'()\\[\\]|\\\\`]+$"
+    },
+    "tags": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "maxItems": 12,
+      "items": {
+        "$ref": "#/$defs/slug"
+      }
+    }
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "kind": {
+      "enum": ["project", "experiment", "paper", "video", "prompt", "failure", "benchmark", "guide", "tool", "dataset"]
+    },
+    "name": {
+      "$ref": "#/$defs/line",
+      "maxLength": 100
+    },
+    "url": {
+      "$ref": "#/$defs/url"
+    },
+    "added": {
+      "type": "string",
+      "format": "date"
+    },
+    "description": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "en": {
+          "$ref": "#/$defs/line"
+        },
+        "zh": {
+          "$ref": "#/$defs/line"
+        }
+      },
+      "minProperties": 1
+    },
+    "project": {
+      "$ref": "#/$defs/slug"
+    },
+    "environment": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "maxItems": 2,
+      "items": {
+        "enum": ["simulation", "hardware"]
+      }
+    },
+    "embodiment": {
+      "$ref": "#/$defs/tags"
+    },
+    "tasks": {
+      "$ref": "#/$defs/tags"
+    },
+    "platforms": {
+      "$ref": "#/$defs/tags"
+    },
+    "controls": {
+      "$ref": "#/$defs/tags"
+    },
+    "links": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/url"
+        },
+        "demo": {
+          "$ref": "#/$defs/url"
+        },
+        "preview": {
+          "$ref": "#/$defs/url"
+        },
+        "video": {
+          "$ref": "#/$defs/url"
+        },
+        "paper": {
+          "$ref": "#/$defs/url"
+        },
+        "protocol": {
+          "$ref": "#/$defs/url"
+        },
+        "dataset": {
+          "$ref": "#/$defs/url"
+        }
+      },
+      "minProperties": 1
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "instructions": {
+          "$ref": "#/$defs/url"
+        },
+        "demonstrated": {
+          "$ref": "#/$defs/url"
+        },
+        "reproduced": {
+          "$ref": "#/$defs/url"
+        },
+        "benchmarked": {
+          "$ref": "#/$defs/url"
+        },
+        "related": {
+          "$ref": "#/$defs/url"
+        }
+      },
+      "minProperties": 1
+    },
+    "supervision": {
+      "$ref": "#/$defs/line"
+    },
+    "trial": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "$ref": "#/$defs/line"
+        },
+        "task": {
+          "$ref": "#/$defs/line"
+        },
+        "outcome": {
+          "enum": ["success", "failure", "timeout", "interrupted", "unknown"]
+        },
+        "interventions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "observation": {
+          "$ref": "#/$defs/line"
+        },
+        "seconds": {
+          "type": "number",
+          "minimum": 0
+        },
+        "resets": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "prompt": {
+          "$ref": "#/$defs/url"
+        },
+        "layout": {
+          "$ref": "#/$defs/line"
+        },
+        "client": {
+          "$ref": "#/$defs/line"
+        },
+        "scorer": {
+          "$ref": "#/$defs/line"
+        }
+      },
+      "required": ["version", "task", "outcome", "interventions", "observation"]
+    }
+  },
+  "required": ["kind", "name", "url", "added", "description", "evidence"]
+}

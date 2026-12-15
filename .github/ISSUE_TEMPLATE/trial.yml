@@ -1,0 +1,46 @@
+name: Report a run or failure / 提交实验或失败案例
+description: Document one attempt, even if the robot stopped early / 记录一次尝试，也欢迎失败和中断
+title: "[Trial] "
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Public report, video or log / 公开报告、视频或日志
+      description: Redact secrets, faces and private desktop content. / 请先去掉密钥、人脸和私有桌面内容。
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment / 环境
+      options:
+        - Simulation / 仿真
+        - Supervised hardware / 受监督的真机实验
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Project, version, task and controls / 项目、版本、任务与操作方式
+      description: Include the prompt and layout when available. / 可附提示词和场景布局。
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Outcome / 结果
+      options:
+        - Success / 成功
+        - Failure / 失败
+        - Timeout / 超时
+        - Interrupted / 中断
+        - Unknown / 未确定
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: What happened? / 观察到了什么？
+      description: Include human interventions (0 if none), resets, scorer, time and supervision. Distinguish observations from guesses. / 写明人工干预次数（没有填 0）、重置、评分、用时及监督情况。区分观察和推测。
+    validations:
+      required: true

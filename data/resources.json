@@ -1,72 +1,313 @@
 [
   {
-    "name": "Skydive Robot Use",
-    "url": "https://github.com/MuQY1818/Skydive-Robot-Use",
-    "category": "simulation",
-    "en": "A local Franka Panda with discrete steps. Try sorting two cubes, then open a hinged microwave door with wrist rotation.",
-    "zh": "本地 Franka Panda 仿真。先用定步幅按钮分拣两个方块，再转动手腕拉开微波炉门。"
-  },
-  {
-    "name": "robo-panda",
-    "url": "https://github.com/vegetabledogzy/robo-panda",
-    "category": "simulation",
-    "en": "Drag the gripper in a browser. The blind test samples 42 instructions across 28 templates and exports JSON or CSV.",
-    "zh": "在浏览器拖动夹爪。盲测从 28 种模板、42 条指令中抽题，支持导出 JSON 或 CSV。"
-  },
-  {
-    "name": "Meet Skydive",
-    "url": "https://openai.com/index/meet-skydive/",
-    "category": "guide",
-    "en": "How desktop video, voice and pointer actions work together.",
-    "zh": "了解桌面视频、语音和鼠标操作如何配合。"
-  },
-  {
-    "name": "Skydive setup",
-    "url": "https://learn.chatgpt.com/docs/features/skydive",
-    "category": "guide",
-    "en": "Check access and set up the Mac client before running a trial.",
-    "zh": "检查账号是否可用，配置 Mac 客户端。"
-  },
-  {
+    "kind": "guide",
     "name": "Awesome Skydive",
     "url": "https://github.com/Wanli-Lee/awesome-skydive",
+    "added": "2026-12-15",
+    "description": {
+      "en": "A broader collection of desktop use cases for comparison.",
+      "zh": "对照其他桌面任务，寻找可迁移的交互方式。"
+    },
+    "evidence": {
+      "related": "https://github.com/Wanli-Lee/awesome-skydive"
+    },
+    "id": "awesome-skydive",
+    "source": "resources/awesome-skydive.yaml",
     "category": "guide",
     "en": "A broader collection of desktop use cases for comparison.",
     "zh": "对照其他桌面任务，寻找可迁移的交互方式。"
   },
   {
+    "kind": "guide",
+    "name": "Meet Skydive",
+    "url": "https://openai.com/index/meet-skydive/",
+    "added": "2026-12-15",
+    "description": {
+      "en": "How desktop video, voice and pointer actions work together.",
+      "zh": "了解桌面视频、语音和鼠标操作如何配合。"
+    },
+    "evidence": {
+      "related": "https://openai.com/index/meet-skydive/"
+    },
+    "id": "meet-skydive",
+    "source": "resources/meet-skydive.yaml",
+    "category": "guide",
+    "en": "How desktop video, voice and pointer actions work together.",
+    "zh": "了解桌面视频、语音和鼠标操作如何配合。"
+  },
+  {
+    "kind": "tool",
+    "name": "MuJoCo",
+    "url": "https://github.com/google-deepmind/mujoco",
+    "added": "2026-12-15",
+    "description": {
+      "en": "Physics engine used by Skydive Robot Use and robo-panda. Useful for examining contact and friction failures.",
+      "zh": "Skydive Robot Use 和 robo-panda 使用的物理引擎，便于研究接触和摩擦导致的失败。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "evidence": {
+      "related": "https://github.com/google-deepmind/mujoco"
+    },
+    "id": "mujoco",
+    "source": "resources/mujoco.yaml",
+    "category": "building",
+    "en": "Physics engine used by Skydive Robot Use and robo-panda. Useful for examining contact and friction failures.",
+    "zh": "Skydive Robot Use 和 robo-panda 使用的物理引擎，便于研究接触和摩擦导致的失败。"
+  },
+  {
+    "kind": "tool",
+    "name": "MuJoCo Menagerie",
+    "url": "https://github.com/google-deepmind/mujoco_menagerie",
+    "added": "2026-12-15",
+    "description": {
+      "en": "Robot models for new scenes. Check the license of each model before redistribution.",
+      "zh": "可用来搭建新场景的机器人模型，二次分发前请检查各模型的许可。"
+    },
+    "platforms": [
+      "mujoco"
+    ],
+    "evidence": {
+      "related": "https://github.com/google-deepmind/mujoco_menagerie"
+    },
+    "id": "mujoco-menagerie",
+    "source": "resources/mujoco-menagerie.yaml",
+    "category": "building",
+    "en": "Robot models for new scenes. Check the license of each model before redistribution.",
+    "zh": "可用来搭建新场景的机器人模型，二次分发前请检查各模型的许可。"
+  },
+  {
+    "kind": "prompt",
+    "name": "Sort two cubes",
+    "url": "https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt",
+    "added": "2026-12-15",
+    "description": {
+      "en": "Pair each cube with its target zone and stop after releasing and lifting the gripper.",
+      "zh": "把两个方块放进各自的目标区域，松开并抬起夹爪后停止。"
+    },
+    "project": "skydive-robot-use",
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "manipulation",
+      "sorting"
+    ],
+    "controls": [
+      "mouse",
+      "keyboard"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/MuQY1818/Skydive-Robot-Use#用桌面智能体测试"
+    },
+    "id": "panda-blocks",
+    "source": "prompts/panda-blocks.yaml",
+    "category": "prompt",
+    "en": "Pair each cube with its target zone and stop after releasing and lifting the gripper.",
+    "zh": "把两个方块放进各自的目标区域，松开并抬起夹爪后停止。"
+  },
+  {
+    "kind": "prompt",
+    "name": "Open the microwave",
+    "url": "https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt",
+    "added": "2026-12-15",
+    "description": {
+      "en": "Use the vertical handle to open the door, then release it and back away.",
+      "zh": "抓住竖把手拉开微波炉门，松开后退离。"
+    },
+    "project": "skydive-robot-use",
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "manipulation",
+      "door-opening"
+    ],
+    "controls": [
+      "mouse",
+      "keyboard"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/MuQY1818/Skydive-Robot-Use#用桌面智能体测试"
+    },
+    "id": "panda-microwave",
+    "source": "prompts/panda-microwave.yaml",
+    "category": "prompt",
+    "en": "Use the vertical handle to open the door, then release it and back away.",
+    "zh": "抓住竖把手拉开微波炉门，松开后退离。"
+  },
+  {
+    "kind": "project",
+    "name": "robo-panda",
+    "url": "https://github.com/vegetabledogzy/robo-panda",
+    "added": "2026-12-15",
+    "description": {
+      "en": "Drag a gripper in the browser. Sample from 42 instructions across 28 templates and export the blind test as JSON or CSV.",
+      "zh": "在浏览器拖动夹爪。盲测从 28 种模板、42 条指令中抽题，支持导出 JSON 或 CSV。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "pick-and-place"
+    ],
+    "platforms": [
+      "mujoco",
+      "browser"
+    ],
+    "controls": [
+      "mouse"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/vegetabledogzy/robo-panda#在-mac-上交给-skydive"
+    },
+    "links": {
+      "demo": "https://vegetabledogzy.github.io/robo-panda/bench.html",
+      "protocol": "https://github.com/vegetabledogzy/robo-panda/blob/main/docs/BLIND.md"
+    },
+    "id": "robo-panda",
+    "source": "projects/robo-panda/project.yaml",
+    "category": "simulation",
+    "en": "Drag a gripper in the browser. Sample from 42 instructions across 28 templates and export the blind test as JSON or CSV.",
+    "zh": "在浏览器拖动夹爪。盲测从 28 种模板、42 条指令中抽题，支持导出 JSON 或 CSV。"
+  },
+  {
+    "kind": "benchmark",
     "name": "RoboDojo",
     "url": "https://github.com/RoboDojo-Benchmark/RoboDojo",
+    "added": "2026-12-15",
+    "description": {
+      "en": "Official simulation tasks and scoring. A target for a future desktop adapter.",
+      "zh": "官方仿真任务与判分，可作为未来桌面适配的目标。"
+    },
+    "environment": [
+      "simulation",
+      "hardware"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "isaac-sim"
+    ],
+    "evidence": {
+      "related": "https://github.com/RoboDojo-Benchmark/RoboDojo"
+    },
+    "id": "robodojo",
+    "source": "resources/robodojo.yaml",
     "category": "research",
     "en": "Official simulation tasks and scoring. A target for a future desktop adapter.",
     "zh": "官方仿真任务与判分，可作为未来桌面适配的目标。"
   },
   {
+    "kind": "benchmark",
     "name": "RoboProbe",
     "url": "https://github.com/RoboProbe/RoboProbe",
+    "added": "2026-12-15",
+    "description": {
+      "en": "Compare desktop inputs with model-generated end-effector targets.",
+      "zh": "可用来对照桌面操作与模型直接输出末端位姿两种方式。"
+    },
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo"
+    ],
+    "evidence": {
+      "related": "https://github.com/RoboProbe/RoboProbe"
+    },
+    "id": "roboprobe",
+    "source": "resources/roboprobe.yaml",
     "category": "research",
     "en": "Compare desktop inputs with model-generated end-effector targets.",
     "zh": "可用来对照桌面操作与模型直接输出末端位姿两种方式。"
   },
   {
+    "kind": "project",
+    "name": "Skydive Robot Use",
+    "url": "https://github.com/MuQY1818/Skydive-Robot-Use",
+    "added": "2026-12-15",
+    "description": {
+      "en": "A local Franka Panda with discrete steps. Try sorting two cubes, then open a hinged microwave door with wrist rotation.",
+      "zh": "用按键或按钮控制 Franka Panda。先分拣两个方块，再转动手腕拉开微波炉门。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "sorting",
+      "door-opening"
+    ],
+    "platforms": [
+      "mujoco",
+      "tkinter"
+    ],
+    "controls": [
+      "keyboard",
+      "mouse"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/MuQY1818/Skydive-Robot-Use#用桌面智能体测试"
+    },
+    "links": {
+      "preview": "https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/screenshots/opening.png"
+    },
+    "id": "skydive-robot-use",
+    "source": "projects/skydive-robot-use/project.yaml",
+    "category": "simulation",
+    "en": "A local Franka Panda with discrete steps. Try sorting two cubes, then open a hinged microwave door with wrist rotation.",
+    "zh": "用按键或按钮控制 Franka Panda。先分拣两个方块，再转动手腕拉开微波炉门。"
+  },
+  {
+    "kind": "guide",
+    "name": "Skydive setup",
+    "url": "https://learn.chatgpt.com/docs/features/skydive",
+    "added": "2026-12-15",
+    "description": {
+      "en": "Check access and set up the Mac client before running a trial.",
+      "zh": "检查账号是否可用，配置 Mac 客户端。"
+    },
+    "evidence": {
+      "related": "https://learn.chatgpt.com/docs/features/skydive"
+    },
+    "id": "skydive-setup",
+    "source": "resources/skydive-setup.yaml",
+    "category": "guide",
+    "en": "Check access and set up the Mac client before running a trial.",
+    "zh": "检查账号是否可用，配置 Mac 客户端。"
+  },
+  {
+    "kind": "paper",
     "name": "An Unexpected Robot Policy",
     "url": "https://arxiv.org/abs/2609.24170",
+    "added": "2026-12-15",
+    "description": {
+      "en": "GPT-6 Astra on RoboDojo. The paper used a tool interface, so its scores belong to a separate experimental condition.",
+      "zh": "GPT-6 Astra 在 RoboDojo 上的研究。论文使用工具调用，成绩需与桌面实验分开统计。"
+    },
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo"
+    ],
+    "evidence": {
+      "related": "https://arxiv.org/abs/2609.24170"
+    },
+    "id": "unexpected-robot-policy",
+    "source": "papers/unexpected-robot-policy.yaml",
     "category": "research",
     "en": "GPT-6 Astra on RoboDojo. The paper used a tool interface, so its scores belong to a separate experimental condition.",
     "zh": "GPT-6 Astra 在 RoboDojo 上的研究。论文使用工具调用，成绩需与桌面实验分开统计。"
-  },
-  {
-    "name": "MuJoCo",
-    "url": "https://github.com/google-deepmind/mujoco",
-    "category": "building",
-    "en": "Physics engine used by both demos. Useful for examining contact and friction failures.",
-    "zh": "两个项目共用的物理引擎，便于研究接触和摩擦导致的失败。"
-  },
-  {
-    "name": "MuJoCo Menagerie",
-    "url": "https://github.com/google-deepmind/mujoco_menagerie",
-    "category": "building",
-    "en": "Robot models for new scenes. Check the license of each model before redistribution.",
-    "zh": "可用来搭建新场景的机器人模型，二次分发前请检查各模型的许可。"
   }
 ]

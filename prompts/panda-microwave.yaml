@@ -1,0 +1,13 @@
+kind: prompt
+name: Open the microwave
+url: https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt
+added: 2026-12-15
+description:
+  en: Use the vertical handle to open the door, then release it and back away.
+  zh: 抓住竖把手拉开微波炉门，松开后退离。
+project: skydive-robot-use
+environment: [simulation]
+tasks: [manipulation, door-opening]
+controls: [mouse, keyboard]
+evidence:
+  instructions: https://github.com/MuQY1818/Skydive-Robot-Use#用桌面智能体测试

@@ -1,10 +1,90 @@
-# Add a resource · 投稿指南
+# Contribute · 参与共建
 
-Open an issue using the resource form or send a pull request. English and Chinese submissions are both welcome. / 可以提交 Issue 或 PR，中文和英文均可。
+**[Suggest a resource / 推荐资源](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)** · **[Report an experiment or failure / 提交实验或失败案例](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=trial.yml)**
 
-1. Link the primary repository, report or public demo. Include the specific page that mentions Skydive. / 附原始链接和提到 Skydive 的具体页面。
-2. Describe the robot, task, observations, controls and whether the environment is simulated. / 写明机器人、任务、观测、控制方式和仿真或真机环境。
-3. Distinguish instructions, author demonstrations and independent reproduction. For a result, add a [trial card](docs/trials.md) and public evidence. A failed attempt is useful. / 区分操作说明、作者演示和独立复现。提交成绩时请附实验卡和公开证据，失败也欢迎。
-4. Remove credentials, personal data and unrelated desktop content from evidence. / 请清理密钥、个人信息和无关桌面画面。
+An issue is enough. Share a public link and explain the connection to Skydive in English or Chinese. A maintainer can turn it into a catalog entry. No local setup is required. For a correction, link the existing entry and explain what changed.
 
-For a PR, update both READMEs and `data/resources.json`. Use `simulation` or `hardware` only for projects with explicit Skydive instructions or evidence. Use `guide`, `research` or `building` for context. Run `python3 check.py` before submitting. / PR 请同步更新双语首页和数据文件，执行本地检查。没有明确 Skydive 操作说明或证据的项目请放在背景资料区。
+可以只发 Issue，用中文或英文介绍资源与 Skydive 的关系并附公开链接。维护者可以代为收录，无需安装环境。纠错时请附现有条目和变更说明。
+
+## One file per PR entry · 每条投稿一个文件
+
+1. Search [the catalog](data/resources.json) by name and URL. Prefer an update to a duplicate. / 按名称和网址查重，已有项目优先更新。
+2. Choose the path below. Replace `id` with a unique, stable lowercase slug such as `panda-door-01`. GitHub's **Add file → Create new file** accepts the entire path, even for a new directory. / 选择下表路径并替换 `id`。可以在 GitHub 网页直接输入完整路径创建目录和文件。
+3. Copy an example. Use only plain text in descriptions. Supply `en`, `zh` or both. If only one is present the other page marks the original language. / 复制示例，简介使用纯文本，中英至少填写一种。缺少译文时另一版会标注原文语言。
+4. Commit the YAML only. CI validates it and attaches the rendered pages and JSON as the **catalog** artifact. After merge the bot refreshes all three files. / 只提交 YAML，在 Actions 的 **catalog** 产物中预览。合并后机器人会更新两个首页和 JSON。
+
+| Kind / 类型 | Path / 路径 | Example / 示例 |
+| --- | --- | --- |
+| `project` 项目 | `projects/id/project.yaml` | [Skydive Robot Use](projects/skydive-robot-use/project.yaml) |
+| `experiment` 实验 | `experiments/id.yaml` | [Trial / 实验](docs/trials.md) |
+| `failure` 失败案例 | `failures/id.yaml` | [Failure / 失败](docs/trials.md) |
+| `paper` 论文 | `papers/id.yaml` | [Research / 论文](papers/unexpected-robot-policy.yaml) |
+| `video` 视频 | `videos/id.yaml` | [Video / 视频](#video) |
+| `prompt` 提示词 | `prompts/id.yaml` | [Panda prompt / 示例](prompts/panda-blocks.yaml) |
+| `guide`, `benchmark`, `tool`, `dataset` | `resources/id.yaml` | [Guide / 指南](resources/skydive-setup.yaml) |
+
+Use `added` for the date submitted (YYYY-MM-DD). One primary HTTPS URL per entry. A follow-up can reference a stable section of the source, a public issue or a separate report. If a trial is a failure, record it once under either experiments or failures. Give videos and prompts their own public URLs. Link material instead of uploading large media, private logs or copied assets.
+
+`added` 填投稿日期。每条记录使用唯一的 HTTPS 主链接。同一项目下的补充材料可以链接到独立章节、公开 Issue 或报告。同一次失败不重复投到两个目录。视频、提示词请链接原始页面，勿直接上传大文件、私有日志或无权转载的素材。
+
+## Video
+
+Example only / 格式示例。Replace the URLs, names and date before submitting. / 投稿前请替换链接、名称和日期。
+
+```yaml
+kind: video
+name: Example tabletop recording
+url: https://example.org/tabletop/recording
+added: 2026-12-15
+description:
+  zh: 在仿真中尝试抓取方块，画面包含鼠标操作和抓取结果。
+environment: [simulation]
+tasks: [manipulation]
+controls: [mouse]
+evidence:
+  demonstrated: https://example.org/tabletop/recording
+```
+
+## Tags and evidence · 标签和证据
+
+Each project needs `environment`, `embodiment`, `tasks` and `controls`. Add `platforms` when known. Other entries can link back with `project: skydive-robot-use`. Use the project ID from the directory name. This link is optional so work outside an existing project is welcome.
+
+项目必须填环境、机器人形态、任务和操作方式，已知平台时也请填写。其他类型可用 `project` 关联现有项目的目录名，独立投稿无需创建父项目。
+
+| Field / 字段 | Values / 示例 |
+| --- | --- |
+| environment | `[simulation]`, `[hardware]` or both for a project / 项目可以同时包含两者 |
+| embodiment | `[single-arm, dual-arm, humanoid, quadruped, mobile-robot, drone, dexterous-hand]` |
+| tasks | `[manipulation, navigation, locomotion, long-horizon, data-collection]` |
+| platforms | `[mujoco, isaac-sim, genesis, ros2, browser]` |
+| controls | `[keyboard, mouse, gui, teleoperation]` |
+
+Except for environment, tags can be extended with lowercase words and hyphens. For Skydive work involving hardware add `supervision` and describe human oversight. A maintainer checks the underlying evidence before accepting a claim. / 除环境外，标签可以用小写字母、数字和连字符扩展。涉及 Skydive 真机操作的记录请用 `supervision` 说明人工监督情况，维护者会审核证据。
+
+Each evidence key points to a public source. Multiple keys are welcome except for `related`, which stands alone. Evidence describes what is documented, independent of whether the attempt succeeded.
+
+每项证据都需要公开链接，可以同时提供多种证据。`related` 只能独立使用。证据类型与任务成功与否分别记录。
+
+| Key | Use / 使用条件 |
+| --- | --- |
+| `instructions` | Explicit Skydive workflow / 明确的 Skydive 操作说明 |
+| `demonstrated` | Author's recording or documented attempt / 作者演示或过程记录 |
+| `reproduced` | Independent attempt with setup and outcome / 有配置和结果的独立复现 |
+| `benchmarked` | Scored evaluation with protocol and raw counts / 有评测协议和原始计数的量化结果 |
+| `related` | Background paper, tool, benchmark, guide or dataset / 仅作背景的论文、工具、基准、指南或数据集 |
+
+## Local checks · 本地检查
+
+Use Python 3.10+ from the repository root. / 在仓库根目录使用 Python 3.10 及以上版本。
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python check.py
+python -m unittest discover -s tests -v
+```
+
+[Entry schema](schemas/entry.schema.json) · [Review and publishing guide / 审核与发布](docs/maintainers.md)
+
+Only submit original catalog text you can share under [CC0](LICENSE). External work stays with its creators. Do not include secrets, private addresses or identifying information in screenshots or logs. / 原创条目说明按 CC0 分享，引用材料保留原作者许可。请清理截图和日志中的密钥、内部地址和个人信息。

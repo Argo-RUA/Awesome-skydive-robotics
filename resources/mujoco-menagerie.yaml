@@ -1,0 +1,10 @@
+kind: tool
+name: MuJoCo Menagerie
+url: https://github.com/google-deepmind/mujoco_menagerie
+added: 2026-12-15
+description:
+  en: Robot models for new scenes. Check the license of each model before redistribution.
+  zh: 可用来搭建新场景的机器人模型，二次分发前请检查各模型的许可。
+platforms: [mujoco]
+evidence:
+  related: https://github.com/google-deepmind/mujoco_menagerie

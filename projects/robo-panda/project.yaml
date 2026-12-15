@@ -1,0 +1,17 @@
+kind: project
+name: robo-panda
+url: https://github.com/vegetabledogzy/robo-panda
+added: 2026-12-15
+description:
+  en: Drag a gripper in the browser. Sample from 42 instructions across 28 templates and export the blind test as JSON or CSV.
+  zh: 在浏览器拖动夹爪。盲测从 28 种模板、42 条指令中抽题，支持导出 JSON 或 CSV。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation, pick-and-place]
+platforms: [mujoco, browser]
+controls: [mouse]
+evidence:
+  instructions: https://github.com/vegetabledogzy/robo-panda#在-mac-上交给-skydive
+links:
+  demo: https://vegetabledogzy.github.io/robo-panda/bench.html
+  protocol: https://github.com/vegetabledogzy/robo-panda/blob/main/docs/BLIND.md

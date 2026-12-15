@@ -1,46 +1,66 @@
-# One task, one record · 单次实验记录
+# Record one attempt · 记录一次尝试
 
-Use the upstream benchmark's own instructions and scorer whenever available. This page describes the metadata needed to interpret a run. It does not define a new benchmark.
+**[Submit without Git / 直接提交 Issue](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=trial.yml)** · [Contributor guide / 投稿指南](../CONTRIBUTING.md)
 
-优先使用原项目的提示词和判分规则。以下模板用于说明一次实验的条件，方便其他人判断结果是否可比。
+Use the original scorer when available. Save the task, initial layout, project version, visible cameras, allowed controls and time limit. Start a fresh session with solution notes and logs out of view. Record any intervention or reset, including zero. Remove private data before sharing links.
 
-## Before starting · 开始前
+优先使用原项目的判分方式，保存任务、初始布局、版本、可见相机、允许的操作和时限。新开会话并隐藏攻略和日志，记录包括零次在内的人工干预和重置次数。发布前请清理隐私信息。
 
-- Save the project commit, task and initial layout or seed. If a link resamples a layout, record that fact. / 记下版本、任务和布局。链接会重新抽题时请注明。
-- Use a fresh session. Keep solution notes, logs and unrelated private windows out of view. / 使用新会话，隐藏攻略、日志和私人窗口。
-- Set a time limit in advance. Record the client version, speed setting, visible cameras and permitted inputs. / 提前约定时间上限，记录客户端版本、速度档位、可见相机和允许的输入。
+## Experiment · 实验
 
-## Trial card · 可复制模板
+Save as `experiments/your-id.yaml`. Both examples on this page are fictional format examples and are excluded from the catalog. Use one public report URL per attempt. / 文件放在 `experiments/your-id.yaml`。本页两个例子都是虚构的格式示例，不计入目录。每次尝试应有独立的公开报告链接。
 
 ```yaml
-project_url:
-commit_or_version:
-task:
-layout_or_seed:
-environment: simulation
-operator: Skydive
-client_version_and_speed:
-visible_observations:
-allowed_controls:
-prompt_or_link:
-time_limit_seconds:
-elapsed_wall_seconds:
-simulated_seconds:
-action_count_and_unit:
-human_interventions:
-resets:
-outcome: # success | failure | timeout | interrupted | unknown
-scorer_and_raw_result:
-evidence_url:
-failure_observation:
+kind: experiment
+name: Example lift attempt
+url: https://example.org/reports/lift-01
+added: 2026-12-15
+description:
+  en: Lift one cube and hold it for two seconds.
+environment: [simulation]
+controls: [keyboard]
+tasks: [manipulation]
+evidence:
+  reproduced: https://example.org/reports/lift-01
+trial:
+  version: "v1.0"
+  task: Lift one cube
+  layout: seed-13
+  client: Skydive on macOS
+  outcome: success
+  interventions: 0
+  resets: 0
+  seconds: 43
+  scorer: Two seconds above the marked line
+  observation: The cube stayed above the line for three seconds.
 ```
 
-## After the run · 完成后
+## Failure · 失败案例
 
-Keep the first attempt even if a retry works. Report successes and total starts together. Flag interrupted trials and assisted runs separately. Compare action counts only when one action means the same thing. A drag can contain hundreds of pointer updates.
+Save as `failures/your-id.yaml`. Describe what you observed at the point of failure. Separate suspected causes from observations. / 文件放在 `failures/your-id.yaml`。说明失败发生时画面里出现了什么，把推测与实际观察分开。
 
-保留第一次尝试，包括失败。汇报成功数与总启动次数，单列中断和人工干预。一次拖动可能产生几百次指针更新，比较动作数前先统一口径。
+```yaml
+kind: failure
+name: Example missed handle
+url: https://example.org/reports/door-02
+added: 2026-12-15
+description:
+  zh: 尝试开门时夹爪在把手上方闭合。
+environment: [simulation]
+controls: [mouse]
+evidence:
+  demonstrated: https://example.org/reports/door-02
+trial:
+  version: "v1.0"
+  task: 拉开柜门
+  outcome: failure
+  interventions: 0
+  observation: 夹爪闭合时没有接触把手，门角度保持不变。
+```
 
-**Example observation / 观察描述示例** — “The fingers closed above the handle. The door angle stayed unchanged.” This is an illustration of wording, not a recorded trial. “夹爪在把手上方闭合，门角度没有变化。” 这只是写法示例。
+## Interpreting a trial · 如何解读
 
-For physical robots, link an existing supervised report and describe operator intervention. The simulation instructions here cover software only. / 真机条目请引用已有的受监督实验并注明人工干预情况。本文的复现说明仅适用于仿真。
+- Use `success`, `failure`, `timeout`, `interrupted` or `unknown`. Failure entries accept only `failure`, `timeout` and `interrupted`. / 失败案例限失败、超时或中断。结果未确定的尝试可以记为实验。
+- Record one environment per file. Include `supervision` for hardware. In `trial`, `version`, `task`, `outcome`, `interventions` and `observation` are required. `seconds` measures wall time. Put a prompt URL in `trial.prompt` if public. / 每条记录只对应一种环境。真机需说明监督方式。保留版本、任务、结果、干预次数和观察记录。用时按实际经过时间计算，可附公开提示词链接。
+- Keep the first attempt even when a retry works. Put action units, simulation time, full scoring data and raw counts in the linked report. A drag may contain many pointer updates. / 重试成功后仍应保留首试结果。动作统计口径、仿真时间、原始分数与总次数写进链接中的报告。一次拖动可能包含许多指针更新。
+- Link an existing supervised hardware report only. These instructions cover reporting and simulation. / 真机条目请引用已有的受监督实验，本文只涉及记录方式与仿真。

@@ -1,0 +1,10 @@
+kind: tool
+name: MuJoCo
+url: https://github.com/google-deepmind/mujoco
+added: 2026-12-15
+description:
+  en: Physics engine used by Skydive Robot Use and robo-panda. Useful for examining contact and friction failures.
+  zh: Skydive Robot Use 和 robo-panda 使用的物理引擎，便于研究接触和摩擦导致的失败。
+environment: [simulation]
+evidence:
+  related: https://github.com/google-deepmind/mujoco

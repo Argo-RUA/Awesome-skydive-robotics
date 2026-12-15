@@ -1,28 +1,65 @@
-"""Check the catalog and local links without network access."""
-import json
+"""Validate a contribution, refresh the three views, or audit a published checkout."""
+import argparse
 import re
+import sys
 from pathlib import Path
 from urllib.parse import urlsplit
 from xml.etree import ElementTree
 
-root = Path(__file__).resolve().parent
-items = json.loads((root / "data/resources.json").read_text(encoding="utf8"))
-seen = set()
-for item in items:
-    url = item["url"]
-    assert urlsplit(url).scheme == "https" and urlsplit(url).hostname, url
-    assert url not in seen, url
-    seen.add(url)
-    assert item["category"] in {"simulation", "hardware", "research", "guide", "building"}
-    for file, lang in [("README.md", "en"), ("README.zh-CN.md", "zh")]:
-        page = (root / file).read_text(encoding="utf8")
-        assert f"[{item['name']}]({url})" in page, (file, url)
-        assert item[lang].strip() and item[lang] in page, (file, item["name"])
+from scripts.catalog import ROOT, load
+from scripts.generate import outputs
 
-for path in root.rglob("*.md"):
-    for link in re.findall(r"\]\(([^)]+)\)", path.read_text(encoding="utf8")):
-        parts = urlsplit(link)
-        if not parts.scheme and parts.path:
-            assert (path.parent / parts.path).is_file(), (path, link)
-ElementTree.parse(root / "assets/cover.svg")
-print(f"OK: {len(seen)} resources, bilingual descriptions, local links and SVG")
+
+def check_links(rendered):
+    docs = {p.relative_to(ROOT).as_posix(): p.read_text(encoding="utf-8")
+            for folder in (ROOT, ROOT / "docs", ROOT / ".github")
+            for p in folder.glob("*.md") if p.name not in rendered}
+    docs.update({p: text for p, text in rendered.items() if p.endswith(".md")})
+    for name, text in docs.items():
+        for url in re.findall(r"(?<!\\)\]\(([^)]+)\)", text):
+            parts = urlsplit(url)
+            if parts.scheme:
+                continue
+            target = (ROOT / Path(name).parent / parts.path).resolve() if parts.path else ROOT / name
+            if not target.is_relative_to(ROOT) or not target.is_file():
+                raise ValueError(f"{name}: missing local link {url}")
+            if parts.fragment:
+                page = docs.get(target.relative_to(ROOT).as_posix())
+                if page is not None:
+                    ids = {h.lower().replace(" ", "-") for h in re.findall(r"^#+ (.+)$", page, re.M)}
+                    if parts.fragment not in ids:
+                        raise ValueError(f"{name}: missing heading {url}")
+    ElementTree.parse(ROOT / "assets/cover.svg")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--write", action="store_true", help="rebuild generated files")
+    mode.add_argument("--strict", action="store_true", help="fail if generated files are stale")
+    args = parser.parse_args()
+    items = load()
+    rendered = outputs(items)
+    check_links(rendered)
+    changed = []
+    for name, content in rendered.items():
+        path = ROOT / name
+        if path.is_symlink() or path.parent.is_symlink():
+            raise ValueError(f"unexpected symlink: {name}")
+        if not path.exists() or path.read_bytes() != content.encode("utf-8"):
+            changed.append(name)
+            if args.write:
+                path.parent.mkdir(exist_ok=True)
+                path.write_bytes(content.encode("utf-8"))
+    if changed:
+        if args.strict:
+            raise ValueError("stale views, run python3 check.py --write: " + ", ".join(changed))
+        print("Rebuilt:" if args.write else "Regenerated after merge:", ", ".join(changed))
+    print(f"OK: {len(items)} entries, references, bilingual views and local links")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (ValueError, OSError, ElementTree.ParseError) as exc:
+        sys.exit(str(exc))

@@ -1,0 +1,11 @@
+kind: paper
+name: An Unexpected Robot Policy
+url: https://arxiv.org/abs/2609.24170
+added: 2026-12-15
+description:
+  en: GPT-6 Astra on RoboDojo. The paper used a tool interface, so its scores belong to a separate experimental condition.
+  zh: GPT-6 Astra 在 RoboDojo 上的研究。论文使用工具调用，成绩需与桌面实验分开统计。
+tasks: [manipulation]
+platforms: [robodojo]
+evidence:
+  related: https://arxiv.org/abs/2609.24170

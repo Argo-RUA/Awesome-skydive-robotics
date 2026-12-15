@@ -1,0 +1,157 @@
+"""Read one safe, independently reviewable YAML file per entry."""
+import json
+import math
+import re
+from datetime import date
+from pathlib import Path
+from urllib.parse import urlsplit
+
+import yaml
+from jsonschema import Draft202012Validator, FormatChecker
+
+ROOT = Path(__file__).resolve().parents[1]
+SCHEMA = json.loads((ROOT / "schemas/entry.schema.json").read_text(encoding="utf-8"))
+VALIDATOR = Draft202012Validator(SCHEMA, format_checker=FormatChecker())
+FOLDERS = {
+    "project": "projects", "experiment": "experiments", "failure": "failures",
+    "prompt": "prompts", "paper": "papers", "video": "videos",
+    "tool": "resources", "guide": "resources", "benchmark": "resources",
+    "dataset": "resources",
+}
+RUNS = {"experiment", "failure"}
+
+
+class EntryLoader(yaml.SafeLoader):
+    """Keep dates as strings and reject ambiguous or recursive YAML."""
+
+    def compose_node(self, parent, index):
+        if self.check_event(yaml.AliasEvent):
+            raise ValueError("YAML aliases are not allowed")
+        return super().compose_node(parent, index)
+
+    def construct_mapping(self, node, deep=False):
+        seen = set()
+        for key, _ in node.value:
+            if not isinstance(key, yaml.ScalarNode) or key.tag != "tag:yaml.org,2002:str":
+                raise ValueError("use plain string keys")
+            if key.value in seen:
+                raise ValueError(f"duplicate YAML key: {key.value}")
+            seen.add(key.value)
+        return super().construct_mapping(node, deep)
+
+
+EntryLoader.add_constructor("tag:yaml.org,2002:timestamp", EntryLoader.construct_scalar)
+
+
+def url_key(value):
+    """Ignore URL spelling differences without merging distinct prompt files."""
+    parsed = urlsplit(value)
+    if not parsed.hostname or parsed.username is not None or parsed.port == 0:
+        raise ValueError("use a public HTTPS URL without credentials")
+    host = parsed.hostname
+    path = parsed.path.rstrip("/")
+    if host in ("github.com", "www.github.com"):
+        host = "github.com"
+        pieces = path.split("/")
+        if len(pieces) >= 3:
+            pieces[1] = pieces[1].lower()
+            pieces[2] = pieces[2].lower().removesuffix(".git")
+            path = "/".join(pieces)
+    return host, parsed.port or 443, path, parsed.query, parsed.fragment
+
+
+def require(entry, fields):
+    missing = set(fields) - entry.keys()
+    if missing:
+        raise ValueError("missing fields: " + ", ".join(sorted(missing)))
+
+
+def validate(entry):
+    """Check the schema first, then rules that depend on the type of claim."""
+    error = next(VALIDATOR.iter_errors(entry), None)
+    if error:
+        raise ValueError(f"{error.json_path}: {error.message}")
+    for url in [entry["url"], *entry["evidence"].values(), *entry.get("links", {}).values()]:
+        url_key(url)
+    kind = entry["kind"]
+    evidence = set(entry["evidence"])
+    if "related" in evidence:
+        if len(evidence) != 1 or kind in RUNS | {"project", "prompt", "video"}:
+            raise ValueError("related is exclusive and only for background resources")
+    elif "hardware" in entry.get("environment", []):
+        require(entry, ["supervision"])
+    if kind == "project":
+        require(entry, ["environment", "embodiment", "tasks", "controls"])
+        if "project" in entry:
+            raise ValueError("a project cannot be a child of another project")
+    if kind == "video" and not evidence.intersection({"demonstrated", "reproduced", "benchmarked"}):
+        raise ValueError("a video needs demo or run evidence")
+    if kind in RUNS:
+        require(entry, ["environment", "controls", "trial"])
+        if len(entry["environment"]) != 1:
+            raise ValueError("record one environment per trial")
+        if not evidence.intersection({"demonstrated", "reproduced", "benchmarked"}):
+            raise ValueError("a trial needs demo or run evidence")
+        trial = entry["trial"]
+        if kind == "failure" and trial["outcome"] not in {"failure", "timeout", "interrupted"}:
+            raise ValueError("a failure needs outcome failure, timeout or interrupted")
+        if "prompt" in trial:
+            url_key(trial["prompt"])
+        if not math.isfinite(trial.get("seconds", 0)):
+            raise ValueError("trial seconds must be finite")
+    elif "trial" in entry:
+        raise ValueError("only an experiment or failure can have a trial")
+
+
+def read_entry(path, root):
+    if path.is_symlink() or path.stat().st_size > 65536:
+        raise ValueError("use a regular YAML file up to 64 KiB")
+    entry = yaml.load(path.read_text(encoding="utf-8"), Loader=EntryLoader)
+    validate(entry)
+    kind = entry["kind"]
+    slug = path.parent.name if kind == "project" else path.stem
+    if not re.fullmatch(SCHEMA["$defs"]["slug"]["pattern"], slug) or len(slug) > 72:
+        raise ValueError("use a lowercase hyphenated ID (max 72 characters)")
+    expected = Path(FOLDERS[kind]) / (f"{slug}/project.yaml" if kind == "project" else f"{slug}.yaml")
+    if path.relative_to(root) != expected:
+        raise ValueError(f"expected path {expected}")
+    return dict(entry, id=slug, source=expected.as_posix())
+
+
+def load(root=ROOT):
+    entries, urls, errors = {}, {}, []
+    folders = set(FOLDERS.values())
+    for top in root.iterdir():
+        if top.name.startswith(".") or top.name in folders or top.name in {"venv", "node_modules"}:
+            continue
+        for path in (top.rglob("*") if top.is_dir() else [top]):
+            if path.suffix.lower() in {".yml", ".yaml"} and path.is_file():
+                errors.append(f"{path.relative_to(root)}: unknown catalog folder, see CONTRIBUTING.md")
+    for folder in sorted(folders):
+        for path in sorted((root / folder).rglob("*")):
+            if path.is_dir():
+                continue
+            rel = path.relative_to(root)
+            try:
+                item = read_entry(path, root)
+                key = url_key(item["url"])
+                if item["id"] in entries:
+                    raise ValueError(f"duplicate ID from {entries[item['id']]['source']}")
+                if key in urls:
+                    raise ValueError(f"duplicate primary URL from {urls[key]}")
+                entries[item["id"]] = item
+                urls[key] = rel
+            except (ValueError, yaml.YAMLError, OSError, RecursionError, OverflowError) as exc:
+                errors.append(f"{rel}: {exc}")
+    for item in entries.values():
+        if "project" in item:
+            parent = entries.get(item["project"])
+            if not parent or parent["kind"] != "project":
+                errors.append(f"{item['source']}: unknown project {item['project']}")
+            elif not set(item.get("environment", [])) <= set(parent["environment"]):
+                errors.append(f"{item['source']}: environment conflicts with parent project")
+    if errors:
+        raise ValueError("\n".join(errors))
+    if not entries:
+        raise ValueError("empty catalog")
+    return sorted(entries.values(), key=lambda x: (-date.fromisoformat(x["added"]).toordinal(), x["id"]))

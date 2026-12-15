@@ -1,28 +1,49 @@
-name: Resource / 收录项目
-description: Suggest an experiment, guide or research link / 推荐实验、指南或研究
+name: Suggest a resource / 推荐资源
+description: Share a project, paper, video, prompt or other resource / 推荐项目、论文、视频、提示词等
 title: "[Resource] "
 body:
-  - type: input
-    id: source
+  - type: dropdown
+    id: kind
     attributes:
-      label: Primary URL / 原始链接
+      label: What are you sharing? / 投稿类型
+      options:
+        - Project / 项目
+        - Paper / 论文
+        - Video / 视频
+        - Prompt / 提示词
+        - Benchmark / 评测基准
+        - Dataset / 数据集
+        - Guide / 教程
+        - Tool / 工具
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Original public link / 公开原始链接
+      placeholder: https://github.com/owner/project
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What does it do? / 工作简介
+      description: English or Chinese. Mention the robot, task, controls and connection to Skydive. / 中英任选，说明机器人、任务、操作方式和与 Skydive 的关系。
     validations:
       required: true
   - type: dropdown
     id: evidence
     attributes:
-      label: Evidence / 证据
+      label: Available evidence / 已有证据
+      multiple: true
       options:
         - Instructions / 操作说明
         - Author demo / 作者演示
         - Independent run / 独立复现
-        - Related resource / 相关资料
-    validations:
-      required: true
+        - Scored evaluation / 量化评测
+        - Background only / 仅背景资料
   - type: textarea
-    id: observations
+    id: sources
     attributes:
-      label: Robot, task, environment, controls and evidence / 机器人、任务、环境、控制方式与证据
-      description: Include a trial card for results. Remove private information. / 成绩请附实验卡，删除隐私信息。
-    validations:
-      required: true
+      label: Evidence and credits / 证据与署名
+      description: Link the relevant section or timestamp. For hardware, describe supervision. Remove private data. / 可以附章节或时间戳。真机请说明监督方式，移除隐私信息。

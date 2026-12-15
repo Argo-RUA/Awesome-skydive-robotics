@@ -1,0 +1,16 @@
+kind: project
+name: Skydive Robot Use
+url: https://github.com/MuQY1818/Skydive-Robot-Use
+added: 2026-12-15
+description:
+  en: A local Franka Panda with discrete steps. Try sorting two cubes, then open a hinged microwave door with wrist rotation.
+  zh: 用按键或按钮控制 Franka Panda。先分拣两个方块，再转动手腕拉开微波炉门。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [manipulation, sorting, door-opening]
+platforms: [mujoco, tkinter]
+controls: [keyboard, mouse]
+evidence:
+  instructions: https://github.com/MuQY1818/Skydive-Robot-Use#用桌面智能体测试
+links:
+  preview: https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/screenshots/opening.png

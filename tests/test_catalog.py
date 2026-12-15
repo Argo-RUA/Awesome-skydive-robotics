@@ -1,0 +1,170 @@
+"""Examples and concurrent submissions are tested without changing the checkout."""
+import json
+import re
+import tempfile
+import unittest
+from pathlib import Path
+
+import yaml
+
+from scripts.catalog import ROOT, FOLDERS, EntryLoader, VALIDATOR, load
+from scripts.generate import PAGES, SECTIONS, outputs
+
+
+def samples():
+    for doc in ("CONTRIBUTING.md", "docs/trials.md"):
+        text = (ROOT / doc).read_text(encoding="utf-8")
+        for block in re.findall(r"```yaml\n(.*?)```", text, re.S):
+            yield yaml.load(block, Loader=EntryLoader)
+
+
+class CatalogTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        self.example = {x["kind"]: x for x in samples()}
+
+    def put(self, name, item):
+        path = self.root / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        text = item if isinstance(item, str) else yaml.safe_dump(item, allow_unicode=True)
+        path.write_text(text, encoding="utf-8")
+
+    def project(self, slug, **changes):
+        url = "https://github.com/test/" + slug
+        item = dict(kind="project", name=slug, url=url, added="2026-12-15",
+                    description={"en": "Move one cube"}, evidence={"instructions": url},
+                    environment=["simulation"], embodiment=["dual-arm"],
+                    tasks=["manipulation"], controls=["mouse"])
+        item.update(changes)
+        self.put(f"projects/{slug}/project.yaml", item)
+
+    def test_schema_and_sections_agree(self):
+        VALIDATOR.check_schema(VALIDATOR.schema)
+        self.assertEqual(set(SECTIONS), set(FOLDERS))
+        self.assertEqual(set(FOLDERS), set(VALIDATOR.schema["properties"]["kind"]["enum"]))
+
+    def test_documented_examples_are_accepted(self):
+        self.assertEqual(set(self.example), {"experiment", "failure", "video"})
+        for kind, sample in self.example.items():
+            self.put(f"{FOLDERS[kind]}/example-{kind}.yaml", sample)
+        views = outputs(load(self.root))
+        self.assertIn("**失败**", views["README.zh-CN.md"])
+        self.assertIn("**Success**", views["README.md"])
+        self.assertIn("(ZH)", views["README.md"])
+        self.assertIn("(EN)", views["README.zh-CN.md"])
+
+    def test_two_independent_submissions_combine_deterministically(self):
+        self.project("beta")
+        self.project("alpha")
+        self.assertEqual([e["id"] for e in load(self.root)], ["alpha", "beta"])
+        self.assertEqual(len(list(self.root.rglob("*.yaml"))), 2)
+        rendered = outputs(load(self.root))
+        self.assertEqual(rendered, outputs(load(self.root)))
+        for page in PAGES.values():
+            for name in ("alpha", "beta"):
+                self.assertIn(f"(projects/{name}/project.yaml)", rendered[page])
+
+    def test_one_source_controls_each_view_and_removal(self):
+        self.project("alpha")
+        self.project("beta")
+        self.project("alpha", description={"zh": "描述更新"})
+        before = outputs(load(self.root))
+        (self.root / "projects/alpha/project.yaml").unlink()
+        after = outputs(load(self.root))
+        for file in before:
+            self.assertIn("描述更新", before[file])
+            self.assertNotIn("描述更新", after[file])
+            self.assertNotIn("projects/alpha/", after[file])
+
+    def test_normalized_duplicate(self):
+        self.project("alpha")
+        self.project("beta", url="https://github.com/TEST/ALPHA.git/")
+        with self.assertRaisesRegex(ValueError, "duplicate primary URL"):
+            load(self.root)
+
+    def test_duplicate_ids_across_types(self):
+        self.project("alpha")
+        self.put("videos/alpha.yaml", self.example["video"])
+        with self.assertRaisesRegex(ValueError, "duplicate ID"):
+            load(self.root)
+
+    def test_duplicate_key_or_alias(self):
+        for value in ("name: A\nname: B", "a: &anchor 1\nb: *anchor"):
+            self.put("videos/sample.yaml", value)
+            with self.assertRaisesRegex(ValueError, "duplicate YAML key|aliases"):
+                load(self.root)
+
+    def test_hardware_requires_supervision(self):
+        self.project("alpha", environment=["hardware"])
+        with self.assertRaisesRegex(ValueError, "supervision"):
+            load(self.root)
+        self.project("alpha", environment=["hardware"], supervision="Operator present")
+        self.assertEqual(load(self.root)[0]["environment"], ["hardware"])
+
+    def test_parent_must_exist_and_support_environment(self):
+        self.put("videos/sample.yaml", dict(self.example["video"], project="alpha"))
+        with self.assertRaisesRegex(ValueError, "unknown project"):
+            load(self.root)
+        self.project("alpha", environment=["hardware"], supervision="Operator present")
+        with self.assertRaisesRegex(ValueError, "environment conflicts"):
+            load(self.root)
+
+    def test_cannot_label_success_as_failure(self):
+        item = self.example["failure"]
+        item["trial"]["outcome"] = "success"
+        self.put("failures/run.yaml", item)
+        with self.assertRaisesRegex(ValueError, "outcome"):
+            load(self.root)
+
+    def test_no_trial_without_observation_or_evidence(self):
+        item = self.example["experiment"]
+        item["evidence"] = {"instructions": item["url"]}
+        self.put("experiments/run.yaml", item)
+        with self.assertRaisesRegex(ValueError, "run evidence"):
+            load(self.root)
+        del item["trial"]["observation"]
+        self.put("experiments/run.yaml", item)
+        with self.assertRaisesRegex(ValueError, "observation"):
+            load(self.root)
+
+    def test_invalid_entries_fail_with_a_path(self):
+        for changes in ({"url": "http://example.org"}, {"url": "https://key@example.org"},
+                        {"description": {}}, {"tasks": ["carry", "carry"]},
+                        {"added": "2026-02-30"}, {"controls": []}, {"unknown": True},
+                        {"evidence": {"related": "https://example.org"}},
+                        {"url": "https://example.org)[bad](https://other.org"}):
+            with self.subTest(changes=changes):
+                self.project("alpha", **changes)
+                with self.assertRaisesRegex(ValueError, "projects/alpha/project.yaml"):
+                    load(self.root)
+
+    def test_wrong_folder(self):
+        self.put("papers/entry.yaml", self.example["video"])
+        with self.assertRaisesRegex(ValueError, "expected path videos/entry.yaml"):
+            load(self.root)
+
+    def test_unknown_directory_does_not_silently_discard_an_entry(self):
+        self.project("alpha")
+        self.put("vidoes/entry.yaml", self.example["video"])
+        with self.assertRaisesRegex(ValueError, "unknown catalog folder"):
+            load(self.root)
+
+    def test_plain_text_and_machine_export(self):
+        self.project("alpha", description={"en": "<test> | [click](x)"})
+        views = outputs(load(self.root))
+        self.assertIn(r"&lt;test&gt; \| \[click\](x)", views["README.md"])
+        record = json.loads(views["data/resources.json"])[0]
+        self.assertEqual(record["category"], "simulation")
+        self.assertEqual(record["en"], record["zh"])
+        self.assertNotIn("zh", record["description"])
+
+    def test_form_links_and_yaml(self):
+        for path in (ROOT / ".github").rglob("*.yml"):
+            data = yaml.safe_load(path.read_text(encoding="utf-8"))
+            self.assertTrue(data["name"])
+            if "body" in data:
+                for page in PAGES.values():
+                    self.assertIn(f"?template={path.name}",
+                                  (ROOT / "templates" / page).read_text(encoding="utf-8"))
