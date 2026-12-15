@@ -16,3 +16,5 @@ platforms: [mujoco, browser]
 controls: [gui]
 evidence:
   demonstrated: https://github.com/619lyz/skydive-in-robotics/blob/main/docs/demos/ring-on-peg.gif
+links:
+  video: https://www.xiaohongshu.com/explore/6b2147450000000028023eea
