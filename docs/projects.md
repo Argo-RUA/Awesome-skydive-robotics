@@ -12,6 +12,16 @@ A browser interface and prompts let Skydive control simulated Allegro hands with
 
 [Controls / 操作说明](https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo/blob/main/Skydive.md) · [Preview / 原图](https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo/blob/main/preview.png)
 
+## embodied-rua-skydive
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Embodied RUA Skydive](https://github.com/FBddcz/Embodied-RUA-Skydive)
+
+A browser interface for Skydive with camera views, keyboard controls and per-run logs for Panda, LIBERO and DexJoCo tasks. The author has not tested the official Skydive client yet. / 行知为 Skydive 提供多视角画面、按钮和键盘控制，可在 Panda、LIBERO 和 DexJoCo 任务中记录每轮操作。作者尚未用官方 Skydive 客户端实测。
+
+[![Embodied RUA Skydive](../assets/thumbnails/embodied-rua-skydive.jpg)](https://github.com/FBddcz/Embodied-RUA-Skydive)
+
+[Controls / 操作说明](https://github.com/FBddcz/Embodied-RUA-Skydive#controls) · [Preview / 原图](https://github.com/FBddcz/Embodied-RUA-Skydive/blob/main/docs/media/panda-desktop.png)
+
 ## robo-panda
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [robo-panda](https://github.com/vegetabledogzy/robo-panda)

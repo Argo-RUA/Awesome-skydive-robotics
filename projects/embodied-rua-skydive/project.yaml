@@ -1,0 +1,19 @@
+kind: project
+name: Embodied RUA Skydive
+name_zh: 行知多任务仿真平台
+author: FBddcz
+url: https://github.com/FBddcz/Embodied-RUA-Skydive
+added: 2026-12-15
+description:
+  en: A browser interface for Skydive with camera views, keyboard controls and per-run logs for Panda, LIBERO and DexJoCo tasks. The author has not tested the official Skydive client yet.
+  zh: 行知为 Skydive 提供多视角画面、按钮和键盘控制，可在 Panda、LIBERO 和 DexJoCo 任务中记录每轮操作。作者尚未用官方 Skydive 客户端实测。
+image: https://raw.githubusercontent.com/FBddcz/Embodied-RUA-Skydive/main/docs/media/panda-desktop.png
+environment: [simulation]
+embodiment: [single-arm, dual-arm]
+tasks: [manipulation, grasping]
+platforms: [mujoco, libero, dexjoco, browser]
+controls: [gui, keyboard]
+evidence:
+  instructions: https://github.com/FBddcz/Embodied-RUA-Skydive#controls
+links:
+  preview: https://github.com/FBddcz/Embodied-RUA-Skydive/blob/main/docs/media/panda-desktop.png
