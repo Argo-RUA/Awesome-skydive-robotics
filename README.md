@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b216f060000000015025f78"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797369016/elapsed.svg" alt="Latest update 2026-12-16 05:10:16 UTC+8" title="2026-12-16 05:10:16 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b216f060000000015025f78"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797370480/elapsed.svg" alt="Latest update 2026-12-16 05:34:40 UTC+8" title="2026-12-16 05:34:40 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b216f060000000015025f78">A real dexterous hand attempts to grasp a yellow cube</a></b>
 
 **63 Skydive projects and demos**　·　Currently checking for new posts **every 30 minutes**
@@ -110,7 +110,7 @@ Each category shows its top two entries first. Titles link to the original sourc
 <tr><td><b>Humanoids</b> · 2<br>How do keyboard inputs control the hands and feet?</td><td><a href="https://x.com/Shi_Soul/status/2132712395860762666"><picture><source media="(max-width: 767px)" srcset="assets/text-only.svg" width="1" height="1"><img src="assets/thumbnails/xie-g1.jpg" width="160" alt="Walk and move a bottle with G1" align="right"></picture></a><a href="https://x.com/Shi_Soul/status/2132712395860762666">▶ Walk and move a bottle with G1</a><br><a href="https://github.com/ShengqianChen/Skydive-Humanoid">Skydive-Humanoid</a></td></tr>
 <tr><td><b>Locomotion</b> · 3<br>What controls the gait and direction?</td><td><a href="https://x.com/Shi_Soul/status/2132712395860762666"><picture><source media="(max-width: 767px)" srcset="assets/text-only.svg" width="1" height="1"><img src="assets/thumbnails/xie-g1.jpg" width="160" alt="Walk and move a bottle with G1" align="right"></picture></a><a href="https://x.com/Shi_Soul/status/2132712395860762666">▶ Walk and move a bottle with G1</a><br><a href="https://www.xiaohongshu.com/explore/6b219275000000001600912d">H2-X walks toward a kitchen island in simulation</a><details><summary>1 more</summary><a href="https://www.xiaohongshu.com/explore/6b215b53000000000401aeea">Drive a mobile base while moving both arms</a></details></td></tr>
 <tr><td><b>Long horizon</b> · 5<br>How does the robot track steps and recover from errors?</td><td><a href="https://www.xiaohongshu.com/explore/6b20c01f000000001203d729"><picture><source media="(max-width: 767px)" srcset="assets/text-only.svg" width="1" height="1"><img src="assets/thumbnails/server-assembly.jpg" width="160" alt="Assemble a server" title="00:15" align="right"></picture></a><a href="https://www.xiaohongshu.com/explore/6b20c01f000000001203d729">▶ Assemble a server</a><br><a href="https://x.com/nikhilabm/status/2132725993974743377">Assemble a gift box</a><details><summary>3 more</summary><a href="https://www.xiaohongshu.com/explore/6b210103000000002503bf82">Put a block in a drawer and close it</a><br><a href="https://www.xiaohongshu.com/explore/6b210df5000000000202ea02">Fit tangram pieces with a Rizon 4s</a><br><a href="https://www.xiaohongshu.com/explore/6b21044e000000002a0101fe">Load a cabinet in RoboTwin</a></details></td></tr>
-<tr><td><b>Benchmarks</b> · 3<br>What counts as success? How are attempts scored?</td><td><a href="https://github.com/RoboDojo-Benchmark/RoboDojo">RoboDojo</a><br><a href="https://github.com/RoboProbe/RoboProbe">RoboProbe</a><details><summary>1 more</summary><a href="https://github.com/VisionChengzhuo/skydive-embodied-harness">Skydive-RUA</a></details></td></tr>
+<tr><td><b>Benchmarks</b> · 4<br>What counts as success? How are attempts scored?</td><td><a href="https://github.com/tzhazuma/agentic-sim2real-repro/blob/main/results/Skydive_RUABench_like/report.md">Paused and real-time control with Qwen3-VL-4B</a><br><a href="https://github.com/RoboDojo-Benchmark/RoboDojo">RoboDojo</a><details><summary>2 more</summary><a href="https://github.com/RoboProbe/RoboProbe">RoboProbe</a><br><a href="https://github.com/VisionChengzhuo/skydive-embodied-harness">Skydive-RUA</a></details></td></tr>
 </table>
 
 ## What can Skydive do?
@@ -162,6 +162,9 @@ If the footage only shows an intermediate step, the final outcome stays unknown.
 </table>
 
 ## Papers and benchmarks
+
+- **[Paused and real-time control with Qwen3-VL-4B](https://github.com/tzhazuma/agentic-sim2real-repro/blob/main/results/Skydive_RUABench_like/report.md)**　`GitHub`<br>
+  Inspired by Yu Chao’s Skydive demo, the author tested Qwen3-VL-4B on moving targets in a custom simulator. Across two tasks, it succeeded in 9 of 10 trials with pauses and 0 of 10 in real time. The author did not run Skydive or the full RUABench suite.
 
 - **[RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo)**　`GitHub`<br>
   Compare manipulation policies on 42 simulated and 18 real-world tasks under shared scoring rules.

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b216f060000000015025f78"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797369016/elapsed.svg" alt="最近更新 2026-12-16 05:10:16 UTC+8" title="2026-12-16 05:10:16 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b216f060000000015025f78"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797370480/elapsed.svg" alt="最近更新 2026-12-16 05:34:40 UTC+8" title="2026-12-16 05:34:40 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b216f060000000015025f78">真机右侧灵巧手尝试抓取黄色方块</a></b>
@@ -113,7 +113,7 @@
 <tr><td><b>人形机器人</b> · 2<br>键盘指令如何控制手脚？</td><td><a href="https://x.com/Shi_Soul/status/2132712395860762666"><picture><source media="(max-width: 767px)" srcset="assets/text-only.svg" width="1" height="1"><img src="assets/thumbnails/xie-g1.jpg" width="160" alt="G1 行走与搬瓶子" align="right"></picture></a><a href="https://x.com/Shi_Soul/status/2132712395860762666">▶ G1 行走与搬瓶子</a><br><a href="https://github.com/ShengqianChen/Skydive-Humanoid">Skydive-Humanoid 仿真 G1 搬运饮料罐</a></td></tr>
 <tr><td><b>行走与移动</b> · 3<br>谁在控制步态和前进方向？</td><td><a href="https://x.com/Shi_Soul/status/2132712395860762666"><picture><source media="(max-width: 767px)" srcset="assets/text-only.svg" width="1" height="1"><img src="assets/thumbnails/xie-g1.jpg" width="160" alt="G1 行走与搬瓶子" align="right"></picture></a><a href="https://x.com/Shi_Soul/status/2132712395860762666">▶ G1 行走与搬瓶子</a><br><a href="https://www.xiaohongshu.com/explore/6b219275000000001600912d">H2-X 在仿真厨房中走向岛台</a><details><summary>另有 1 条</summary><a href="https://www.xiaohongshu.com/explore/6b215b53000000000401aeea">轮式双臂在家居环境中边走边操作</a></details></td></tr>
 <tr><td><b>长程任务</b> · 5<br>如何跟踪进度、衔接步骤和纠错？</td><td><a href="https://www.xiaohongshu.com/explore/6b20c01f000000001203d729"><picture><source media="(max-width: 767px)" srcset="assets/text-only.svg" width="1" height="1"><img src="assets/thumbnails/server-assembly.jpg" width="160" alt="按清单装服务器" title="00:15" align="right"></picture></a><a href="https://www.xiaohongshu.com/explore/6b20c01f000000001203d729">▶ 按清单装服务器</a><br><a href="https://x.com/nikhilabm/status/2132725993974743377">组装圣诞礼盒</a><details><summary>另有 3 条</summary><a href="https://www.xiaohongshu.com/explore/6b210103000000002503bf82">双臂拉开抽屉收积木</a><br><a href="https://www.xiaohongshu.com/explore/6b210df5000000000202ea02">Rizon 4s 拼七巧板</a><br><a href="https://www.xiaohongshu.com/explore/6b21044e000000002a0101fe">RoboTwin 开柜收纳</a></details></td></tr>
-<tr><td><b>基准评测</b> · 3<br>任务怎样判定成功，如何计分？</td><td><a href="https://github.com/RoboDojo-Benchmark/RoboDojo">RoboDojo</a><br><a href="https://github.com/RoboProbe/RoboProbe">RoboProbe</a><details><summary>另有 1 条</summary><a href="https://github.com/VisionChengzhuo/skydive-embodied-harness">Skydive-RUA</a></details></td></tr>
+<tr><td><b>基准评测</b> · 4<br>任务怎样判定成功，如何计分？</td><td><a href="https://github.com/tzhazuma/agentic-sim2real-repro/blob/main/results/Skydive_RUABench_like/report.md">Qwen3-VL-4B 暂停与实时控制对照</a><br><a href="https://github.com/RoboDojo-Benchmark/RoboDojo">RoboDojo</a><details><summary>另有 2 条</summary><a href="https://github.com/RoboProbe/RoboProbe">RoboProbe</a><br><a href="https://github.com/VisionChengzhuo/skydive-embodied-harness">Skydive-RUA</a></details></td></tr>
 </table>
 
 ## Skydive 到底能做到什么程度？
@@ -165,6 +165,9 @@
 </table>
 
 ## 论文与评测
+
+- **[Qwen3-VL-4B 暂停与实时控制对照](https://github.com/tzhazuma/agentic-sim2real-repro/blob/main/results/Skydive_RUABench_like/report.md)**　`GitHub`<br>
+  受于超 THU 的 Skydive 演示启发，作者在自建模拟器中用 Qwen3-VL-4B 测试移动目标抓取和连续触点选择。两项任务合计，暂停模式成功 9/10 次，实时模式成功 0/10 次。该实验未运行 Skydive 或完整的 RUABench 套件。
 
 - **[RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo)**　`GitHub`<br>
   提供 42 项仿真任务和 18 项真机任务，方便按统一规则比较不同操作策略。

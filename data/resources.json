@@ -704,6 +704,38 @@
     "zh": "团队报告，仿真在动作间暂停时，Skydive 抓偏后松爪、抬起并切换腕部视角，重新对准后完成抓取。实时运行时，指令发出时目标已移走。"
   },
   {
+    "kind": "benchmark",
+    "name": "Paused and real-time control with Qwen3-VL-4B",
+    "name_zh": "Qwen3-VL-4B 暂停与实时控制对照",
+    "author": "tzhazuma",
+    "url": "https://github.com/tzhazuma/agentic-sim2real-repro/blob/main/results/Skydive_RUABench_like/report.md",
+    "added": "2026-12-16",
+    "description": {
+      "en": "Inspired by Yu Chao’s Skydive demo, the author tested Qwen3-VL-4B on moving targets in a custom simulator. Across two tasks, it succeeded in 9 of 10 trials with pauses and 0 of 10 in real time. The author did not run Skydive or the full RUABench suite.",
+      "zh": "受于超 THU 的 Skydive 演示启发，作者在自建模拟器中用 Qwen3-VL-4B 测试移动目标抓取和连续触点选择。两项任务合计，暂停模式成功 9/10 次，实时模式成功 0/10 次。该实验未运行 Skydive 或完整的 RUABench 套件。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "grasping",
+      "manipulation"
+    ],
+    "evidence": {
+      "related": "https://github.com/tzhazuma/agentic-sim2real-repro/blob/main/results/Skydive_RUABench_like/metrics.json"
+    },
+    "links": {
+      "code": "https://github.com/tzhazuma/agentic-sim2real-repro",
+      "video": "https://www.xiaohongshu.com/explore/6b212a42000000000f02bc48"
+    },
+    "id": "ruabench-timing-prototype",
+    "source": "resources/ruabench-timing-prototype.yaml",
+    "source_platform": "GitHub",
+    "category": "research",
+    "en": "Inspired by Yu Chao’s Skydive demo, the author tested Qwen3-VL-4B on moving targets in a custom simulator. Across two tasks, it succeeded in 9 of 10 trials with pauses and 0 of 10 in real time. The author did not run Skydive or the full RUABench suite.",
+    "zh": "受于超 THU 的 Skydive 演示启发，作者在自建模拟器中用 Qwen3-VL-4B 测试移动目标抓取和连续触点选择。两项任务合计，暂停模式成功 9/10 次，实时模式成功 0/10 次。该实验未运行 Skydive 或完整的 RUABench 套件。"
+  },
+  {
     "kind": "tool",
     "name": "SkyDive Robot Use Agent Interface",
     "author": "jimmy-h16",
