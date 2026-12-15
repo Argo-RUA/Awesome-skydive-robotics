@@ -2,6 +2,12 @@
 
 [English homepage](../README.md) · [中文首页](../README.zh-CN.md) · [Public observations / 公开快照](../data/heat.json) · [Scoring code / 计算代码](../scripts/ranking.py)
 
+## Project count · 项目总数
+
+The homepage counts each project once, including its linked demos and trials. Standalone demos and attempts count even without public engagement data. Replications, scripted walkthroughs and reference materials add no extra projects.
+
+首页按项目去重，同一项目及其关联演示、实验合计一次。独立演示和独立实验即使没有公开热度数据也计入总数。关联复测、脚本回放和参考资料不额外计数。
+
 ## What the score measures · 分数含义
 
 The board helps readers discover recent work. It measures attention to a public post or repository. A high score says nothing about success rates, autonomy or safety. Videos link to creator reports. No independent replication is implied.

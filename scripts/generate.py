@@ -7,7 +7,7 @@ from string import Template
 from .ranking import TOP_N, rank
 
 from .catalog import ROOT, RUNS
-from .discovery import CAPABILITIES, FAILURES, outcome, task_groups, with_replications
+from .discovery import CAPABILITIES, FAILURES, count_works, outcome, task_groups, with_replications
 
 PAGES = {"en": "README.md", "zh": "README.zh-CN.md"}
 SECTIONS = {
@@ -349,7 +349,7 @@ def render(items, lang, as_of):
             sections.append(section)
     template = (ROOT / "templates" / PAGES[lang]).read_text(encoding="utf-8")
     return Template(template).substitute(
-        as_of=as_of, board=board, more=more, tasks=task_index(items, lang),
+        as_of=as_of, work_count=count_works(items), board=board, more=more, tasks=task_index(items, lang),
         capabilities=capability_table(items, lang), failures=failure_list(items, lang),
         sections="\n\n".join(sections))
 

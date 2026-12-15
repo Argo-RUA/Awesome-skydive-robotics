@@ -15,6 +15,20 @@ def demo(key, **fields):
 
 
 class DiscoveryTests(unittest.TestCase):
+    def test_homepage_counts_distinct_work_even_without_engagement(self):
+        project = dict(demo("arm"), kind="project")
+        clip = demo("lift", project="arm", tasks=["sorting", "long-horizon"])
+        repeat = dict(demo("repeat", replication_of="lift"), kind="experiment",
+                      trial={"outcome": "success"}, evidence={"reproduced": "https://example.org/repeat"})
+        replay = dict(demo("replay", project="arm"), evidence={"scripted": "https://example.org/replay"})
+        paper = dict(demo("paper"), kind="paper", evidence={"related": "https://example.org/paper"})
+        entries = [project, clip, repeat, replay, paper, demo("independent")]
+        snapshot = {"as_of": project["added"], "observations": {}}
+        for expected, catalog in [(2, entries), (3, entries + [demo("new-demo")])]:
+            views = outputs(catalog, snapshot)
+            self.assertIn(f"**{expected} Skydive projects and demos**", views["README.md"])
+            self.assertIn(f"**{expected} 个 Skydive 机器人项目与演示**", views["README.zh-CN.md"])
+
     def test_video_results_do_not_affect_ranking_or_assume_completion(self):
         clip = demo("lift", embodiment=["single-arm"])
         snapshot = {"as_of": clip["added"], "observations": {
