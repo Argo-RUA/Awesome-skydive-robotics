@@ -1,0 +1,24 @@
+kind: video
+name: NERO peg insertion in MuJoCo
+name_zh: NERO 机械臂在 MuJoCo 中插销
+author: "123321123"
+url: https://www.xiaohongshu.com/explore/6b212223000000001b028140
+added: 2026-12-15
+indexed_at: "2026-12-15T19:54:15+08:00"
+frame: {at: "00:39"}
+description:
+  en: Skydive guides the left NERO gripper to insert a 20 mm peg into a 24 mm hole. At 00:39 the simulator reports success in 18 actions and 29.3 seconds.
+  zh: Skydive 控制 NERO 左臂，把直径 20 毫米的销钉插入 24 毫米的孔中。视频 00:39 处，仿真界面显示任务成功，共 18 次操作，用时 29.3 秒。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation, peg-insertion, pick-and-place]
+platforms: [nero, mujoco, robodojo]
+controls: [gui]
+outcome: success
+capability:
+  topic: alignment
+  observation:
+    en: At 00:30 the overhead view shows the gripper above the target. The left wrist camera shows the peg tip next to the marked hole.
+    zh: 00:30，俯视图显示夹爪已移到目标上方，左腕视角能看到销钉末端和标记的孔位。
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b212223000000001b028140
