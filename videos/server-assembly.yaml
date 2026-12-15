@@ -11,10 +11,12 @@ description:
 capability:
   topic: long-horizon
   observation:
-    en: At 00:15 the arm moves RAM toward B2. The panel shows 3 of 17 checks and a menu of preset skills.
-    zh: 00:15 机械臂把内存条移向 B2，清单显示 3/17，面板提供预设技能。
+    en: At 00:15 the arm moves RAM toward B2 with 3 of 17 checks complete. The author says Skydive calls preset assembly skills in the simulator.
+    zh: 00:15 机械臂把内存条移向 B2，清单显示 3/17。作者说明，Skydive 通过调用仿真器的预设技能执行装配。
 environment: [simulation]
 embodiment: [single-arm]
 tasks: [assembly, long-horizon]
+links:
+  video: https://x.com/YusenTheBot/status/2132692381476753865
 evidence:
   demonstrated: https://www.xiaohongshu.com/explore/6b20c01f000000001203d729

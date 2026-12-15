@@ -15,6 +15,22 @@ def demo(key, **fields):
 
 
 class DiscoveryTests(unittest.TestCase):
+    def test_author_notes_and_alternate_video_share_one_rank_and_primary_count(self):
+        item = demo("assembly", outcome="success")
+        item["links"] = {"video": "https://x.com/author/status/123"}
+        item["evidence"]["demonstrated"] = "https://example.org/assembly/notes"
+        snapshot = {"as_of": item["added"], "observations": {
+            "assembly": dict(url=item["url"], likes=17, published=item["added"], checked=item["added"])}}
+        views = outputs([item], snapshot)
+        for page, notes, label in [("README.md", "Author notes", "Watch on X"),
+                                   ("README.zh-CN.md", "作者说明", "X 版")]:
+            self.assertIn(f'href="https://example.org/assembly/notes">{notes}', views[page])
+            self.assertIn(f'href="https://x.com/author/status/123">{label}', views[page])
+            self.assertIn("♥ 17", views[page])
+        record, = json.loads(views["data/resources.json"])
+        self.assertEqual(record["url"], item["url"])
+        self.assertEqual(record["heat"]["rank"], 1)
+
     def test_homepage_counts_distinct_work_even_without_engagement(self):
         project = dict(demo("arm"), kind="project")
         clip = demo("lift", project="arm", tasks=["sorting", "long-horizon"])

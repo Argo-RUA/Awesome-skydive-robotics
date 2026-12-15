@@ -4,7 +4,7 @@ import json
 import re
 from itertools import groupby
 from string import Template
-from .ranking import TOP_N, rank
+from .ranking import TOP_N, rank, source
 
 from .catalog import ROOT, RUNS
 from .discovery import CAPABILITIES, FAILURES, count_works, outcome, task_groups, with_replications
@@ -147,6 +147,16 @@ def demo_details(item, lang):
     zh = lang == "zh"
     body = [BODY[b][zh] for b in item.get("embodiment", []) if b in BODY]
     labels = body + [result_label(item, lang)]
+    if item["kind"] == "video":
+        notes = item["evidence"].get("demonstrated")
+        if notes and notes != item["url"]:
+            labels.append(anchor(notes, "作者说明" if zh else "Author notes"))
+        video = item.get("links", {}).get("video")
+        if video and video not in {item["url"], notes}:
+            platform = source(video)
+            label = ("视频" if zh else "Video") if platform == "Others" else (
+                f"{platform} 版" if zh else f"Watch on {platform}")
+            labels.append(anchor(video, label))
     if item["kind"] == "project":
         labels.append("项目" if zh else "Project")
     if reports := replication_links(item, lang):

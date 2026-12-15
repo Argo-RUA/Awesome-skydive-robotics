@@ -1,15 +1,20 @@
 kind: video
-name: Walk and reach with G1
-name_zh: G1 行走与伸手
+name: Walk and move a bottle with G1
+name_zh: G1 行走与搬瓶子
 author: Weiji Xie
 url: https://x.com/Shi_Soul/status/2132712395860762666
 added: 2026-12-15
 description:
-  en: Keyboard inputs steer a simulated G1. A locomotion policy handles walking and inverse kinematics controls its hands.
-  zh: Skydive 用键盘指挥 G1，行走由运动策略执行，手部由逆运动学控制。
+  en: Skydive steers a simulated G1 by keyboard. A locomotion policy handles walking and inverse kinematics controls the hands. The author reports moving a bottle into the green zone after several attempts.
+  zh: Skydive 用键盘指挥仿真 G1，行走由运动策略执行，手部由逆运动学控制。作者称，经过几次尝试后，G1 把瓶子移到了绿色区域。
+outcome: success
+incident:
+  en: The author reports several failed attempts while Skydive learned the keyboard controls. The successful bottle transfer followed those attempts.
+  zh: 作者称，Skydive 在摸索键盘操作时失败了几次，之后才成功把瓶子移到目标区。
 environment: [simulation]
 embodiment: [humanoid]
-tasks: [locomotion, reaching]
+tasks: [locomotion, reaching, pick-and-place]
+controls: [keyboard]
 image: https://pbs.twimg.com/amplify_video_thumb/2132712363149418496/img/zymwPF5k5aE9NCTE?format=jpg&name=medium
 evidence:
-  demonstrated: https://x.com/Shi_Soul/status/2132712395860762666
+  demonstrated: https://x.com/Shi_Soul/status/2132712541721854301

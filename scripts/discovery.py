@@ -21,8 +21,8 @@ TASKS = {
 CAPABILITIES = {
     "retargeting": (
         ("Live corrections", "实时纠错"),
-        ("Can the robot undo an action already in progress and switch targets?",
-         "动作已经开始后，还能撤回并换目标吗？")),
+        ("How reliably can the robot switch targets during grasping, transport or release?",
+         "分别在抓取、搬运或松手时改口，机器人能稳定换对目标吗？")),
     "alignment": (
         ("Spatial alignment", "空间对位"),
         ("How often does placement succeed from different starting positions?",
