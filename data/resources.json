@@ -453,6 +453,42 @@
   },
   {
     "kind": "video",
+    "name": "A real dexterous hand attempts to grasp a yellow cube",
+    "name_zh": "真机右侧灵巧手尝试抓取黄色方块",
+    "author": "hzJack",
+    "url": "https://www.xiaohongshu.com/explore/6b216f060000000015025f78",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T05:05:55+08:00",
+    "description": {
+      "en": "hzJack tested Skydive with a first-person view and two wrist cameras. The author reports difficulty controlling individual fingers with both joint commands and fingertip targets, and says Skydive stopped near the cube.",
+      "zh": "hzJack 将第一视角和双腕相机画面放在同一页面，让 Skydive 用右手抓取黄色方块。作者称，直接控制关节和指定指尖目标都难以灵活调节单根手指，手靠近方块时 Skydive 停止了操作。"
+    },
+    "tasks": [
+      "grasping"
+    ],
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dexterous-hand"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b216f060000000015025f78"
+    },
+    "supervision": "The author does not specify the level of human supervision.",
+    "id": "hzjack-right-hand",
+    "source": "videos/hzjack-right-hand.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "hzJack tested Skydive with a first-person view and two wrist cameras. The author reports difficulty controlling individual fingers with both joint commands and fingertip targets, and says Skydive stopped near the cube.",
+    "zh": "hzJack 将第一视角和双腕相机画面放在同一页面，让 Skydive 用右手抓取黄色方块。作者称，直接控制关节和指定指尖目标都难以灵活调节单根手指，手靠近方块时 Skydive 停止了操作。"
+  },
+  {
+    "kind": "video",
     "name": "Mobile dual-arm bottle handoff attempt",
     "name_zh": "轮式双臂真机尝试左右手传瓶",
     "author": "Gavin and Rachel",
