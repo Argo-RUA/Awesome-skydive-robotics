@@ -3,10 +3,10 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b212223000000001b028140"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797335655/elapsed.svg" alt="最新收录 2026-12-15 19:54:15 UTC+8" title="2026-12-15 19:54:15 UTC+8" width="440"></a><br>
-<img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b212223000000001b028140">NERO 机械臂在 MuJoCo 中插销</a></b>
+<a href="https://www.xiaohongshu.com/explore/6b212223000000001b028140"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797335655/elapsed.svg" alt="最近更新 2026-12-15 19:54:15 UTC+8" title="2026-12-15 19:54:15 UTC+8" width="440"></a><br>
+<b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b212223000000001b028140">NERO 机械臂在 MuJoCo 中插销</a></b>
 
-已收录 **25 个 Skydive 机器人项目与演示**　·　目前每 **15 分钟**查找新帖
+已收录 **25 个 Skydive 机器人项目与演示**　·　目前每 **30 分钟**查找新帖
 
 [English](README.md)　·　[按任务浏览](#按任务浏览)　·　[能力观察](#skydive-到底能做到什么程度)　·　[失败与纠错](#失败与纠错)　·　[动手试项目](docs/projects.md)　·　[分享演示](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)
 

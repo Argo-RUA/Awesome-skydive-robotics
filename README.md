@@ -3,10 +3,10 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b212223000000001b028140"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797335655/elapsed.svg" alt="Last post added 2026-12-15 19:54:15 UTC+8" title="2026-12-15 19:54:15 UTC+8" width="440"></a><br>
-<img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b212223000000001b028140">NERO peg insertion in MuJoCo</a></b>
+<a href="https://www.xiaohongshu.com/explore/6b212223000000001b028140"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797335655/elapsed.svg" alt="Latest update 2026-12-15 19:54:15 UTC+8" title="2026-12-15 19:54:15 UTC+8" width="440"></a><br>
+<b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b212223000000001b028140">NERO peg insertion in MuJoCo</a></b>
 
-**25 Skydive projects and demos**　·　Currently checking for new posts **every 15 minutes**
+**25 Skydive projects and demos**　·　Currently checking for new posts **every 30 minutes**
 
 [简体中文](README.zh-CN.md)　·　[Browse by task](#browse-by-task)　·　[Capabilities](#what-can-skydive-do)　·　[Failures](#failures-and-recoveries)　·　[Try a project](docs/projects.md)　·　[Share a demo](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)
 

@@ -40,9 +40,9 @@ The five-observation adjustment reduces the advantage of leading a tiny platform
 
 ## New posts · 新帖收录
 
-We currently check X, rednote and GitHub every 15 minutes. Look for original Skydive robot experiments, including failed attempts. Check the author, original URL, media and related projects before adding a post. Skip reposts, speculation and duplicate demonstrations. Follow the [contribution guide](../CONTRIBUTING.md) for bilingual descriptions and previews.
+We currently check X, rednote and GitHub every 30 minutes. Look for original Skydive robot experiments, including failed attempts. Check the author, original URL, media and related projects before adding a post. Skip reposts, speculation and duplicate demonstrations. Follow the [contribution guide](../CONTRIBUTING.md) for bilingual descriptions and previews.
 
-目前每 15 分钟查找 X、rednote 和 GitHub 的新内容。核对原作者、原链、演示画面和项目关联，跳过转载、猜测和重复演示。按[投稿指南](../CONTRIBUTING.md)收录。新帖可先进入列表，待核对公开互动量后再参加热榜。
+目前每 30 分钟查找 X、rednote 和 GitHub 的新内容。核对原作者、原链、演示画面和项目关联，跳过转载、猜测和重复演示。按[投稿指南](../CONTRIBUTING.md)收录。新帖可先进入列表，待核对公开互动量后再参加热榜。
 
 For a newly accepted X or rednote recording or trial, set `indexed_at` once, for example `"2026-12-15T18:10:28+08:00"`. Use the Beijing time of first inclusion and match the `added` date. Keep this time unchanged during edits, empty checks and count refreshes. GitHub-only projects do not advance the post clock.
 

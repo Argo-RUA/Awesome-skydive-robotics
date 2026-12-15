@@ -336,12 +336,12 @@ def freshness(items, lang):
     if not last:
         return ""
     stamp = datetime.fromisoformat(last["indexed_at"])
-    label = "最新收录" if lang == "zh" else "Last post added"
+    label = "最近更新" if lang == "zh" else "Latest update"
     src = f"{POST_CLOCK}/{lang}/{int(stamp.timestamp())}/elapsed.svg"
     exact = stamp.strftime("%Y-%m-%d %H:%M:%S") + " UTC+8"
     return (f'<a href="{html.escape(last["url"])}"><img src="{html.escape(src)}" '
             f'alt="{label} {exact}" title="{exact}" width="440"></a><br>\n'
-            f'{badge(last)} <b>{anchor(last["url"], title(last, lang))}</b>\n\n')
+            f'<b>{label}</b> · {badge(last)} <b>{anchor(last["url"], title(last, lang))}</b>\n\n')
 
 
 def render(items, lang, as_of):

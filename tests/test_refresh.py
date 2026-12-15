@@ -74,8 +74,8 @@ class RefreshTests(unittest.TestCase):
                       url="https://www.xiaohongshu.com/explore/6b20e0ee000000000901e750",
                       name="Latest demo", name_zh="最新演示")
         views = outputs([newest, self.x], {"as_of": "2026-12-16", "observations": {}})
-        for path, name, cadence in [("README.md", "Latest demo", "15 minutes"),
-                                     ("README.zh-CN.md", "最新演示", "15 分钟")]:
+        for path, name, cadence in [("README.md", "Latest demo", "30 minutes"),
+                                     ("README.zh-CN.md", "最新演示", "30 分钟")]:
             header = views[path].split("</div>", 1)[0]
             lang = "zh" if "zh-CN" in path else "en"
             timer = f"/{lang}/{int(self.time.timestamp())}/elapsed.svg"
@@ -85,6 +85,7 @@ class RefreshTests(unittest.TestCase):
             self.assertIn(f'href="{newest["url"]}">{name}</a>', header)
             self.assertIn('alt="rednote"', header)
             self.assertIn(cadence, header)
+            self.assertIn("<b>最近更新</b>" if lang == "zh" else "<b>Latest update</b>", header)
 
     def test_urls_and_index_dates(self):
         self.assertEqual(url_key("https://twitter.com/a/status/123?s=7"),
