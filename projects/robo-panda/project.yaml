@@ -4,8 +4,8 @@ author: vegetabledogzy
 url: https://github.com/vegetabledogzy/robo-panda
 added: 2026-12-15
 description:
-  en: Drag the gripper in a browser. Try one of 42 instructions with the mouse or hand the controls to Skydive.
-  zh: 在浏览器里拖动夹爪，从 42 条指令中抽一题。自己试一次，或交给 Skydive。
+  en: The MuJoCo benchmark now covers 48 instructions across 28 task templates. Skydive can control the arms through the Mac desktop. A separate evaluation runner supports up to 16 parallel browser workers.
+  zh: 这套 MuJoCo 基准现有 48 条指令，覆盖 28 种任务模板。Skydive 可通过 Mac 桌面操作机械臂。另有并行评测工具，最多可同时运行 16 个浏览器环境。
 image: https://raw.githubusercontent.com/vegetabledogzy/robo-panda/main/media/preview.gif
 environment: [simulation]
 embodiment: [dual-arm]
@@ -13,7 +13,7 @@ tasks: [manipulation, pick-and-place]
 platforms: [mujoco, browser]
 controls: [mouse]
 evidence:
-  instructions: https://github.com/vegetabledogzy/robo-panda#在-mac-上交给-skydive
+  instructions: https://github.com/vegetabledogzy/robo-panda/blob/main/docs/README.zh-CN.md#在-mac-上交给桌面-agent
 links:
   demo: https://vegetabledogzy.github.io/robo-panda/bench.html
   protocol: https://github.com/vegetabledogzy/robo-panda/blob/main/docs/BLIND.md

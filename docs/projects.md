@@ -70,15 +70,15 @@ A browser interface for Skydive with camera views, keyboard controls and per-run
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [robo-panda](https://github.com/vegetabledogzy/robo-panda)
 
-Drag the gripper in a browser. Try one of 42 instructions with the mouse or hand the controls to Skydive. / 在浏览器里拖动夹爪，从 42 条指令中抽一题。自己试一次，或交给 Skydive。
+The MuJoCo benchmark now covers 48 instructions across 28 task templates. Skydive can control the arms through the Mac desktop. A separate evaluation runner supports up to 16 parallel browser workers. / 这套 MuJoCo 基准现有 48 条指令，覆盖 28 种任务模板。Skydive 可通过 Mac 桌面操作机械臂。另有并行评测工具，最多可同时运行 16 个浏览器环境。
 
 [![robo-panda](https://raw.githubusercontent.com/vegetabledogzy/robo-panda/main/media/preview.gif)](https://github.com/vegetabledogzy/robo-panda)
 
-[Launch / 在线体验](https://vegetabledogzy.github.io/robo-panda/bench.html) · [Protocol / 评测规则](https://github.com/vegetabledogzy/robo-panda/blob/main/docs/BLIND.md) · [Controls / 操作说明](https://github.com/vegetabledogzy/robo-panda#在-mac-上交给-skydive)
+[Launch / 在线体验](https://vegetabledogzy.github.io/robo-panda/bench.html) · [Protocol / 评测规则](https://github.com/vegetabledogzy/robo-panda/blob/main/docs/BLIND.md) · [Controls / 操作说明](https://github.com/vegetabledogzy/robo-panda/blob/main/docs/README.zh-CN.md#在-mac-上交给桌面-agent)
 
 <img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [Stack three colors with two arms](https://www.xiaohongshu.com/explore/6b20b6b1000000001100de51) / 作者参照 RoboDojo 搭建了 MuJoCo 场景。00:35，右臂把蓝块移到红绿两块上方，腕部视角显示对齐情况。
 
-### [Scripted walkthroughs / 脚本演示](https://github.com/vegetabledogzy/robo-panda#视频与练习)
+### [Scripted walkthroughs / 脚本演示](https://github.com/vegetabledogzy/robo-panda/blob/main/docs/README.zh-CN.md#更多练习场景)
 
 These scripted clips demonstrate the tasks. / 以下为脚本回放，不计入 Skydive 实测。
 
