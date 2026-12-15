@@ -22,6 +22,16 @@ Skydive uses a browser console to guide a simulated Unitree G1 as it picks up a 
 
 [Launch / 在线体验](https://shengqianchen.github.io/Skydive-Humanoid/) · [Controls / 操作说明](https://github.com/ShengqianChen/Skydive-Humanoid#controls) · [Preview / 原图](https://github.com/ShengqianChen/Skydive-Humanoid/blob/main/docs/media/carry.webp)
 
+## skydive-robot-harness
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive Robot Harness · RoboDojo](https://github.com/by-luckk/skydive-robot-harness)
+
+Skydive reads three camera views and types one command at a time to control two X5 arms in Isaac Sim. Seven of ten fixed-layout retests passed. The repository includes prompts, controller versions, failure traces and a script to recompute the results. / Skydive 观察头部和双腕画面，逐条输入指令控制 Isaac Sim 里的双 X5 机械臂。固定布局复测通过 7 项，共 10 项。仓库提供提示词、分版本控制器、失败记录和结果复算脚本。
+
+[![Skydive Robot Harness · RoboDojo](../assets/thumbnails/skydive-robot-harness.jpg)](https://github.com/by-luckk/skydive-robot-harness)
+
+[Protocol / 评测规则](https://github.com/by-luckk/skydive-robot-harness#protocol) · [Controls / 操作说明](https://github.com/by-luckk/skydive-robot-harness#live-skydive)
+
 ## skyrua
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [SkyRUA](https://github.com/HexaFuture/SkyRUA)
