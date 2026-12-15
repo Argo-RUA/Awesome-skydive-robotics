@@ -1,0 +1,20 @@
+kind: project
+name: Skydive Robot Harness · RoboDojo
+name_zh: Skydive Robot Harness 双臂仿真与回放
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness
+added: 2026-12-16
+description:
+  en: Skydive reads three camera views and types one command at a time to control two X5 arms in Isaac Sim. Seven of ten fixed-layout retests passed. The repository includes prompts, controller versions, failure traces and a script to recompute the results.
+  zh: Skydive 观察头部和双腕画面，逐条输入指令控制 Isaac Sim 里的双 X5 机械臂。固定布局复测通过 7 项，共 10 项。仓库提供提示词、分版本控制器、失败记录和结果复算脚本。
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/main/station.jpg
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation, grasping, stacking, pick-and-place, alignment]
+platforms: [robodojo, isaac-sim, arx-x5, mujoco]
+controls: [gui, keyboard]
+evidence:
+  instructions: https://github.com/by-luckk/skydive-robot-harness#live-skydive
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/main/RESULTS.md
+links:
+  protocol: https://github.com/by-luckk/skydive-robot-harness#protocol
