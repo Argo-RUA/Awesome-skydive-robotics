@@ -1,0 +1,19 @@
+kind: video
+name: SO-101 sorts two blocks in MuJoCo
+name_zh: SO-101 在 MuJoCo 中分拣双色方块
+author: 电波Robot
+url: https://www.xiaohongshu.com/explore/6b212e8c000000000d0062cd
+added: 2026-12-15
+indexed_at: "2026-12-15T20:38:41+08:00"
+frame: {at: "00:21"}
+description:
+  en: Skydive guides the SO-101 arm to place the orange block on green and the blue block on yellow. The simulator shows completion at 00:26. The author reports 18 actions in 25.5 seconds.
+  zh: Skydive 操控 SO-101，先把橙块放到绿色区域，再把蓝块放到黄色区域。00:26，界面显示任务完成。作者记录了 18 步操作，用时 25.5 秒。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [pick-and-place, sorting]
+platforms: [so101, mujoco]
+controls: [gui]
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b212e8c000000000d0062cd

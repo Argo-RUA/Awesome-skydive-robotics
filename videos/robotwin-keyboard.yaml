@@ -1,0 +1,21 @@
+kind: video
+name: Keyboard control of two arms in RoboTwin
+name_zh: RoboTwin 键盘操控双臂
+author: Jiawei Wang
+url: https://x.com/PLUS_W8VE/status/2132810554477867477
+added: 2026-12-15
+indexed_at: "2026-12-15T20:38:41+08:00"
+image: https://pbs.twimg.com/amplify_video_thumb/2132807337429868544/img/lJK7b4WdjuHsi7tm?format=jpg&name=medium
+description:
+  en: Skydive uses keyboard controls to move two simulated arms. The first of three clips shows a green-on-red stacking task from the head, front and both wrist cameras.
+  zh: Skydive 通过键盘控制两只仿真机械臂。三段录像中的第一段要求把绿块叠到红块上，画面同时显示头部、正面和两个腕部视角。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation, stacking]
+platforms: [robotwin]
+controls: [keyboard]
+incident:
+  en: Jiawei Wang reports multiple failed attempts without specifying which clips show failures.
+  zh: 作者提到有多次失败，未逐段标注三段录像的结果。
+evidence:
+  demonstrated: https://x.com/PLUS_W8VE/status/2132810554477867477

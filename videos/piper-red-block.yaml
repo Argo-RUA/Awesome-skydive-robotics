@@ -1,0 +1,20 @@
+kind: video
+name: PiPER gripper lifts a red block
+name_zh: PiPER 真机夹起红色方块
+author: Don Dominic
+url: https://www.xiaohongshu.com/explore/6b2128130000000016009261
+added: 2026-12-15
+indexed_at: "2026-12-15T20:38:41+08:00"
+frame: {at: "03:12"}
+description:
+  en: At 03:12 one PiPER gripper holds a red block above the table. The laptop shows the overhead view and separate controls for each arm. The author reports completing the task on the first attempt.
+  zh: 03:12，一只夹爪把红色方块提离桌面。笔记本上能看到俯视画面和左右臂各自的控制面板。作者称首次尝试就完成了任务。
+environment: [hardware]
+embodiment: [dual-arm]
+tasks: [manipulation, grasping]
+platforms: [piper]
+controls: [gui]
+supervision: The author does not specify whether a person intervened during the run.
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2128130000000016009261

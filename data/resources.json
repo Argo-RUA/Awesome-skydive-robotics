@@ -946,6 +946,50 @@
   },
   {
     "kind": "video",
+    "name": "PiPER gripper lifts a red block",
+    "name_zh": "PiPER 真机夹起红色方块",
+    "author": "Don Dominic",
+    "url": "https://www.xiaohongshu.com/explore/6b2128130000000016009261",
+    "added": "2026-12-15",
+    "indexed_at": "2026-12-15T20:38:41+08:00",
+    "frame": {
+      "at": "03:12"
+    },
+    "description": {
+      "en": "At 03:12 one PiPER gripper holds a red block above the table. The laptop shows the overhead view and separate controls for each arm. The author reports completing the task on the first attempt.",
+      "zh": "03:12，一只夹爪把红色方块提离桌面。笔记本上能看到俯视画面和左右臂各自的控制面板。作者称首次尝试就完成了任务。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "grasping"
+    ],
+    "platforms": [
+      "piper"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The author does not specify whether a person intervened during the run.",
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2128130000000016009261"
+    },
+    "image": "assets/frames/piper-red-block.jpg",
+    "id": "piper-red-block",
+    "source": "videos/piper-red-block.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "At 03:12 one PiPER gripper holds a red block above the table. The laptop shows the overhead view and separate controls for each arm. The author reports completing the task on the first attempt.",
+    "zh": "03:12，一只夹爪把红色方块提离桌面。笔记本上能看到俯视画面和左右臂各自的控制面板。作者称首次尝试就完成了任务。"
+  },
+  {
+    "kind": "video",
     "name": "Stacking blocks on PiperX with and without visual cues",
     "name_zh": "PiperX 真机叠方块，有无视觉提示对比",
     "author": "舟舟不皱眉头",
@@ -1368,6 +1412,51 @@
   },
   {
     "kind": "video",
+    "name": "Keyboard control of two arms in RoboTwin",
+    "name_zh": "RoboTwin 键盘操控双臂",
+    "author": "Jiawei Wang",
+    "url": "https://x.com/PLUS_W8VE/status/2132810554477867477",
+    "added": "2026-12-15",
+    "indexed_at": "2026-12-15T20:38:41+08:00",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2132807337429868544/img/lJK7b4WdjuHsi7tm?format=jpg&name=medium",
+    "description": {
+      "en": "Skydive uses keyboard controls to move two simulated arms. The first of three clips shows a green-on-red stacking task from the head, front and both wrist cameras.",
+      "zh": "Skydive 通过键盘控制两只仿真机械臂。三段录像中的第一段要求把绿块叠到红块上，画面同时显示头部、正面和两个腕部视角。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "stacking"
+    ],
+    "platforms": [
+      "robotwin"
+    ],
+    "controls": [
+      "keyboard"
+    ],
+    "incident": {
+      "en": "Jiawei Wang reports multiple failed attempts without specifying which clips show failures.",
+      "zh": "作者提到有多次失败，未逐段标注三段录像的结果。"
+    },
+    "evidence": {
+      "demonstrated": "https://x.com/PLUS_W8VE/status/2132810554477867477"
+    },
+    "thumbnail": "assets/thumbnails/robotwin-keyboard.jpg",
+    "id": "robotwin-keyboard",
+    "source": "videos/robotwin-keyboard.yaml",
+    "source_platform": "X",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Skydive uses keyboard controls to move two simulated arms. The first of three clips shows a green-on-red stacking task from the head, front and both wrist cameras.",
+    "zh": "Skydive 通过键盘控制两只仿真机械臂。三段录像中的第一段要求把绿块叠到红块上，画面同时显示头部、正面和两个腕部视角。"
+  },
+  {
+    "kind": "video",
     "name": "Draw an elephant’s trunk",
     "name_zh": "补画大象鼻子",
     "author": "Runtime",
@@ -1636,6 +1725,50 @@
     "category": "guide",
     "en": "Check Mac app access, screen recording and control permissions, plus microphone access for voice.",
     "zh": "检查 Mac 客户端和账号是否可用，按需配置录屏、电脑控制和麦克风权限。"
+  },
+  {
+    "kind": "video",
+    "name": "SO-101 sorts two blocks in MuJoCo",
+    "name_zh": "SO-101 在 MuJoCo 中分拣双色方块",
+    "author": "电波Robot",
+    "url": "https://www.xiaohongshu.com/explore/6b212e8c000000000d0062cd",
+    "added": "2026-12-15",
+    "indexed_at": "2026-12-15T20:38:41+08:00",
+    "frame": {
+      "at": "00:21"
+    },
+    "description": {
+      "en": "Skydive guides the SO-101 arm to place the orange block on green and the blue block on yellow. The simulator shows completion at 00:26. The author reports 18 actions in 25.5 seconds.",
+      "zh": "Skydive 操控 SO-101，先把橙块放到绿色区域，再把蓝块放到黄色区域。00:26，界面显示任务完成。作者记录了 18 步操作，用时 25.5 秒。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "pick-and-place",
+      "sorting"
+    ],
+    "platforms": [
+      "so101",
+      "mujoco"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b212e8c000000000d0062cd"
+    },
+    "image": "assets/frames/so101-two-blocks.jpg",
+    "id": "so101-two-blocks",
+    "source": "videos/so101-two-blocks.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "Skydive guides the SO-101 arm to place the orange block on green and the blue block on yellow. The simulator shows completion at 00:26. The author reports 18 actions in 25.5 seconds.",
+    "zh": "Skydive 操控 SO-101，先把橙块放到绿色区域，再把蓝块放到黄色区域。00:26，界面显示任务完成。作者记录了 18 步操作，用时 25.5 秒。"
   },
   {
     "kind": "video",
