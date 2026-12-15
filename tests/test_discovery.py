@@ -58,6 +58,68 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual([names[1] for names, _, _ in groups], ["人形机器人", "行走与移动", "基准评测"])
         self.assertEqual(demo_details(replay, "zh"), "")
 
+    def test_task_previews_follow_visible_sources_and_reuse_adjacent_clips(self):
+        lift = demo("lift", tasks=["sorting"], embodiment=["dual-arm"],
+                    image="lift.jpg", thumbnail="lift-wide.jpg")
+        other = demo("other", embodiment=["dual-arm"], image="other.jpg")
+        walker = demo("walk", tasks=["locomotion"], embodiment=["humanoid"], image="walk.jpg")
+        benchmark = dict(demo("baseline", image="paper.jpg"), kind="benchmark")
+        for lang in ("en", "zh"):
+            index = task_index([lift, other, walker, benchmark], lang)
+            self.assertIn('href="https://example.org/lift"><picture>', index)
+            self.assertIn('src="lift-wide.jpg"', index)
+            self.assertIn('href="https://example.org/other">▶ other</a>', index)
+            self.assertIn('href="https://example.org/other"><picture>', index)
+            self.assertIn('src="other.jpg"', index)
+            self.assertEqual(index.count('src="walk.jpg"'), 1)
+            self.assertIn('rowspan="2"', index)
+            self.assertNotIn("paper.jpg", index)
+            self.assertNotIn("colspan", index)
+
+    def test_only_discovery_tables_switch_to_text_on_phones(self):
+        clip = demo("bowl", tasks=["grasping"], image="frame.jpg",
+                    capability={"topic": "hardware", "observation": {"en": "The arm lifts a bowl."}})
+        snap = {"as_of": clip["added"], "observations": {}}
+        switch = '<source media="(max-width: 767px)" srcset="assets/text-only.svg"'
+        for lang in ("en", "zh"):
+            for table in (task_index([clip], lang), capability_table([clip], lang)):
+                self.assertEqual(table.count(switch), 1)
+                self.assertIn('width="160" alt="bowl" align="right"', table)
+                self.assertIn('href="https://example.org/bowl">', table.split("</picture>")[1])
+                self.assertEqual(table.count("<th "), 2)
+        for ranked in (False, True):
+            if ranked:
+                snap["observations"]["bowl"] = dict(url=clip["url"], likes=17,
+                                                    published=clip["added"], checked=clip["added"])
+            views = outputs([clip], snap)
+            for page in ("README.md", "README.zh-CN.md"):
+                self.assertEqual(views[page].count(switch), 2)
+                self.assertNotIn("<picture>", views[page].split("</table>")[0])
+                width = "100%" if ranked else "112"
+                self.assertIn(f'src="frame.jpg" width="{width}"', views[page])
+
+    def test_task_preview_never_uses_a_hidden_source(self):
+        group = [demo(str(i), tasks=["sorting"]) for i in range(3)]
+        group[2]["image"] = "hidden.jpg"
+        index = task_index(group, "en")
+        self.assertNotIn("<img", index)
+        self.assertNotIn("Preview", index)
+        self.assertIn("1 more", index)
+
+    def test_capability_picture_matches_the_visible_observation(self):
+        topic = {"topic": "alignment", "observation": {"en": "The gripper moves."}}
+        first = demo("first", capability=topic, name_zh="对位", frame={"at": "08:51"},
+                     image="frame.jpg", thumbnail="wide.jpg")
+        next_clip = demo("second", capability=topic, image="other.jpg")
+        preview = capability_table([first, next_clip], "zh")
+        self.assertIn('href="https://example.org/first"><picture>', preview)
+        self.assertIn('<img src="wide.jpg" width="160"', preview)
+        self.assertIn('alt="对位" title="08:51"', preview)
+        self.assertNotIn("other.jpg", preview)
+        self.assertIn(next_clip["url"], preview)
+        del first["image"]
+        self.assertNotIn("<img", capability_table([first, next_clip], "en"))
+
     def test_incident_is_not_a_failed_run_and_escapes_html(self):
         clip = demo("lift", outcome="success", incident={"zh": "重试后完成 <b>"},
                     capability={"topic": "alignment", "observation": {"zh": "靠近 <img> 目标"}})

@@ -11,6 +11,8 @@
 
 ## Publish
 
+The task and capability tables reuse the original 16∶9 previews. On screens up to 767 CSS pixels wide, a transparent source keeps the tables text-only. Check that the title still opens the same source and that the Top 10 and compact list keep their images. / 任务索引和能力表复用原演示的 16∶9 预览。屏幕宽度不超过 767 CSS 像素时，这两个表格用透明占位图切换为纯文字。请确认标题仍能打开对应原帖，热榜和缩略列表保持有图。
+
 `scripts/catalog.py` loads the YAML files and checks IDs, sources and relationships. `scripts/generate.py` renders the [English](../templates/README.md) and [Chinese](../templates/README.zh-CN.md) templates and the JSON export. The export preserves the old `category`, `en`, `zh` fields. Use `kind`, `environment` and `description` for new clients. A missing translation is only filled in the legacy fields and the display, never in the source.
 
 PR checks run with read-only repository permissions. A separate job publishes generated views on main. It skips superseded runs. For [ranking](ranking.md), review original URLs and counts before accepting changes. If branch policy blocks bot pushes, submit generated changes in a maintainer PR.

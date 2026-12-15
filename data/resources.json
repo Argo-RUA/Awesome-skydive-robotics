@@ -117,13 +117,73 @@
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 46.9,
+      "score": 52.2,
       "rank": 7
     },
     "category": "video",
     "outcome": "unknown",
     "en": "Around 8:51 the FR3 grips the orange cylinder beside the teal target. The wrist view shows the gap to the center.",
     "zh": "约 08:51，FR3 夹着橙色圆柱移向青色圆环。右上角的腕部视角能看出两者还差多少距离。"
+  },
+  {
+    "kind": "video",
+    "name": "Skydive on a real JAKA arm",
+    "name_zh": "真机实验，skydive",
+    "author": "柠",
+    "url": "https://www.xiaohongshu.com/explore/6b20e0ee000000000901e750",
+    "added": "2026-12-15",
+    "frame": {
+      "at": "00:35"
+    },
+    "description": {
+      "en": "Three camera views follow a JAKA arm as it moves a bowl. At 00:35 the bowl is in the air. By 02:29 it rests on the white plate.",
+      "zh": "三路相机记录 JAKA 机械臂搬碗的过程。00:35，夹爪提着碗移向右侧。到 02:29，碗已放在白盘上。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "Not specified in the public post. Shared as an observation only.",
+    "capability": {
+      "topic": "hardware",
+      "observation": {
+        "en": "At 00:35 the bowl is off the table. The author also reports clicks that produced no movement.",
+        "zh": "00:35 可见碗已离开桌面。作者也记录了点击后机械臂没有移动的情况。"
+      }
+    },
+    "incident": {
+      "en": "The author reports that some clicks produced no motion and suspects the controller’s solver. The cause has not been independently verified.",
+      "zh": "作者称，有时点击控件后机械臂没有移动，怀疑与控制器求解失败有关。具体原因尚未独立验证。"
+    },
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b20e0ee000000000901e750"
+    },
+    "image": "assets/frames/jaka-bowl.jpg",
+    "id": "jaka-bowl",
+    "source": "videos/jaka-bowl.yaml",
+    "source_platform": "小红书",
+    "heat": {
+      "metric": "likes",
+      "count": 17,
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "as_of": "2026-12-15",
+      "score": 42.1,
+      "rank": 8
+    },
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Three camera views follow a JAKA arm as it moves a bowl. At 00:35 the bowl is in the air. By 02:29 it rests on the white plate.",
+    "zh": "三路相机记录 JAKA 机械臂搬碗的过程。00:35，夹爪提着碗移向右侧。到 02:29，碗已放在白盘上。"
   },
   {
     "kind": "guide",
@@ -259,7 +319,7 @@
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 72.0,
+      "score": 74.8,
       "rank": 4
     },
     "category": "video",
@@ -564,7 +624,7 @@
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
       "score": 39.3,
-      "rank": 8
+      "rank": 9
     },
     "category": "simulation",
     "en": "Drag the gripper in a browser. Try one of 42 instructions with the mouse or hand the controls to Skydive.",
@@ -636,8 +696,8 @@
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 33.0,
-      "rank": 10
+      "score": 31.7,
+      "rank": 11
     },
     "category": "video",
     "outcome": "unknown",
@@ -756,7 +816,7 @@
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 84.6,
+      "score": 86.1,
       "rank": 2
     },
     "category": "video",
@@ -811,7 +871,7 @@
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
       "score": 26.8,
-      "rank": 11
+      "rank": 12
     },
     "category": "simulation",
     "en": "Use the same MuJoCo control panel as Skydive to steer a Panda arm, sort cubes or pull open a microwave door.",
@@ -976,7 +1036,7 @@
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
       "score": 37.5,
-      "rank": 9
+      "rank": 10
     },
     "category": "video",
     "outcome": "unknown",
@@ -1018,7 +1078,7 @@
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
       "score": 25.7,
-      "rank": 12
+      "rank": 13
     },
     "category": "video",
     "outcome": "unknown",

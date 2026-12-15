@@ -19,7 +19,7 @@ $board
 
 ${more}## Browse by task
 
-A project can appear in several categories. Each row shows the two highest-ranked examples first. Titles link to the original sources.
+Each category shows its top two entries first. Titles link to the original sources. ▶ marks the desktop preview.
 
 $tasks
 

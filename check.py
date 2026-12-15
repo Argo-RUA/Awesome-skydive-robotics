@@ -18,7 +18,7 @@ def check_links(rendered):
     docs.update({p: text for p, text in rendered.items() if p.endswith(".md")})
     for name, text in docs.items():
         urls = re.findall(r"(?<!\\)\]\(([^)]+)\)", text)
-        urls.extend(html.unescape(x) for x in re.findall(r'(?:src|href)="([^"]+)"', text))
+        urls.extend(html.unescape(x) for x in re.findall(r'(?:src|srcset|href)="([^"]+)"', text))
         for url in urls:
             parts = urlsplit(url)
             if parts.scheme:

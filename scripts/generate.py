@@ -2,6 +2,7 @@
 import html
 import json
 import re
+from itertools import groupby
 from string import Template
 from .ranking import TOP_N, rank
 
@@ -91,11 +92,10 @@ def preview_src(item, prefix=""):
     return src if src.startswith("https://") else prefix + src
 
 
-def thumb(item, lang, compact=False, prefix="", *, align="absmiddle"):
+def thumb(item, lang, *, width=None, prefix="", align="absmiddle", desktop_only=False):
     """Show a verified preview or leave the original title link on its own."""
     if not item.get("image"):
         return ""
-    width = "112" if compact else "100%"
     src, name = html.escape(preview_src(item, prefix)), html.escape(title(item, lang))
     hint = ""
     if frame := item.get("frame"):
@@ -103,9 +103,14 @@ def thumb(item, lang, compact=False, prefix="", *, align="absmiddle"):
         label = ("预览" if lang == "zh" else "Preview") if frame.get("source") == "preview" else ""
         timestamp = f'{label} {clip}{frame["at"]}'.strip()
         hint = f' title="{timestamp}"'
-    separator = "" if compact else "<br>"
-    return (f'<a href="{html.escape(item["url"])}">'
-            f'<img src="{src}" width="{width}" alt="{name}"{hint} align="{align}"></a>{separator}')
+    img = f'<img src="{src}" width="{width or "100%"}" alt="{name}"{hint} align="{align}">'
+    if desktop_only:
+        # GitHub READMEs cannot use custom CSS. Keep the preview in the text cell
+        # so switching to the empty source on phones leaves no image column.
+        img = ('<picture><source media="(max-width: 767px)" srcset="assets/text-only.svg" '
+               f'width="1" height="1">{img}</picture>')
+    separator = "" if width else "<br>"
+    return f'<a href="{html.escape(item["url"])}">{img}</a>{separator}'
 
 
 def result_label(item, lang):
@@ -207,7 +212,7 @@ def compact_row(item, lang, projects):
     meta = " · ".join([badge(item), *details])
     caption = html.escape(localized_description(item, lang))
     body = f'<b>{prefix}{anchor(item["url"], label)}</b>　{meta}<br>{caption}'
-    image = thumb(item, lang, compact=True)
+    image = thumb(item, lang, width=112)
     if not image:
         return f'<tr><td colspan="2">{body}</td></tr>'
     return (f'<tr><td width="84%" valign="middle">{body}</td>'
@@ -220,8 +225,8 @@ def reference_row(item, lang):
             f'  {description(item, lang)}')
 
 
-def folded_links(links, lang, limit=2):
-    visible = " · ".join(links[:limit])
+def folded_links(links, lang, limit=2, *, separator=" · "):
+    visible = separator.join(links[:limit])
     if len(links) <= limit:
         return visible
     count = len(links) - limit
@@ -229,29 +234,49 @@ def folded_links(links, lang, limit=2):
     return visible + f'<details><summary>{more}</summary>' + "<br>".join(links[limit:]) + "</details>"
 
 
+def discovery_table(headings, records):
+    """Combine neighboring rows only when both the links and the preview match."""
+    if not records:
+        return ""
+    rows = ["<table>", f'<tr><th width="36%">{headings[0]}</th><th width="64%">{headings[1]}</th></tr>']
+    for sources, group in groupby(records, key=lambda row: row[1]):
+        chunk = list(group)
+        span = f' rowspan="{len(chunk)}"' if len(chunk) > 1 else ""
+        for i, (label, _) in enumerate(chunk):
+            cell = f'<td{span}>{sources}</td>' if i == 0 else ""
+            rows.append(f'<tr><td>{label}</td>{cell}</tr>')
+    return "\n".join([*rows, "</table>"])
+
+
 def task_index(items, lang):
     zh = lang == "zh"
-    headings = ("任务", "看点", "项目与原帖") if zh else ("Task", "What to look for", "Original sources")
-    rows = ["<table>", f'<tr><th width="20%">{headings[0]}</th><th width="38%">{headings[1]}</th>'
-                       f'<th width="42%">{headings[2]}</th></tr>']
+    headings = ("任务与看点", "项目与原帖") if zh else ("Task and focus", "Original sources")
+    rows, seen = [], set()
     for names, prompts, group in task_groups(items):
-        links = [anchor(x["url"], title(x, lang)) for x in group]
-        rows.append(f'<tr><td><b>{names[zh]}</b> · {len(links)}</td><td>{prompts[zh]}</td>'
-                    f'<td>{folded_links(links, lang)}</td></tr>')
-    return "\n".join([*rows, "</table>"]) if len(rows) > 2 else ""
+        # Choose among visible sources without reordering the ranking or illustrating benchmarks.
+        candidates = [x for x in group[:2] if x["kind"] != "benchmark" and x.get("image")]
+        chosen = min(candidates, key=lambda x: preview_src(x) in seen, default=None)
+        if chosen:
+            seen.add(preview_src(chosen))
+        links = [anchor(x["url"], ("▶ " if x is chosen else "") + title(x, lang)) for x in group]
+        preview = thumb(chosen, lang, width=160, align="right", desktop_only=True) if chosen else ""
+        rows.append((f'<b>{names[zh]}</b> · {len(links)}<br>{prompts[zh]}',
+                     preview + folded_links(links, lang, separator="<br>")))
+    return discovery_table(headings, rows)
 
 
 def capability_table(items, lang):
     zh = lang == "zh"
-    headings = ("能力", "原帖与观察", "还需验证") if zh else (
-        "Capability", "What the source shows", "Open question")
-    rows = ["<table>", f'<tr><th width="{15 if zh else 20}%">{headings[0]}</th>'
-                       f'<th width="46%">{headings[1]}</th><th>{headings[2]}</th></tr>']
+    headings = ("能力与待验证的问题", "原帖与观察") if zh else (
+        "Capability and open question", "What the source shows")
+    rows = []
     for topic, (names, questions) in CAPABILITIES.items():
-        observations = []
+        observations, preview = [], ""
         for item in items:
             if item.get("capability", {}).get("topic") != topic:
                 continue
+            if not observations:
+                preview = thumb(item, lang, width=160, align="right", desktop_only=True)
             name = anchor(item["url"], title(item, lang))
             note = html.escape(localized(item["capability"]["observation"], lang))
             details = [name]
@@ -261,9 +286,9 @@ def capability_table(items, lang):
                 details.append(folded_links(reports, lang, 1))
             observations.append(" · ".join(details) + "<br>" + note)
         if observations:
-            rows.append(f'<tr><td><b>{names[zh]}</b></td><td>{folded_links(observations, lang, 1)}</td>'
-                        f'<td>{questions[zh]}</td></tr>')
-    return "\n".join([*rows, "</table>"]) if len(rows) > 2 else ""
+            rows.append((f'<b>{names[zh]}</b><br>{questions[zh]}',
+                         preview + folded_links(observations, lang, 1)))
+    return discovery_table(headings, rows)
 
 
 def failure_list(items, lang):

@@ -1,0 +1,25 @@
+kind: video
+name: Skydive on a real JAKA arm
+name_zh: 真机实验，skydive
+author: 柠
+url: https://www.xiaohongshu.com/explore/6b20e0ee000000000901e750
+added: 2026-12-15
+frame: {at: "00:35"}
+description:
+  en: Three camera views follow a JAKA arm as it moves a bowl. At 00:35 the bowl is in the air. By 02:29 it rests on the white plate.
+  zh: 三路相机记录 JAKA 机械臂搬碗的过程。00:35，夹爪提着碗移向右侧。到 02:29，碗已放在白盘上。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [grasping, pick-and-place]
+controls: [gui]
+supervision: Not specified in the public post. Shared as an observation only.
+capability:
+  topic: hardware
+  observation:
+    en: At 00:35 the bowl is off the table. The author also reports clicks that produced no movement.
+    zh: 00:35 可见碗已离开桌面。作者也记录了点击后机械臂没有移动的情况。
+incident:
+  en: The author reports that some clicks produced no motion and suspects the controller’s solver. The cause has not been independently verified.
+  zh: 作者称，有时点击控件后机械臂没有移动，怀疑与控制器求解失败有关。具体原因尚未独立验证。
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b20e0ee000000000901e750
