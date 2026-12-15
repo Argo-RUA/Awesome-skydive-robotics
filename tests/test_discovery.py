@@ -26,12 +26,26 @@ class DiscoveryTests(unittest.TestCase):
                                    ("README.zh-CN.md", "作者说明", "X 版")]:
             self.assertIn(f'href="https://example.org/assembly/notes">{notes}', views[page])
             self.assertIn(f'href="https://x.com/author/status/123">{label}', views[page])
-            self.assertIn("♥ 17", views[page])
+            self.assertIn("♥17" if page == "README.zh-CN.md" else "♥ 17", views[page])
         self.assertIn('<br><b><a href="https://example.org/assembly">assembly</a></b><br>',
                       views["README.zh-CN.md"])
         record, = json.loads(views["data/resources.json"])
         self.assertEqual(record["url"], item["url"])
         self.assertEqual(record["heat"]["rank"], 1)
+
+    def test_chinese_cards_and_list_use_body_size_for_metadata(self):
+        entries = [demo(f"clip-{i}", author="Kun Song", embodiment=["single-arm"])
+                   for i in range(11)]
+        snapshot = {"as_of": entries[0]["added"], "observations": {
+            item["id"]: dict(url=item["url"], likes=185, published=item["added"],
+                             checked=item["added"]) for item in entries}}
+        page = outputs(entries, snapshot)["README.zh-CN.md"]
+        board, listing = page.split("## 更多项目与演示", 1)
+        for section in (board, listing):
+            table = section.split("<table>", 1)[1].split("</table>", 1)[0]
+            self.assertNotIn("<sub>", table)
+            self.assertIn("Kun Song<br>仿真 · 单臂", table)
+        self.assertIn("♥185<br>", board)
 
     def test_homepage_counts_distinct_work_even_without_engagement(self):
         project = dict(demo("arm"), kind="project")

@@ -11,7 +11,8 @@ ${freshness}收录 **$work_count 个项目与演示** · 每 **30 分钟**搜帖
 
 ## 🔥 热度前十
 
-<sub>$as_of · 热度分 · ♥ 点赞 · ★ Star · [排名规则](docs/ranking.md)</sub>
+$as_of · [排名规则](docs/ranking.md)<br>
+排名 · 热度分 · ♥ 点赞或 ★ Star
 
 $board
 

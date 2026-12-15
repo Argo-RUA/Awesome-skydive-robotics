@@ -146,10 +146,10 @@ def replication_links(item, lang):
     return links
 
 
-def demo_details(item, lang):
+def demo_details(item, lang, *, split_result=False):
     zh = lang == "zh"
     body = [BODY[b][zh] for b in item.get("embodiment", []) if b in BODY]
-    labels = body + [result_label(item, lang)]
+    labels = [result_label(item, lang)]
     if item["kind"] == "video":
         notes = item["evidence"].get("demonstrated")
         if notes and notes != item["url"]:
@@ -164,7 +164,9 @@ def demo_details(item, lang):
         labels.append("项目" if zh else "Project")
     if reports := replication_links(item, lang):
         labels.append(folded_links(reports, lang, 1))
-    return " · ".join(label for label in labels if label)
+    summary = " · ".join(label for label in labels if label)
+    separator = "<br>" if split_result else " · "
+    return separator.join(part for part in (" · ".join(body), summary) if part)
 
 
 def card(item, lang):
@@ -179,16 +181,16 @@ def card(item, lang):
     action = anchor(item["url"], name)
     caption = html.escape(localized_description(item, lang))
     meta = " · ".join(v for v in [env, author, f"{unit} {heat['count']:,}"] if v)
-    details = demo_details(item, lang)
+    details = demo_details(item, lang, split_result=zh)
     status = f'<br>{details}' if details else ""
     if zh:
         # Keep the title on its own line inside narrow two-column cards.
         credit = f" {author}" if author else ""
         tags = " · ".join(v for v in (env, details) if v)
-        return (f'<b>#{place:02d}</b> <sub>{score:.1f} {unit} {heat["count"]:,}</sub>'
+        return (f'<b>#{place:02d}</b> {score:.1f}&thinsp;{unit}{heat["count"]:,}'
                 f'<br><b>{anchor(item["url"], title(item, lang))}</b>'
-                f'<br>{badge(item)}<sub>{credit}</sub>'
-                f'<br><sub>{tags}</sub><br>{caption}')
+                f'<br>{badge(item)}{credit}'
+                f'<br>{tags}<br>{caption}')
     return (f'<b>#{place:02d}　{action}</b>　🔥 {score:.1f}'
             f'<br>{badge(item)}　{meta}{status}<br>{caption}')
 
@@ -219,6 +221,7 @@ def compact_row(item, lang, projects):
     if item["kind"] in RUNS:
         label = result_label(item, lang) + " · " + label
     details = [ENV[e][zh] for e in item.get("environment", [])]
+    credit = ""
     if item["kind"] in RUNS:
         details.extend(replication_links(item, lang))
     elif item["kind"] in {"project", "video"} and (info := demo_details(item, lang)):
@@ -229,11 +232,15 @@ def compact_row(item, lang, projects):
         project = projects[item["project"]]
         details.append(anchor(f"docs/projects.md#{project['id']}", title(project, lang)))
     elif item.get("author"):
-        details.append(html.escape(item["author"]))
+        author = html.escape(item["author"])
+        if zh:
+            credit = f" {author}"
+        else:
+            details.append(author)
     caption = html.escape(localized_description(item, lang))
     if zh:
         body = (f'<b>{prefix}{anchor(item["url"], label)}</b>'
-                f'<br>{badge(item)} <sub>{" · ".join(details)}</sub><br>{caption}')
+                f'<br>{badge(item)}{credit}<br>{" · ".join(details)}<br>{caption}')
     else:
         meta = " · ".join([badge(item), *details])
         body = f'<b>{prefix}{anchor(item["url"], label)}</b>　{meta}<br>{caption}'
