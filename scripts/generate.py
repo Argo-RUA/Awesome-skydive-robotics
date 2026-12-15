@@ -4,7 +4,6 @@ import json
 import re
 from datetime import datetime
 from itertools import groupby
-from urllib.parse import quote
 from string import Template
 from .ranking import TOP_N, rank, source
 
@@ -12,6 +11,7 @@ from .catalog import ROOT, RUNS
 from .discovery import CAPABILITIES, FAILURES, count_works, outcome, task_groups, with_replications
 
 PAGES = {"en": "README.md", "zh": "README.zh-CN.md"}
+POST_CLOCK = "https://skydive-robotics-clock.neatorchid1.chatgpt.site"
 SECTIONS = {
     "project": ("Projects", "项目"),
     "experiment": ("Experiments", "实验记录"),
@@ -336,12 +336,11 @@ def freshness(items, lang):
     if not last:
         return ""
     stamp = datetime.fromisoformat(last["indexed_at"])
-    label = "最新收录" if lang == "zh" else "Post added"
-    src = (f"https://img.shields.io/date/{int(stamp.timestamp())}?style=for-the-badge&label={quote(label)}"
-           "&labelColor=152641&color=51e3b6&cacheSeconds=300")
-    exact = stamp.strftime("%Y-%m-%d %H:%M") + " UTC+8"
+    label = "最新收录" if lang == "zh" else "Last post added"
+    src = f"{POST_CLOCK}/{lang}/{int(stamp.timestamp())}/elapsed.svg"
+    exact = stamp.strftime("%Y-%m-%d %H:%M:%S") + " UTC+8"
     return (f'<a href="{html.escape(last["url"])}"><img src="{html.escape(src)}" '
-            f'alt="{label} {exact}" title="{exact}" width="376"></a><br>\n'
+            f'alt="{label} {exact}" title="{exact}" width="440"></a><br>\n'
             f'{badge(last)} <b>{anchor(last["url"], title(last, lang))}</b>\n\n')
 
 

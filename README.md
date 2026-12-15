@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b21169600000000040196a3"><img src="https://img.shields.io/date/1797334503?style=for-the-badge&amp;label=Post%20added&amp;labelColor=152641&amp;color=51e3b6&amp;cacheSeconds=300" alt="Post added 2026-12-15 19:35 UTC+8" title="2026-12-15 19:35 UTC+8" width="376"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b21169600000000040196a3"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797334503/elapsed.svg" alt="Last post added 2026-12-15 19:35:03 UTC+8" title="2026-12-15 19:35:03 UTC+8" width="440"></a><br>
 <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b21169600000000040196a3">Stacking blocks on PiperX with and without visual cues</a></b>
 
 **24 Skydive projects and demos**　·　Currently checking for new posts **every 15 minutes**

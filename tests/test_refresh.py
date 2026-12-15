@@ -64,7 +64,7 @@ class RefreshTests(unittest.TestCase):
         new = merge(items, self.old, {self.url: {"likes": 999}}, self.time)
         for snapshot in [self.old, new]:
             self.assertIn(before, outputs(items, snapshot)["README.zh-CN.md"])
-        self.assertIn("img.shields.io/date/", before)
+        self.assertIn("/elapsed.svg", before)
         later = dict(self.x, indexed_at=self.time.isoformat(), added="2026-12-16")
         self.assertEqual(freshness([*items, dict(later, kind="project")], "zh"), before)
         self.assertNotEqual(freshness([*items, dict(later, url="https://x.com/a/status/2")], "zh"), before)
@@ -77,9 +77,11 @@ class RefreshTests(unittest.TestCase):
         for path, name, cadence in [("README.md", "Latest demo", "15 minutes"),
                                      ("README.zh-CN.md", "最新演示", "15 分钟")]:
             header = views[path].split("</div>", 1)[0]
-            timer = f"img.shields.io/date/{int(self.time.timestamp())}"
+            lang = "zh" if "zh-CN" in path else "en"
+            timer = f"/{lang}/{int(self.time.timestamp())}/elapsed.svg"
             self.assertLess(header.index(timer), header.index("**2 "))
-            self.assertIn('width="376"', header)
+            self.assertIn('width="440"', header)
+            self.assertIn('2026-12-16 10:00:00 UTC+8', header)
             self.assertIn(f'href="{newest["url"]}">{name}</a>', header)
             self.assertIn('alt="rednote"', header)
             self.assertIn(cadence, header)
