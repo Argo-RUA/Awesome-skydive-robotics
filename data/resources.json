@@ -63,12 +63,12 @@
     "source_platform": "X",
     "heat": {
       "metric": "likes",
-      "count": 326,
+      "count": 534,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 84.3,
-      "rank": 4
+      "score": 87.1,
+      "rank": 5
     },
     "category": "video",
     "en": "The author reports that Skydive assembled a Christmas box by clicking controls in a browser, correcting a mistake along the way.",
@@ -116,6 +116,15 @@
     "id": "dexjoco",
     "source": "projects/dexjoco/project.yaml",
     "source_platform": "GitHub",
+    "heat": {
+      "metric": "stars",
+      "count": 1,
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "as_of": "2026-12-15",
+      "score": 40.8,
+      "rank": 21
+    },
     "category": "simulation",
     "en": "A browser interface and prompts let Skydive control simulated Allegro hands with a keyboard. The preview shows a scripted peg lift, not a completed insertion by Skydive.",
     "zh": "项目提供浏览器控制台和提示词，供 Skydive 通过键盘操控仿真 Allegro 灵巧手。预览展示脚本抬起销钉，尚无 Skydive 完成插销的实测结果。"
@@ -171,11 +180,11 @@
     "source_platform": "小红书",
     "heat": {
       "metric": "likes",
-      "count": 27,
+      "count": 34,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 67.4,
+      "score": 75.5,
       "rank": 8
     },
     "category": "video",
@@ -223,12 +232,12 @@
     "source_platform": "小红书",
     "heat": {
       "metric": "likes",
-      "count": 28,
+      "count": 29,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 71.8,
-      "rank": 6
+      "score": 64.1,
+      "rank": 12
     },
     "category": "video",
     "outcome": "unknown",
@@ -321,11 +330,11 @@
     "source_platform": "小红书",
     "heat": {
       "metric": "likes",
-      "count": 26,
+      "count": 34,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 60.9,
+      "score": 75.5,
       "rank": 9
     },
     "category": "video",
@@ -376,12 +385,12 @@
     "source_platform": "小红书",
     "heat": {
       "metric": "likes",
-      "count": 7,
+      "count": 8,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 37.3,
-      "rank": 16
+      "score": 40.6,
+      "rank": 24
     },
     "category": "video",
     "outcome": "unknown",
@@ -432,12 +441,12 @@
     "source_platform": "小红书",
     "heat": {
       "metric": "likes",
-      "count": 14,
+      "count": 16,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 43.6,
-      "rank": 15
+      "score": 53.0,
+      "rank": 17
     },
     "category": "video",
     "outcome": "unknown",
@@ -483,6 +492,15 @@
     "id": "libero-web",
     "source": "videos/libero-web.yaml",
     "source_platform": "小红书",
+    "heat": {
+      "metric": "likes",
+      "count": 1,
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "as_of": "2026-12-15",
+      "score": 21.8,
+      "rank": 31
+    },
     "category": "video",
     "outcome": "unknown",
     "en": "The browser displays a tabletop, a gripper and position controls. The author reports that Skydive mostly issued translation commands during this attempt.",
@@ -592,12 +610,12 @@
     "source_platform": "小红书",
     "heat": {
       "metric": "likes",
-      "count": 84,
+      "count": 87,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 81.6,
-      "rank": 5
+      "score": 83.6,
+      "rank": 6
     },
     "category": "video",
     "outcome": "unknown",
@@ -653,6 +671,15 @@
     "id": "nero-peg-insertion",
     "source": "videos/nero-peg-insertion.yaml",
     "source_platform": "小红书",
+    "heat": {
+      "metric": "likes",
+      "count": 2,
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "as_of": "2026-12-15",
+      "score": 25.2,
+      "rank": 29
+    },
     "category": "video",
     "en": "Skydive guides the left NERO gripper to insert a 20 mm peg into a 24 mm hole. At 00:39 the simulator reports success in 18 actions and 29.3 seconds.",
     "zh": "Skydive 控制 NERO 左臂，把直径 20 毫米的销钉插入 24 毫米的孔中。视频 00:39 处，仿真界面显示任务成功，共 18 次操作，用时 29.3 秒。"
@@ -725,12 +752,12 @@
     "source_platform": "小红书",
     "heat": {
       "metric": "likes",
-      "count": 120,
+      "count": 132,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 87.5,
-      "rank": 3
+      "score": 88.1,
+      "rank": 4
     },
     "category": "video",
     "outcome": "unknown",
@@ -855,11 +882,11 @@
     "source_platform": "X",
     "heat": {
       "metric": "likes",
-      "count": 128,
+      "count": 163,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 71.6,
+      "score": 75.5,
       "rank": 7
     },
     "category": "video",
@@ -1030,6 +1057,15 @@
     "id": "piper-red-block",
     "source": "videos/piper-red-block.yaml",
     "source_platform": "小红书",
+    "heat": {
+      "metric": "likes",
+      "count": 8,
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "as_of": "2026-12-15",
+      "score": 40.6,
+      "rank": 25
+    },
     "category": "video",
     "en": "At 03:12 one PiPER gripper holds a red block above the table. The laptop shows the overhead view and separate controls for each arm. The author reports completing the task on the first attempt.",
     "zh": "03:12，一只夹爪把红色方块提离桌面。笔记本上能看到俯视画面和左右臂各自的控制面板。作者称首次尝试就完成了任务。"
@@ -1086,6 +1122,15 @@
     "id": "piperx-visual-cues",
     "source": "videos/piperx-visual-cues.yaml",
     "source_platform": "小红书",
+    "heat": {
+      "metric": "likes",
+      "count": 17,
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "as_of": "2026-12-15",
+      "score": 56.2,
+      "rank": 15
+    },
     "category": "video",
     "en": "At 00:48 the author compares two PiperX runs. The green block stays on the table without visual cues and lands on the red block with cues.",
     "zh": "00:48，作者并排展示两次真机尝试。没有视觉提示时绿块留在桌上，加入目标标记后绿块叠到了红块上。"
@@ -1130,11 +1175,11 @@
     "source_platform": "GitHub",
     "heat": {
       "metric": "stars",
-      "count": 5,
+      "count": 9,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 42.3
+      "score": 62.1
     },
     "category": "simulation",
     "en": "Drag the gripper in a browser. Try one of 42 instructions with the mouse or hand the controls to Skydive.",
@@ -1207,6 +1252,15 @@
     "id": "robodojo-bowl-panel",
     "source": "videos/robodojo-bowl-panel.yaml",
     "source_platform": "小红书",
+    "heat": {
+      "metric": "likes",
+      "count": 156,
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "as_of": "2026-12-15",
+      "score": 91.7,
+      "rank": 3
+    },
     "category": "video",
     "outcome": "unknown",
     "en": "The lab tests Skydive on a three-bowl task with separate controls for each arm. At 01:36 the right gripper is over a bowl. The clip does not establish a completed stack.",
@@ -1259,6 +1313,15 @@
     "id": "robodojo-bowls",
     "source": "videos/robodojo-bowls.yaml",
     "source_platform": "小红书",
+    "heat": {
+      "metric": "likes",
+      "count": 12,
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "as_of": "2026-12-15",
+      "score": 49.1,
+      "rank": 18
+    },
     "category": "video",
     "en": "Skydive writes and runs Python commands to stack three bowls with two simulated arms. At 02:36 RoboDojo reports success with a score of 100 after 203 simulation steps.",
     "zh": "Skydive 在网页中编写并运行 Python 代码，控制仿真双臂把三只碗叠在一起。02:36，RoboDojo 显示任务成功，得分 100，共 203 个仿真步。"
@@ -1309,12 +1372,12 @@
     "source_platform": "小红书",
     "heat": {
       "metric": "likes",
-      "count": 26,
+      "count": 31,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 60.9,
-      "rank": 10
+      "score": 67.4,
+      "rank": 11
     },
     "category": "video",
     "en": "The author reports arranging the digits into the largest number, then missing the matching object on a moving conveyor. The post includes both prompts.",
@@ -1369,8 +1432,8 @@
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 32.1,
-      "rank": 18
+      "score": 35.0,
+      "rank": 26
     },
     "category": "video",
     "outcome": "unknown",
@@ -1417,12 +1480,12 @@
     "source_platform": "小红书",
     "heat": {
       "metric": "likes",
-      "count": 20,
+      "count": 24,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 49.2,
-      "rank": 13
+      "score": 60.4,
+      "rank": 14
     },
     "category": "video",
     "outcome": "unknown",
@@ -1463,12 +1526,12 @@
     "source_platform": "小红书",
     "heat": {
       "metric": "likes",
-      "count": 24,
+      "count": 33,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 54.2,
-      "rank": 12
+      "score": 70.7,
+      "rank": 10
     },
     "category": "video",
     "outcome": "unknown",
@@ -1538,12 +1601,12 @@
     "source_platform": "小红书",
     "heat": {
       "metric": "likes",
-      "count": 2,
+      "count": 3,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 22.9,
-      "rank": 21
+      "score": 30.1,
+      "rank": 27
     },
     "category": "video",
     "outcome": "unknown",
@@ -1590,6 +1653,15 @@
     "id": "robotwin-keyboard",
     "source": "videos/robotwin-keyboard.yaml",
     "source_platform": "X",
+    "heat": {
+      "metric": "likes",
+      "count": 2,
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "as_of": "2026-12-15",
+      "score": 24.6,
+      "rank": 30
+    },
     "category": "video",
     "outcome": "unknown",
     "en": "Skydive uses keyboard controls to move two simulated arms. The first of three clips shows a green-on-red stacking task from the head, front and both wrist cameras.",
@@ -1627,12 +1699,12 @@
     "source_platform": "X",
     "heat": {
       "metric": "likes",
-      "count": 56,
+      "count": 75,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 57.4,
-      "rank": 11
+      "score": 63.3,
+      "rank": 13
     },
     "category": "video",
     "en": "Runtime reports that the arm took 106 seconds to draw the trunk. The post compares strokes from several controllers.",
@@ -1683,12 +1755,12 @@
     "source_platform": "小红书",
     "heat": {
       "metric": "likes",
-      "count": 185,
+      "count": 201,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 93.4,
-      "rank": 2
+      "score": 95.4,
+      "rank": 1
     },
     "category": "video",
     "outcome": "unknown",
@@ -1761,6 +1833,15 @@
     "id": "skydive-in-robotics",
     "source": "projects/skydive-in-robotics/project.yaml",
     "source_platform": "GitHub",
+    "heat": {
+      "metric": "stars",
+      "count": 0,
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "as_of": "2026-12-15",
+      "score": 20.0,
+      "rank": 32
+    },
     "category": "simulation",
     "en": "Try five MuJoCo tasks in a browser. Compare the main and wrist camera views as you guide a Panda arm with drag handles or buttons.",
     "zh": "浏览器中可选 5 个 MuJoCo 任务。对照主视角和腕部相机，用拖拽或按钮操控 Panda 机械臂，也可以用项目提供的提示词测试 Skydive。"
@@ -1811,8 +1892,8 @@
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 26.8,
-      "rank": 20
+      "score": 40.8,
+      "rank": 22
     },
     "category": "simulation",
     "en": "Use the same MuJoCo control panel as Skydive to steer a Panda arm, sort cubes or pull open a microwave door.",
@@ -1908,6 +1989,15 @@
     "id": "skydive2robot",
     "source": "projects/skydive2robot/project.yaml",
     "source_platform": "GitHub",
+    "heat": {
+      "metric": "stars",
+      "count": 1,
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "as_of": "2026-12-15",
+      "score": 40.8,
+      "rank": 23
+    },
     "category": "simulation",
     "en": "Skydive uses clicks or sustained presses to move two simulated ARX X5 arms in RoboDojo. The console shows a head camera and two wrist views. The recorded attempt did not complete the pickup.",
     "zh": "Skydive 通过单击或长按网页按钮控制 RoboDojo 中的 ARX X5 仿真双臂。控制台同步显示头部和双腕视角，作者公开的这次尝试未能完成抓取。"
@@ -1952,6 +2042,15 @@
     "id": "so101-two-blocks",
     "source": "videos/so101-two-blocks.yaml",
     "source_platform": "小红书",
+    "heat": {
+      "metric": "likes",
+      "count": 11,
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "as_of": "2026-12-15",
+      "score": 45.9,
+      "rank": 19
+    },
     "category": "video",
     "en": "Skydive guides the SO-101 arm to place the orange block on green and the blue block on yellow. The simulator shows completion at 00:26. The author reports 18 actions in 25.5 seconds.",
     "zh": "Skydive 操控 SO-101，先把橙块放到绿色区域，再把蓝块放到黄色区域。00:26，界面显示任务完成。作者记录了 18 步操作，用时 25.5 秒。"
@@ -1995,12 +2094,12 @@
     "source_platform": "X",
     "heat": {
       "metric": "likes",
-      "count": 604,
+      "count": 747,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 93.6,
-      "rank": 1
+      "score": 94.6,
+      "rank": 2
     },
     "category": "video",
     "outcome": "unknown",
@@ -2059,8 +2158,8 @@
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 27.5,
-      "rank": 19
+      "score": 30.1,
+      "rank": 28
     },
     "category": "video",
     "outcome": "unknown",
@@ -2133,12 +2232,12 @@
     "source_platform": "X",
     "heat": {
       "metric": "likes",
-      "count": 21,
+      "count": 30,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 34.4,
-      "rank": 17
+      "score": 42.5,
+      "rank": 20
     },
     "category": "video",
     "en": "Skydive steers a simulated G1 by keyboard. A locomotion policy handles walking and inverse kinematics controls the hands. The author reports moving a bottle into the green zone after several attempts.",
@@ -2175,12 +2274,12 @@
     "source_platform": "X",
     "heat": {
       "metric": "likes",
-      "count": 28,
+      "count": 52,
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "as_of": "2026-12-15",
-      "score": 44.0,
-      "rank": 14
+      "score": 53.7,
+      "rank": 16
     },
     "category": "video",
     "outcome": "unknown",

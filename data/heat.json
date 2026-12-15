@@ -1,36 +1,36 @@
 {
   "as_of": "2026-12-15",
-  "updated_at": "2026-12-15T19:21:20+08:00",
+  "updated_at": "2026-12-15T22:10:55+08:00",
   "observations": {
     "drawer-block": {
       "url": "https://www.xiaohongshu.com/explore/6b210103000000002503bf82",
       "published": "2026-12-15",
       "checked": "2026-12-15",
-      "likes": 27
+      "likes": 34
     },
     "robodojo-conveyor": {
       "url": "https://www.xiaohongshu.com/explore/6b21040d000000000e002a57",
       "published": "2026-12-15",
       "checked": "2026-12-15",
-      "likes": 26
+      "likes": 31
     },
     "mujoco-tricolor": {
       "url": "https://www.xiaohongshu.com/explore/6b20b6b1000000001100de51",
       "published": "2026-12-15",
       "checked": "2026-12-15",
-      "likes": 84
+      "likes": 87
     },
     "libero-basket": {
       "url": "https://www.xiaohongshu.com/explore/6b20f6f1000000001b02a686",
       "published": "2026-12-15",
       "checked": "2026-12-15",
-      "likes": 7
+      "likes": 8
     },
     "robotwin-cabinet": {
       "url": "https://www.xiaohongshu.com/explore/6b21044e000000002a0101fe",
       "published": "2026-12-15",
       "checked": "2026-12-15",
-      "likes": 2
+      "likes": 3
     },
     "robodojo-memory": {
       "url": "https://www.xiaohongshu.com/explore/6b210fed000000000d007b2e",
@@ -42,85 +42,85 @@
       "url": "https://www.xiaohongshu.com/explore/6b20dc9a000000000c00eec4",
       "published": "2026-12-15",
       "checked": "2026-12-15",
-      "likes": 20
+      "likes": 24
     },
     "libero-soup": {
       "url": "https://www.xiaohongshu.com/explore/6b21064d000000000401a744",
       "published": "2026-12-15",
       "checked": "2026-12-15",
-      "likes": 14
+      "likes": 16
     },
     "jaka-bowl": {
       "url": "https://www.xiaohongshu.com/explore/6b20e0ee000000000901e750",
       "published": "2026-12-15",
       "checked": "2026-12-15",
-      "likes": 26
+      "likes": 34
     },
     "runtime-trunk": {
       "url": "https://x.com/runtimesi/status/2132733325467082883",
       "published": "2026-12-15",
       "checked": "2026-12-15",
-      "likes": 56
+      "likes": 75
     },
     "xie-g1": {
       "url": "https://x.com/Shi_Soul/status/2132712395860762666",
       "published": "2026-12-15",
       "checked": "2026-12-15",
-      "likes": 21
+      "likes": 30
     },
     "robodojo-stack": {
       "url": "https://www.xiaohongshu.com/explore/6b20ea2f000000000b0396fa",
       "published": "2026-12-15",
       "checked": "2026-12-15",
-      "likes": 24
+      "likes": 33
     },
     "server-assembly": {
       "url": "https://www.xiaohongshu.com/explore/6b20c01f000000001203d729",
       "published": "2026-12-15",
       "checked": "2026-12-15",
-      "likes": 185
+      "likes": 201
     },
     "christmas-box": {
       "url": "https://x.com/nikhilabm/status/2132725993974743377",
       "published": "2026-12-15",
       "checked": "2026-12-15",
-      "likes": 326
+      "likes": 534
     },
     "fr3-docking": {
       "url": "https://www.xiaohongshu.com/explore/6b20b3c3000000002a010c14",
       "published": "2026-12-15",
       "checked": "2026-12-15",
-      "likes": 28
+      "likes": 29
     },
     "yam-two-objects": {
       "url": "https://x.com/DJiafei/status/2132760093397492181",
       "published": "2026-12-15",
       "checked": "2026-12-15",
-      "likes": 28
+      "likes": 52
     },
     "sonny-block": {
       "url": "https://x.com/joshgruenstein/status/2132690652102037679",
       "published": "2026-12-15",
       "checked": "2026-12-15",
-      "likes": 604
+      "likes": 747
     },
     "panda-color": {
       "url": "https://www.xiaohongshu.com/explore/6b20af66000000000c00c488",
       "published": "2026-12-15",
       "checked": "2026-12-15",
-      "likes": 120
+      "likes": 132
     },
     "panda-redirect": {
       "url": "https://x.com/aravindr93/status/2132662449820336511",
       "published": "2026-12-15",
       "checked": "2026-12-15",
-      "likes": 128
+      "likes": 163
     },
     "robo-panda": {
       "url": "https://github.com/vegetabledogzy/robo-panda",
       "published": "2026-12-15",
       "checked": "2026-12-15",
-      "stars": 5
+      "stars": 9
     },
     "skydive-robot-use": {
       "url": "https://github.com/MuQY1818/Skydive-Robot-Use",
@@ -133,6 +133,72 @@
       "published": "2026-12-15",
       "checked": "2026-12-15",
       "likes": 3
+    },
+    "robotwin-keyboard": {
+      "url": "https://x.com/PLUS_W8VE/status/2132810554477867477",
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "likes": 2
+    },
+    "dexjoco": {
+      "url": "https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo",
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "stars": 1
+    },
+    "skydive-in-robotics": {
+      "url": "https://github.com/619lyz/skydive-in-robotics",
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "stars": 0
+    },
+    "skydive2robot": {
+      "url": "https://github.com/Hooraydaydayup/skydive2robot",
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "stars": 1
+    },
+    "libero-web": {
+      "url": "https://www.xiaohongshu.com/explore/6b21071d000000001b029093",
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "likes": 1
+    },
+    "nero-peg-insertion": {
+      "url": "https://www.xiaohongshu.com/explore/6b212223000000001b028140",
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "likes": 2
+    },
+    "piper-red-block": {
+      "url": "https://www.xiaohongshu.com/explore/6b2128130000000016009261",
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "likes": 8
+    },
+    "piperx-visual-cues": {
+      "url": "https://www.xiaohongshu.com/explore/6b21169600000000040196a3",
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "likes": 17
+    },
+    "robodojo-bowl-panel": {
+      "url": "https://www.xiaohongshu.com/explore/6b2130e6000000000a03d9a3",
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "likes": 156
+    },
+    "robodojo-bowls": {
+      "url": "https://www.xiaohongshu.com/explore/6b212e30000000000d006196",
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "likes": 12
+    },
+    "so101-two-blocks": {
+      "url": "https://www.xiaohongshu.com/explore/6b212e8c000000000d0062cd",
+      "published": "2026-12-15",
+      "checked": "2026-12-15",
+      "likes": 11
     }
   }
 }
