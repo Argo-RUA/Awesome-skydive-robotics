@@ -3,9 +3,9 @@
 
 <div align="center">
 
-Explore **$work_count Skydive projects and demos** with real and simulated robots.
+${freshness}**$work_count Skydive projects and demos**　·　Currently checking for new posts **every 15 minutes**
 
-${freshness}[简体中文](README.zh-CN.md)　·　[Browse by task](#browse-by-task)　·　[Capabilities](#what-can-skydive-do)　·　[Failures](#failures-and-recoveries)　·　[Try a project](docs/projects.md)　·　[Share a demo](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)
+[简体中文](README.zh-CN.md)　·　[Browse by task](#browse-by-task)　·　[Capabilities](#what-can-skydive-do)　·　[Failures](#failures-and-recoveries)　·　[Try a project](docs/projects.md)　·　[Share a demo](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)
 
 </div>
 

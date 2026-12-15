@@ -84,7 +84,7 @@ def anchor(url, label):
 
 
 def badge(item, prefix=""):
-    platform = item["source_platform"]
+    platform = item.get("source_platform") or source(item["url"])
     label = "rednote" if platform == "小红书" else platform
     return (f'<img src="{prefix}assets/labels/{BADGES[platform]}.svg" '
             f'alt="{label}" height="19" align="absmiddle">')
@@ -336,14 +336,13 @@ def freshness(items, lang):
     if not last:
         return ""
     stamp = datetime.fromisoformat(last["indexed_at"])
-    label = "最近收录新帖" if lang == "zh" else "last post added"
-    cadence = "目前每 15 分钟查找新帖" if lang == "zh" else "Currently checking for new posts every 15 min"
-    src = (f"https://img.shields.io/date/{int(stamp.timestamp())}?label={quote(label)}"
-           "&color=168354&cacheSeconds=300")
+    label = "最新收录" if lang == "zh" else "Post added"
+    src = (f"https://img.shields.io/date/{int(stamp.timestamp())}?style=for-the-badge&label={quote(label)}"
+           "&labelColor=152641&color=51e3b6&cacheSeconds=300")
     exact = stamp.strftime("%Y-%m-%d %H:%M") + " UTC+8"
     return (f'<a href="{html.escape(last["url"])}"><img src="{html.escape(src)}" '
-            f'alt="{label} {exact}" title="{exact}" height="20" align="absmiddle"></a> '
-            f'<sub>{cadence}</sub>\n\n')
+            f'alt="{label} {exact}" title="{exact}" width="376"></a><br>\n'
+            f'{badge(last)} <b>{anchor(last["url"], title(last, lang))}</b>\n\n')
 
 
 def render(items, lang, as_of):

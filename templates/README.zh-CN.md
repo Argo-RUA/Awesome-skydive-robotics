@@ -3,9 +3,9 @@
 
 <div align="center">
 
-已收录 **$work_count 个 Skydive 机器人项目与演示**，涵盖真机和仿真。
+${freshness}已收录 **$work_count 个 Skydive 机器人项目与演示**　·　目前每 **15 分钟**查找新帖
 
-${freshness}[English](README.md)　·　[按任务浏览](#按任务浏览)　·　[能力观察](#skydive-到底能做到什么程度)　·　[失败与纠错](#失败与纠错)　·　[动手试项目](docs/projects.md)　·　[分享演示](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)
+[English](README.md)　·　[按任务浏览](#按任务浏览)　·　[能力观察](#skydive-到底能做到什么程度)　·　[失败与纠错](#失败与纠错)　·　[动手试项目](docs/projects.md)　·　[分享演示](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)
 
 </div>
 
