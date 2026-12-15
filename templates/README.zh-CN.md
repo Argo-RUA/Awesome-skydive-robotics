@@ -1,17 +1,17 @@
 <!-- 由目录数据生成。投稿请看 CONTRIBUTING.md。 -->
-<h1 align="center">Awesome Skydive Robotics</h1>
+<h1 align="center">Skydive 机器人热榜</h1>
 
 <div align="center">
 
-${freshness}已收录 **$work_count 个 Skydive 机器人项目与演示**　·　目前每 **30 分钟**查找新帖
+${freshness}收录 **$work_count 个项目与演示** · 每 **30 分钟**搜帖
 
-[English](README.md)　·　[按任务浏览](#按任务浏览)　·　[能力观察](#skydive-到底能做到什么程度)　·　[失败与纠错](#失败与纠错)　·　[动手试项目](docs/projects.md)　·　[分享演示](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)
+[任务](#按任务浏览) · [能力](#skydive-到底能做到什么程度) · [纠错](#失败与纠错) · [指南](docs/projects.md) · [投稿](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml) · [EN](README.md)
 
 </div>
 
-## 🔥 综合热度前十　<sub>$as_of</sub>
+## 🔥 热度前十
 
-点画面或标题看原始演示。　♥ 点赞　★ Star　[热度怎么算](docs/ranking.md)
+<sub>$as_of · 热度分 · ♥ 点赞 · ★ Star · [排名规则](docs/ranking.md)</sub>
 
 $board
 
@@ -50,4 +50,4 @@ $sections
 
 [参与共建](CONTRIBUTING.md) · [如何对比实验](docs/trials.md) · [完整数据](data/resources.json) · [目录文字采用 CC0](LICENSE)
 
-社区独立维护，原帖、项目预览和代码归原作者所有。
+[Awesome Skydive Robotics](README.md) 由社区独立维护。原帖、项目预览和代码归原作者所有。

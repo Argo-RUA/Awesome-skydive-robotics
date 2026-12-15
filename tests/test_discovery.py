@@ -27,6 +27,8 @@ class DiscoveryTests(unittest.TestCase):
             self.assertIn(f'href="https://example.org/assembly/notes">{notes}', views[page])
             self.assertIn(f'href="https://x.com/author/status/123">{label}', views[page])
             self.assertIn("♥ 17", views[page])
+        self.assertIn('<br><b><a href="https://example.org/assembly">assembly</a></b><br>',
+                      views["README.zh-CN.md"])
         record, = json.loads(views["data/resources.json"])
         self.assertEqual(record["url"], item["url"])
         self.assertEqual(record["heat"]["rank"], 1)
@@ -43,7 +45,7 @@ class DiscoveryTests(unittest.TestCase):
         for expected, catalog in [(2, entries), (3, entries + [demo("new-demo")])]:
             views = outputs(catalog, snapshot)
             self.assertIn(f"**{expected} Skydive projects and demos**", views["README.md"])
-            self.assertIn(f"**{expected} 个 Skydive 机器人项目与演示**", views["README.zh-CN.md"])
+            self.assertIn(f"**{expected} 个项目与演示**", views["README.zh-CN.md"])
 
     def test_video_results_do_not_affect_ranking_or_assume_completion(self):
         clip = demo("lift", embodiment=["single-arm"])

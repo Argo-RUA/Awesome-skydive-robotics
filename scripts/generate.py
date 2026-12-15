@@ -181,6 +181,14 @@ def card(item, lang):
     meta = " · ".join(v for v in [env, author, f"{unit} {heat['count']:,}"] if v)
     details = demo_details(item, lang)
     status = f'<br>{details}' if details else ""
+    if zh:
+        # Keep the title on its own line inside narrow two-column cards.
+        credit = f" {author}" if author else ""
+        tags = " · ".join(v for v in (env, details) if v)
+        return (f'<b>#{place:02d}</b> <sub>{score:.1f} {unit} {heat["count"]:,}</sub>'
+                f'<br><b>{anchor(item["url"], title(item, lang))}</b>'
+                f'<br>{badge(item)}<sub>{credit}</sub>'
+                f'<br><sub>{tags}</sub><br>{caption}')
     return (f'<b>#{place:02d}　{action}</b>　🔥 {score:.1f}'
             f'<br>{badge(item)}　{meta}{status}<br>{caption}')
 
@@ -222,13 +230,18 @@ def compact_row(item, lang, projects):
         details.append(anchor(f"docs/projects.md#{project['id']}", title(project, lang)))
     elif item.get("author"):
         details.append(html.escape(item["author"]))
-    meta = " · ".join([badge(item), *details])
     caption = html.escape(localized_description(item, lang))
-    body = f'<b>{prefix}{anchor(item["url"], label)}</b>　{meta}<br>{caption}'
+    if zh:
+        body = (f'<b>{prefix}{anchor(item["url"], label)}</b>'
+                f'<br>{badge(item)} <sub>{" · ".join(details)}</sub><br>{caption}')
+    else:
+        meta = " · ".join([badge(item), *details])
+        body = f'<b>{prefix}{anchor(item["url"], label)}</b>　{meta}<br>{caption}'
     image = thumb(item, lang, width=112)
     if not image:
         return f'<tr><td colspan="2">{body}</td></tr>'
-    return (f'<tr><td width="84%" valign="middle">{body}</td>'
+    text_width = "72%" if zh else "84%"
+    return (f'<tr><td width="{text_width}" valign="middle">{body}</td>'
             f'<td align="right" valign="middle">{image}</td></tr>')
 
 
@@ -339,9 +352,13 @@ def freshness(items, lang):
     label = "最近更新" if lang == "zh" else "Latest update"
     src = f"{POST_CLOCK}/{lang}/{int(stamp.timestamp())}/elapsed.svg"
     exact = stamp.strftime("%Y-%m-%d %H:%M:%S") + " UTC+8"
-    return (f'<a href="{html.escape(last["url"])}"><img src="{html.escape(src)}" '
-            f'alt="{label} {exact}" title="{exact}" width="440"></a><br>\n'
-            f'<b>{label}</b> · {badge(last)} <b>{anchor(last["url"], title(last, lang))}</b>\n\n')
+    clock = (f'<a href="{html.escape(last["url"])}"><img src="{html.escape(src)}" '
+             f'alt="{label} {exact}" title="{exact}" width="440"></a>')
+    lead = f'<b>{label}</b> · {badge(last)}'
+    post = f'<b>{anchor(last["url"], title(last, lang))}</b>'
+    if lang == "zh":
+        return f'{clock}\n\n{lead}<br>\n{post}\n\n'
+    return f'{clock}<br>\n{lead} {post}\n\n'
 
 
 def render(items, lang, as_of):
