@@ -2,6 +2,16 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## skydive-gui
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive GUI](https://github.com/gulucaptain/skydive-GUI)
+
+This extension of Skydive in Robotics adds fingertip contact maps and external tactile image streams alongside two camera views. The bowl transfer used pointer replay without the Skydive client. / 在 Skydive in Robotics 双相机画面旁加入双指接触热图，也可接入外部触觉图像流。取碗放盘测试使用鼠标操作回放，未调用 Skydive 客户端。
+
+[![Skydive GUI](../assets/thumbnails/skydive-gui.jpg)](https://github.com/gulucaptain/skydive-GUI)
+
+[Controls / 操作说明](https://github.com/gulucaptain/skydive-GUI/blob/main/docs/guide.zh-CN.md) · [Preview / 原图](https://github.com/gulucaptain/skydive-GUI/blob/main/docs/preview.png)
+
 ## dexjoco
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [SkyDive × DexJoCo](https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo)

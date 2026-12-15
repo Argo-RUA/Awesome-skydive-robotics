@@ -61,6 +61,50 @@
     "zh": "Python 适配器为关节、夹爪和相机生成网页控制面板。默认模拟器自行生成反馈和相机画面。"
   },
   {
+    "kind": "project",
+    "name": "Skydive GUI",
+    "name_zh": "Skydive GUI 视触觉机械臂仿真台",
+    "author": "gulucaptain",
+    "url": "https://github.com/gulucaptain/skydive-GUI",
+    "added": "2026-12-16",
+    "description": {
+      "en": "This extension of Skydive in Robotics adds fingertip contact maps and external tactile image streams alongside two camera views. The bowl transfer used pointer replay without the Skydive client.",
+      "zh": "在 Skydive in Robotics 双相机画面旁加入双指接触热图，也可接入外部触觉图像流。取碗放盘测试使用鼠标操作回放，未调用 Skydive 客户端。"
+    },
+    "image": "https://raw.githubusercontent.com/gulucaptain/skydive-GUI/main/docs/preview.png",
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "grasping"
+    ],
+    "platforms": [
+      "mujoco",
+      "browser"
+    ],
+    "controls": [
+      "mouse",
+      "gui"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/gulucaptain/skydive-GUI/blob/main/docs/guide.zh-CN.md"
+    },
+    "links": {
+      "preview": "https://github.com/gulucaptain/skydive-GUI/blob/main/docs/preview.png"
+    },
+    "thumbnail": "assets/thumbnails/skydive-gui.jpg",
+    "id": "skydive-gui",
+    "source": "projects/skydive-gui/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "This extension of Skydive in Robotics adds fingertip contact maps and external tactile image streams alongside two camera views. The bowl transfer used pointer replay without the Skydive client.",
+    "zh": "在 Skydive in Robotics 双相机画面旁加入双指接触热图，也可接入外部触觉图像流。取碗放盘测试使用鼠标操作回放，未调用 Skydive 客户端。"
+  },
+  {
     "kind": "tool",
     "name": "SkyRUA",
     "author": "HexaFuture",
