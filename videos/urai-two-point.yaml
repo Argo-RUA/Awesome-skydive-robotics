@@ -1,0 +1,21 @@
+kind: video
+name: Two-point pick and place on a dual-arm robot with URAI
+name_zh: 通过 URAI 两点抓放界面操作双臂真机
+author: 具身人机
+url: https://www.xiaohongshu.com/explore/6b2131e1000000001003d7e9
+added: '2026-12-16'
+indexed_at: '2026-12-16T03:36:52+08:00'
+description:
+  en: The author reused a control interface built three months earlier for a Skydive test. The overhead view shows both grippers, numbered blocks and bowls, with a marker for the left arm in two-point pick-and-place mode.
+  zh: 作者把三个月前搭建的控制界面用于 Skydive 真机测试。URAI 的俯视画面中可见双臂夹爪、数字积木和碗，两点抓放模式下显示了左臂的定位标记。
+tasks:
+- pick-and-place
+environment:
+- hardware
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2131e1000000001003d7e9
+supervision: The author does not specify the level of human supervision.
+embodiment:
+- dual-arm
+controls:
+- gui

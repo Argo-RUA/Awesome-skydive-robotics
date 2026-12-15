@@ -36,6 +36,36 @@
   },
   {
     "kind": "video",
+    "name": "Grasping a cola bottle on a round table",
+    "name_zh": "真机在圆桌上尝试抓取可乐瓶",
+    "author": "王广聪",
+    "url": "https://www.xiaohongshu.com/explore/6b21380c0000000029010da5",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T03:36:52+08:00",
+    "description": {
+      "en": "The Skydive test shows a cola bottle beside a cardboard box on a round table. Two wrist cameras complement the wide view. The author reports two successful grasps in three attempts.",
+      "zh": "作者用 Skydive 测试真机抓取圆桌上纸盒旁的可乐瓶。录像同时展示全景和两路腕部画面，作者报告三次尝试中成功两次。"
+    },
+    "tasks": [
+      "grasping"
+    ],
+    "environment": [
+      "hardware"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b21380c0000000029010da5"
+    },
+    "supervision": "The author does not specify the level of human supervision.",
+    "id": "cola-bottle-grasp",
+    "source": "videos/cola-bottle-grasp.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The Skydive test shows a cola bottle beside a cardboard box on a round table. Two wrist cameras complement the wide view. The author reports two successful grasps in three attempts.",
+    "zh": "作者用 Skydive 测试真机抓取圆桌上纸盒旁的可乐瓶。录像同时展示全景和两路腕部画面，作者报告三次尝试中成功两次。"
+  },
+  {
+    "kind": "video",
     "name": "DexJoCo hand reaches for a tablet keypad",
     "name_zh": "DexJoCo 灵巧手点击虚拟平板数字键",
     "author": "梁志烜 Zhixuan Liang",
@@ -325,6 +355,35 @@
     "outcome": "unknown",
     "en": "The operator built a web panel with trajectory drawing and end-effector buttons. Skydive aligns the gripper, closes it and lifts to check the grasp, repeating after misses.",
     "zh": "作者自建的网页支持画轨迹和点击按钮控制末端。Skydive 对齐目标后下降、闭合夹爪、抬起检查，多次抓空后继续尝试。"
+  },
+  {
+    "kind": "video",
+    "name": "H2-X walks toward a kitchen island in simulation",
+    "name_zh": "H2-X 在仿真厨房中走向岛台",
+    "author": "Flood Sung",
+    "url": "https://www.xiaohongshu.com/explore/6b219275000000001600912d",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T03:36:52+08:00",
+    "description": {
+      "en": "In the Water Plants scene, the H2-X humanoid walks toward a potted plant. The Skydive interface shows the planner command alongside first-person and external views.",
+      "zh": "在 Water Plants 场景中，H2-X 人形机器人走向岛台上的盆栽。Skydive 界面同时显示运动规划指令、第一视角和外部视角。"
+    },
+    "tasks": [
+      "locomotion"
+    ],
+    "environment": [
+      "simulation"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b219275000000001600912d"
+    },
+    "id": "h2x-kitchen",
+    "source": "videos/h2x-kitchen.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "In the Water Plants scene, the H2-X humanoid walks toward a potted plant. The Skydive interface shows the planner command alongside first-person and external views.",
+    "zh": "在 Water Plants 场景中，H2-X 人形机器人走向岛台上的盆栽。Skydive 界面同时显示运动规划指令、第一视角和外部视角。"
   },
   {
     "kind": "video",
@@ -802,6 +861,42 @@
     "outcome": "unknown",
     "en": "Sphinx reports that Skydive could not stack three cups despite multiple views and depth maps. After a person demonstrated alignment and motion, it picked up a repositioned apple and put it in a bowl.",
     "zh": "作者报告，多视角和深度图仍未帮助 Skydive 叠好三只杯子。人先示范对齐和移动，随后换了苹果的位置，Skydive 抓起苹果，并完成了未示范的放入碗中步骤。"
+  },
+  {
+    "kind": "video",
+    "name": "Two-point pick and place on a dual-arm robot with URAI",
+    "name_zh": "通过 URAI 两点抓放界面操作双臂真机",
+    "author": "具身人机",
+    "url": "https://www.xiaohongshu.com/explore/6b2131e1000000001003d7e9",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T03:36:52+08:00",
+    "description": {
+      "en": "The author reused a control interface built three months earlier for a Skydive test. The overhead view shows both grippers, numbered blocks and bowls, with a marker for the left arm in two-point pick-and-place mode.",
+      "zh": "作者把三个月前搭建的控制界面用于 Skydive 真机测试。URAI 的俯视画面中可见双臂夹爪、数字积木和碗，两点抓放模式下显示了左臂的定位标记。"
+    },
+    "tasks": [
+      "pick-and-place"
+    ],
+    "environment": [
+      "hardware"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2131e1000000001003d7e9"
+    },
+    "supervision": "The author does not specify the level of human supervision.",
+    "embodiment": [
+      "dual-arm"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "id": "urai-two-point",
+    "source": "videos/urai-two-point.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The author reused a control interface built three months earlier for a Skydive test. The overhead view shows both grippers, numbered blocks and bowls, with a marker for the left arm in two-point pick-and-place mode.",
+    "zh": "作者把三个月前搭建的控制界面用于 Skydive 真机测试。URAI 的俯视画面中可见双臂夹爪、数字积木和碗，两点抓放模式下显示了左臂的定位标记。"
   },
   {
     "kind": "video",

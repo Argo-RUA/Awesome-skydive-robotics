@@ -1,0 +1,17 @@
+kind: video
+name: Grasping a cola bottle on a round table
+name_zh: 真机在圆桌上尝试抓取可乐瓶
+author: 王广聪
+url: https://www.xiaohongshu.com/explore/6b21380c0000000029010da5
+added: '2026-12-16'
+indexed_at: '2026-12-16T03:36:52+08:00'
+description:
+  en: The Skydive test shows a cola bottle beside a cardboard box on a round table. Two wrist cameras complement the wide view. The author reports two successful grasps in three attempts.
+  zh: 作者用 Skydive 测试真机抓取圆桌上纸盒旁的可乐瓶。录像同时展示全景和两路腕部画面，作者报告三次尝试中成功两次。
+tasks:
+- grasping
+environment:
+- hardware
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b21380c0000000029010da5
+supervision: The author does not specify the level of human supervision.

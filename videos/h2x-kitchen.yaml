@@ -1,0 +1,16 @@
+kind: video
+name: H2-X walks toward a kitchen island in simulation
+name_zh: H2-X 在仿真厨房中走向岛台
+author: Flood Sung
+url: https://www.xiaohongshu.com/explore/6b219275000000001600912d
+added: '2026-12-16'
+indexed_at: '2026-12-16T03:36:52+08:00'
+description:
+  en: In the Water Plants scene, the H2-X humanoid walks toward a potted plant. The Skydive interface shows the planner command alongside first-person and external views.
+  zh: 在 Water Plants 场景中，H2-X 人形机器人走向岛台上的盆栽。Skydive 界面同时显示运动规划指令、第一视角和外部视角。
+tasks:
+- locomotion
+environment:
+- simulation
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b219275000000001600912d
