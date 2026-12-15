@@ -1,0 +1,23 @@
+kind: video
+name: Real dual-arm corrections from 2D views
+name_zh: 双臂真机凭二维画面反复纠偏
+author: 好运
+url: https://www.xiaohongshu.com/explore/6b21355d000000002503b681
+added: '2026-12-16'
+indexed_at: '2026-12-16T02:11:52+08:00'
+description:
+  en: The operator reports testing Skydive without demonstrations or extra tools. Camera views and an arm pose display accompany repeated adjustments near a bowl. The author notes difficulty judging height
+    and depth.
+  zh: 作者报告，测试未提供示教视频或额外工具。相机画面和双臂姿态图展示了夹爪在碗旁反复调整的过程，作者指出仅凭二维画面难以判断高度和纵深。
+tasks:
+- reaching
+- manipulation
+environment:
+- hardware
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b21355d000000002503b681
+controls:
+- gui
+embodiment:
+- dual-arm
+supervision: The post does not specify human supervision. This entry documents the recording only.

@@ -1,0 +1,24 @@
+kind: video
+name: Mobile dual-arm bottle handoff attempt
+name_zh: 轮式双臂真机尝试左右手传瓶
+author: Gavin and Rachel
+url: https://www.xiaohongshu.com/explore/6b21523a0000000009015eb0
+added: '2026-12-16'
+indexed_at: '2026-12-16T02:11:52+08:00'
+description:
+  en: The right gripper reaches around a bottle at the table edge. The requested handoff and return to the table remain unconfirmed. The recording shows hardware although the supplied prompt describes a
+    simulation.
+  zh: 右爪在桌边夹住瓶身。任务要求把瓶子交给左爪再放回桌上，未确认全程完成。视频为真机，帖中所附提示词却将环境描述为仿真。
+tasks:
+- grasping
+- manipulation
+environment:
+- hardware
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b21523a0000000009015eb0
+controls:
+- gui
+embodiment:
+- dual-arm
+- mobile-robot
+supervision: The post does not specify human supervision. This entry documents the recording only.

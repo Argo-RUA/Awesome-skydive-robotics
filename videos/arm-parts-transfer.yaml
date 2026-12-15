@@ -1,0 +1,20 @@
+kind: video
+name: Simulated arm between pickup and drop-off stations
+name_zh: 仿真机械臂在取料点与放置点之间移动
+author: 合目入梦(Cheng)
+url: https://www.xiaohongshu.com/explore/6b216a3e000000001201c867
+added: '2026-12-16'
+indexed_at: '2026-12-16T02:11:52+08:00'
+description:
+  en: The author shows Skydive controlling an orange arm in a simulated workcell. A blue part sits at station A and the panel marks station B as the drop-off point.
+  zh: 作者录制了 Skydive 操作橙色仿真机械臂的取料过程。蓝色工件位于 A 取料点，界面将 B 标为放置点。
+tasks:
+- pick-and-place
+environment:
+- simulation
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b216a3e000000001201c867
+controls:
+- gui
+embodiment:
+- single-arm

@@ -1,6 +1,157 @@
 [
   {
     "kind": "video",
+    "name": "Simulated arm between pickup and drop-off stations",
+    "name_zh": "仿真机械臂在取料点与放置点之间移动",
+    "author": "合目入梦(Cheng)",
+    "url": "https://www.xiaohongshu.com/explore/6b216a3e000000001201c867",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T02:11:52+08:00",
+    "description": {
+      "en": "The author shows Skydive controlling an orange arm in a simulated workcell. A blue part sits at station A and the panel marks station B as the drop-off point.",
+      "zh": "作者录制了 Skydive 操作橙色仿真机械臂的取料过程。蓝色工件位于 A 取料点，界面将 B 标为放置点。"
+    },
+    "tasks": [
+      "pick-and-place"
+    ],
+    "environment": [
+      "simulation"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b216a3e000000001201c867"
+    },
+    "controls": [
+      "gui"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "id": "arm-parts-transfer",
+    "source": "videos/arm-parts-transfer.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The author shows Skydive controlling an orange arm in a simulated workcell. A blue part sits at station A and the panel marks station B as the drop-off point.",
+    "zh": "作者录制了 Skydive 操作橙色仿真机械臂的取料过程。蓝色工件位于 A 取料点，界面将 B 标为放置点。"
+  },
+  {
+    "kind": "video",
+    "name": "DexJoCo hand reaches for a tablet keypad",
+    "name_zh": "DexJoCo 灵巧手点击虚拟平板数字键",
+    "author": "梁志烜 Zhixuan Liang",
+    "url": "https://www.xiaohongshu.com/explore/6b217a240000000013005f4c",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T02:11:52+08:00",
+    "description": {
+      "en": "A simulated hand reaches toward the number keys on a tilted tablet. Liang reports that Skydive also selects the camera view. The clip alone does not confirm an unlock.",
+      "zh": "仿真灵巧手伸向倾斜平板上的数字键。梁志烜报告，Skydive 还会自主选择观察视角。片段不足以确认解锁成功。"
+    },
+    "tasks": [
+      "manipulation"
+    ],
+    "environment": [
+      "simulation"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b217a240000000013005f4c"
+    },
+    "project": "dexjoco",
+    "platforms": [
+      "dexjoco",
+      "mujoco"
+    ],
+    "controls": [
+      "keyboard"
+    ],
+    "links": {
+      "demo": "https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo/blob/main/demos/open-simulated-ipad.mp4"
+    },
+    "embodiment": [
+      "dexterous-hand"
+    ],
+    "id": "dexjoco-tablet",
+    "source": "videos/dexjoco-tablet.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "A simulated hand reaches toward the number keys on a tilted tablet. Liang reports that Skydive also selects the camera view. The clip alone does not confirm an unlock.",
+    "zh": "仿真灵巧手伸向倾斜平板上的数字键。梁志烜报告，Skydive 还会自主选择观察视角。片段不足以确认解锁成功。"
+  },
+  {
+    "kind": "video",
+    "name": "Two grippers approach a bowl on a real table",
+    "name_zh": "双臂真机对准桌面上的碗",
+    "author": "这里是外卖员",
+    "url": "https://www.xiaohongshu.com/explore/6b215c6600000000060247a4",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T02:11:52+08:00",
+    "description": {
+      "en": "The operator tests a bowl grasp with Skydive. The panel shows an overhead view and close-ups of the grippers, with separate controls for each arm. The author credits Ethan Wu for the panel.",
+      "zh": "作者用 Skydive 尝试抓碗。面板同时显示俯视和夹爪近景，左右臂分别控制。作者注明面板由 Ethan Wu 制作。"
+    },
+    "tasks": [
+      "grasping"
+    ],
+    "environment": [
+      "hardware"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b215c6600000000060247a4"
+    },
+    "controls": [
+      "gui"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "supervision": "The post does not specify human supervision. This entry documents the recording only.",
+    "id": "dexmal-bowl",
+    "source": "videos/dexmal-bowl.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The operator tests a bowl grasp with Skydive. The panel shows an overhead view and close-ups of the grippers, with separate controls for each arm. The author credits Ethan Wu for the panel.",
+    "zh": "作者用 Skydive 尝试抓碗。面板同时显示俯视和夹爪近景，左右臂分别控制。作者注明面板由 Ethan Wu 制作。"
+  },
+  {
+    "kind": "video",
+    "name": "Real dual-arm corrections from 2D views",
+    "name_zh": "双臂真机凭二维画面反复纠偏",
+    "author": "好运",
+    "url": "https://www.xiaohongshu.com/explore/6b21355d000000002503b681",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T02:11:52+08:00",
+    "description": {
+      "en": "The operator reports testing Skydive without demonstrations or extra tools. Camera views and an arm pose display accompany repeated adjustments near a bowl. The author notes difficulty judging height and depth.",
+      "zh": "作者报告，测试未提供示教视频或额外工具。相机画面和双臂姿态图展示了夹爪在碗旁反复调整的过程，作者指出仅凭二维画面难以判断高度和纵深。"
+    },
+    "tasks": [
+      "reaching",
+      "manipulation"
+    ],
+    "environment": [
+      "hardware"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b21355d000000002503b681"
+    },
+    "controls": [
+      "gui"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "supervision": "The post does not specify human supervision. This entry documents the recording only.",
+    "id": "dual-arm-depth",
+    "source": "videos/dual-arm-depth.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The operator reports testing Skydive without demonstrations or extra tools. Camera views and an arm pose display accompany repeated adjustments near a bowl. The author notes difficulty judging height and depth.",
+    "zh": "作者报告，测试未提供示教视频或额外工具。相机画面和双臂姿态图展示了夹爪在碗旁反复调整的过程，作者指出仅凭二维画面难以判断高度和纵深。"
+  },
+  {
+    "kind": "video",
     "name": "Real arm retries after empty grasps",
     "name_zh": "真机夹爪抓空后反复下降重试",
     "author": "汉英小词典",
@@ -35,6 +186,44 @@
     "outcome": "unknown",
     "en": "The operator built a web panel with trajectory drawing and end-effector buttons. Skydive aligns the gripper, closes it and lifts to check the grasp, repeating after misses.",
     "zh": "作者自建的网页支持画轨迹和点击按钮控制末端。Skydive 对齐目标后下降、闭合夹爪、抬起检查，多次抓空后继续尝试。"
+  },
+  {
+    "kind": "video",
+    "name": "Mobile dual-arm bottle handoff attempt",
+    "name_zh": "轮式双臂真机尝试左右手传瓶",
+    "author": "Gavin and Rachel",
+    "url": "https://www.xiaohongshu.com/explore/6b21523a0000000009015eb0",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T02:11:52+08:00",
+    "description": {
+      "en": "The right gripper reaches around a bottle at the table edge. The requested handoff and return to the table remain unconfirmed. The recording shows hardware although the supplied prompt describes a simulation.",
+      "zh": "右爪在桌边夹住瓶身。任务要求把瓶子交给左爪再放回桌上，未确认全程完成。视频为真机，帖中所附提示词却将环境描述为仿真。"
+    },
+    "tasks": [
+      "grasping",
+      "manipulation"
+    ],
+    "environment": [
+      "hardware"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b21523a0000000009015eb0"
+    },
+    "controls": [
+      "gui"
+    ],
+    "embodiment": [
+      "dual-arm",
+      "mobile-robot"
+    ],
+    "supervision": "The post does not specify human supervision. This entry documents the recording only.",
+    "id": "mobile-bottle-pass",
+    "source": "videos/mobile-bottle-pass.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The right gripper reaches around a bottle at the table edge. The requested handoff and return to the table remain unconfirmed. The recording shows hardware although the supplied prompt describes a simulation.",
+    "zh": "右爪在桌边夹住瓶身。任务要求把瓶子交给左爪再放回桌上，未确认全程完成。视频为真机，帖中所附提示词却将环境描述为仿真。"
   },
   {
     "kind": "video",
@@ -147,6 +336,40 @@
     "category": "building",
     "en": "RoboSky gives a vision-language model camera views and keyboard controls for two simulated arms. The author cites Skydive as inspiration. The demos use other models.",
     "zh": "RoboSky 将仿真双臂的相机画面和夹爪状态显示在屏幕上，让视觉语言模型通过按键控制双臂。作者说明设计受 Skydive 启发，演示使用了其他模型。"
+  },
+  {
+    "kind": "video",
+    "name": "Grasping with and without a simulation pause",
+    "name_zh": "暂停仿真与实时抓取对照",
+    "author": "于超 THU",
+    "url": "https://www.xiaohongshu.com/explore/6b212a42000000000f02bc48",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T02:11:52+08:00",
+    "description": {
+      "en": "The team reports that Skydive recovered a missed grasp by switching to the wrist view while simulation paused between actions. In real time the target moved away before the command arrived.",
+      "zh": "团队报告，仿真在动作间暂停时，Skydive 抓偏后松爪、抬起并切换腕部视角，重新对准后完成抓取。实时运行时，指令发出时目标已移走。"
+    },
+    "tasks": [
+      "grasping",
+      "manipulation"
+    ],
+    "environment": [
+      "simulation"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b212a42000000000f02bc48"
+    },
+    "controls": [
+      "keyboard",
+      "mouse"
+    ],
+    "outcome": "partial",
+    "id": "ruabench-timing",
+    "source": "videos/ruabench-timing.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "The team reports that Skydive recovered a missed grasp by switching to the wrist view while simulation paused between actions. In real time the target moved away before the command arrived.",
+    "zh": "团队报告，仿真在动作间暂停时，Skydive 抓偏后松爪、抬起并切换腕部视角，重新对准后完成抓取。实时运行时，指令发出时目标已移走。"
   },
   {
     "kind": "tool",
@@ -335,6 +558,40 @@
     "outcome": "unknown",
     "en": "Sphinx reports that Skydive could not stack three cups despite multiple views and depth maps. After a person demonstrated alignment and motion, it picked up a repositioned apple and put it in a bowl.",
     "zh": "作者报告，多视角和深度图仍未帮助 Skydive 叠好三只杯子。人先示范对齐和移动，随后换了苹果的位置，Skydive 抓起苹果，并完成了未示范的放入碗中步骤。"
+  },
+  {
+    "kind": "video",
+    "name": "Wheeled quadruped aligns a peg with a ring",
+    "name_zh": "轮足机器人用机械臂对准插孔",
+    "author": "硅基漫步",
+    "url": "https://www.xiaohongshu.com/explore/6b214250000000000c00f382",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T02:11:52+08:00",
+    "description": {
+      "en": "A simulated arm mounted on a wheeled quadruped holds a red peg over a ring. Top and side views show the alignment attempt. The post does not establish insertion depth.",
+      "zh": "仿真轮足机器人背部的机械臂将红色销钉移到圆环上方。俯视与侧视画面显示对准过程，原帖未说明插入深度。"
+    },
+    "tasks": [
+      "manipulation",
+      "assembly"
+    ],
+    "environment": [
+      "simulation"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b214250000000000c00f382"
+    },
+    "embodiment": [
+      "quadruped",
+      "single-arm"
+    ],
+    "id": "wheeled-peg",
+    "source": "videos/wheeled-peg.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "A simulated arm mounted on a wheeled quadruped holds a red peg over a ring. Top and side views show the alignment attempt. The post does not establish insertion depth.",
+    "zh": "仿真轮足机器人背部的机械臂将红色销钉移到圆环上方。俯视与侧视画面显示对准过程，原帖未说明插入深度。"
   },
   {
     "kind": "guide",
@@ -2384,8 +2641,8 @@
     "url": "https://github.com/VisionChengzhuo/skydive-embodied-harness",
     "added": "2026-12-15",
     "description": {
-      "en": "The v4 streaming benchmark uses RGB-D and SAM3. The authors report 33 completions in 40 LIBERO episodes with GPT-6.2 Astra.",
-      "zh": "v4 流式评测使用 RGB-D 和 SAM3 感知场景。作者报告，使用 GPT-6.2 Astra 的完整系统在 40 次 LIBERO 测试中完成了 33 次。"
+      "en": "Using GPT-6.2 Astra with RGB-D and SAM 3, the authors report 33/40 on LIBERO, 16/28 on LIBERO-Plus perturbations and 20/32 on LIBERO-Pro generalization tasks.",
+      "zh": "作者报告，使用 GPT-6.2 Astra、RGB-D 和 SAM 3，在 LIBERO 完成 33/40，在 LIBERO-Plus 扰动测试完成 16/28，在 LIBERO-Pro 泛化测试完成 20/32。"
     },
     "environment": [
       "simulation"
@@ -2398,14 +2655,14 @@
       "libero"
     ],
     "evidence": {
-      "related": "https://github.com/VisionChengzhuo/skydive-embodied-harness/blob/main/outputs/benchmark/report.md"
+      "related": "https://github.com/VisionChengzhuo/skydive-embodied-harness#readme"
     },
     "id": "skydive-rua",
     "source": "resources/skydive-rua.yaml",
     "source_platform": "GitHub",
     "category": "research",
-    "en": "The v4 streaming benchmark uses RGB-D and SAM3. The authors report 33 completions in 40 LIBERO episodes with GPT-6.2 Astra.",
-    "zh": "v4 流式评测使用 RGB-D 和 SAM3 感知场景。作者报告，使用 GPT-6.2 Astra 的完整系统在 40 次 LIBERO 测试中完成了 33 次。"
+    "en": "Using GPT-6.2 Astra with RGB-D and SAM 3, the authors report 33/40 on LIBERO, 16/28 on LIBERO-Plus perturbations and 20/32 on LIBERO-Pro generalization tasks.",
+    "zh": "作者报告，使用 GPT-6.2 Astra、RGB-D 和 SAM 3，在 LIBERO 完成 33/40，在 LIBERO-Plus 扰动测试完成 16/28，在 LIBERO-Pro 泛化测试完成 20/32。"
   },
   {
     "kind": "guide",

@@ -1,0 +1,26 @@
+kind: video
+name: DexJoCo hand reaches for a tablet keypad
+name_zh: DexJoCo 灵巧手点击虚拟平板数字键
+author: 梁志烜 Zhixuan Liang
+url: https://www.xiaohongshu.com/explore/6b217a240000000013005f4c
+added: '2026-12-16'
+indexed_at: '2026-12-16T02:11:52+08:00'
+description:
+  en: A simulated hand reaches toward the number keys on a tilted tablet. Liang reports that Skydive also selects the camera view. The clip alone does not confirm an unlock.
+  zh: 仿真灵巧手伸向倾斜平板上的数字键。梁志烜报告，Skydive 还会自主选择观察视角。片段不足以确认解锁成功。
+tasks:
+- manipulation
+environment:
+- simulation
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b217a240000000013005f4c
+project: dexjoco
+platforms:
+- dexjoco
+- mujoco
+controls:
+- keyboard
+links:
+  demo: https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo/blob/main/demos/open-simulated-ipad.mp4
+embodiment:
+- dexterous-hand

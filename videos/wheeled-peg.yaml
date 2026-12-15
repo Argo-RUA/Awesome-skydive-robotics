@@ -1,0 +1,20 @@
+kind: video
+name: Wheeled quadruped aligns a peg with a ring
+name_zh: 轮足机器人用机械臂对准插孔
+author: 硅基漫步
+url: https://www.xiaohongshu.com/explore/6b214250000000000c00f382
+added: '2026-12-16'
+indexed_at: '2026-12-16T02:11:52+08:00'
+description:
+  en: A simulated arm mounted on a wheeled quadruped holds a red peg over a ring. Top and side views show the alignment attempt. The post does not establish insertion depth.
+  zh: 仿真轮足机器人背部的机械臂将红色销钉移到圆环上方。俯视与侧视画面显示对准过程，原帖未说明插入深度。
+tasks:
+- manipulation
+- assembly
+environment:
+- simulation
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b214250000000000c00f382
+embodiment:
+- quadruped
+- single-arm

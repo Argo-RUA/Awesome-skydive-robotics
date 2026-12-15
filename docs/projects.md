@@ -34,6 +34,8 @@ A browser interface and prompts let Skydive control simulated Allegro hands with
 
 [Controls / 操作说明](https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo/blob/main/Skydive.md) · [Preview / 原图](https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo/blob/main/preview.png)
 
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [DexJoCo hand reaches for a tablet keypad](https://www.xiaohongshu.com/explore/6b217a240000000013005f4c) / 仿真灵巧手伸向倾斜平板上的数字键。梁志烜报告，Skydive 还会自主选择观察视角。片段不足以确认解锁成功。
+
 ## embodied-rua-skydive
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Embodied RUA Skydive](https://github.com/FBddcz/Embodied-RUA-Skydive)

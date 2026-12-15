@@ -1,0 +1,21 @@
+kind: video
+name: Two grippers approach a bowl on a real table
+name_zh: 双臂真机对准桌面上的碗
+author: 这里是外卖员
+url: https://www.xiaohongshu.com/explore/6b215c6600000000060247a4
+added: '2026-12-16'
+indexed_at: '2026-12-16T02:11:52+08:00'
+description:
+  en: The operator tests a bowl grasp with Skydive. The panel shows an overhead view and close-ups of the grippers, with separate controls for each arm. The author credits Ethan Wu for the panel.
+  zh: 作者用 Skydive 尝试抓碗。面板同时显示俯视和夹爪近景，左右臂分别控制。作者注明面板由 Ethan Wu 制作。
+tasks:
+- grasping
+environment:
+- hardware
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b215c6600000000060247a4
+controls:
+- gui
+embodiment:
+- dual-arm
+supervision: The post does not specify human supervision. This entry documents the recording only.

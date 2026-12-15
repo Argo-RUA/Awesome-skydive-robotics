@@ -1,0 +1,21 @@
+kind: video
+name: Grasping with and without a simulation pause
+name_zh: 暂停仿真与实时抓取对照
+author: 于超 THU
+url: https://www.xiaohongshu.com/explore/6b212a42000000000f02bc48
+added: '2026-12-16'
+indexed_at: '2026-12-16T02:11:52+08:00'
+description:
+  en: The team reports that Skydive recovered a missed grasp by switching to the wrist view while simulation paused between actions. In real time the target moved away before the command arrived.
+  zh: 团队报告，仿真在动作间暂停时，Skydive 抓偏后松爪、抬起并切换腕部视角，重新对准后完成抓取。实时运行时，指令发出时目标已移走。
+tasks:
+- grasping
+- manipulation
+environment:
+- simulation
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b212a42000000000f02bc48
+controls:
+- keyboard
+- mouse
+outcome: partial
