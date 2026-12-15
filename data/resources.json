@@ -515,6 +515,9 @@
       "dual-arm"
     ],
     "supervision": "Not specified in the public post. Shared as an observation only.",
+    "links": {
+      "demo": "https://www.xiaohongshu.com/explore/6b2151a7000000000401803e"
+    },
     "id": "mobile-dual-arm",
     "source": "videos/mobile-dual-arm.yaml",
     "source_platform": "小红书",
@@ -2755,6 +2758,9 @@
     ],
     "evidence": {
       "demonstrated": "https://www.xiaohongshu.com/explore/6b21044e000000002a0101fe"
+    },
+    "links": {
+      "video": "https://www.xiaohongshu.com/explore/6b210465000000001600834a"
     },
     "image": "assets/frames/robotwin-cabinet.jpg",
     "id": "robotwin-cabinet",

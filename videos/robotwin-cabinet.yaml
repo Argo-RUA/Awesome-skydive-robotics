@@ -15,3 +15,5 @@ tasks: [manipulation, pick-and-place, long-horizon]
 platforms: [robotwin]
 evidence:
   demonstrated: https://www.xiaohongshu.com/explore/6b21044e000000002a0101fe
+links:
+  video: https://www.xiaohongshu.com/explore/6b210465000000001600834a
