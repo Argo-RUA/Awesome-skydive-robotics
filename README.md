@@ -1,77 +1,70 @@
-<!-- Generated from templates and YAML. See CONTRIBUTING.md. -->
+<!-- Generated from the catalog. Contribute YAML, not a README edit. -->
 ![Awesome Skydive Robotics](assets/skydive-robotics.jpg)
 
 <div align="center">
 
-**Can Skydive open a microwave with just a screen, a mouse and a keyboard?**
+**From a voice-guided grasp to a walking humanoid. See what people are doing with Skydive.**
 
-[Try a blind task](https://vegetabledogzy.github.io/robo-panda/sim.html#lang=en&blind=1&n=1&by=agent)　·　[Run it on your Mac](docs/start.md#local)　·　[Share a demo](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)　·　[简体中文](README.zh-CN.md)
+[简体中文](README.zh-CN.md)　·　[Try a project](docs/projects.md)　·　[Share a demo](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)　·　[Report a failure](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=trial.yml)
 
 </div>
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://vegetabledogzy.github.io/robo-panda/bench.html"><img src="https://raw.githubusercontent.com/vegetabledogzy/robo-panda/main/media/preview.gif" alt="robo-panda" width="100%"></a><br><b><a href="https://github.com/vegetabledogzy/robo-panda">robo-panda</a></b>　<a href="https://vegetabledogzy.github.io/robo-panda/bench.html">Launch simulator →</a><br>Drag the gripper in a browser. Try one of 42 instructions with the mouse or hand the controls to Skydive.</td>
-<td width="50%" valign="top"><a href="https://github.com/MuQY1818/Skydive-Robot-Use#用桌面智能体测试"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/opening.png" alt="Skydive Robot Use" width="100%"></a><br><b><a href="https://github.com/MuQY1818/Skydive-Robot-Use">Skydive Robot Use</a></b>　<a href="https://github.com/MuQY1818/Skydive-Robot-Use#用桌面智能体测试">See controls →</a><br>Rotate the wrist, grasp the handle and pull the door open with keyboard steps on a simulated Panda.</td>
-</tr>
-</table>
+## 🔥 Top 10　<sub>2026-12-15</sub>
 
-*Previews by the project authors. Scripted replays illustrate the task and do not count as Skydive results.*
-
-## Watch the move, then try it
-
-[Scripted walkthroughs](https://github.com/vegetabledogzy/robo-panda#视频与练习) from [robo-panda](https://github.com/vegetabledogzy/robo-panda). Click an illustration to watch the clip or try the same scene.
+Click a picture to open the original. **🔥** combines recency and platform engagement. **♥** counts likes and **★** counts stars. [How ranking works](docs/ranking.md)
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://vegetabledogzy.github.io/robo-panda/media/stack.mp4"><img src="assets/tasks/01-stack.svg" alt="Stack three cubes" width="100%"></a><br><b><a href="https://vegetabledogzy.github.io/robo-panda/media/stack.mp4">▶ Stack three cubes</a></b>　<a href="https://vegetabledogzy.github.io/robo-panda/sim.html?task=stack">Try the task →</a><br>Build the tower in the requested color order.</td>
-<td width="50%" valign="top"><a href="https://vegetabledogzy.github.io/robo-panda/media/swap.mp4"><img src="assets/tasks/02-swap.svg" alt="Swap the blocks" width="100%"></a><br><b><a href="https://vegetabledogzy.github.io/robo-panda/media/swap.mp4">▶ Swap the blocks</a></b>　<a href="https://vegetabledogzy.github.io/robo-panda/sim.html?task=swap">Try the task →</a><br>Use the spare pad and press the button after each move.</td>
+<td width="50%" valign="top"><a href="https://x.com/joshgruenstein/status/2132690652102037679"><img src="assets/demos/voice.svg" width="100%" alt="Voice-guided pick and place" align="absmiddle"></a><br><b>#01　<a href="https://x.com/joshgruenstein/status/2132690652102037679">▶ Voice-guided pick and place</a></b>　🔥 93.0<br><img src="assets/labels/x.svg" alt="X" height="19" align="absmiddle">　Hardware · Josh Gruenstein · ♥ 492<br>A voice request starts a real-time pick-and-place attempt using a multi-camera interface.</td>
+<td width="50%" valign="top"><a href="https://www.xiaohongshu.com/explore/6b20c01f000000001203d729"><img src="assets/demos/chip.svg" width="100%" alt="Assemble a server" align="absmiddle"></a><br><b>#02　<a href="https://www.xiaohongshu.com/explore/6b20c01f000000001203d729">▶ Assemble a server</a></b>　🔥 84.6<br><img src="assets/labels/red.svg" alt="小红书" height="19" align="absmiddle">　Simulation · Yusenthebot · ♥ 153<br>Skydive selects predefined skills from a checklist to fit components on a simulated motherboard.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://vegetabledogzy.github.io/robo-panda/media/cover.mp4"><img src="assets/tasks/03-cover.svg" alt="Find the hidden colors" width="100%"></a><br><b><a href="https://vegetabledogzy.github.io/robo-panda/media/cover.mp4">▶ Find the hidden colors</a></b>　<a href="https://vegetabledogzy.github.io/robo-panda/sim.html?task=cover">Try the task →</a><br>Cover all three blocks, then reveal red, green and blue in order.</td>
-<td width="50%" valign="top"><a href="https://vegetabledogzy.github.io/robo-panda/media/tubes.mp4"><img src="assets/tasks/04-tubes.svg" alt="Fill the rack" width="100%"></a><br><b><a href="https://vegetabledogzy.github.io/robo-panda/media/tubes.mp4">▶ Fill the rack</a></b>　<a href="https://vegetabledogzy.github.io/robo-panda/sim.html?task=tubes">Try the task →</a><br>Keep each tube upright as it slides into the rack.</td>
+<td width="50%" valign="top"><a href="https://x.com/nikhilabm/status/2132725993974743377"><img src="assets/demos/gift.svg" width="100%" alt="Assemble a gift box" align="absmiddle"></a><br><b>#03　<a href="https://x.com/nikhilabm/status/2132725993974743377">▶ Assemble a gift box</a></b>　🔥 82.0<br><img src="assets/labels/x.svg" alt="X" height="19" align="absmiddle">　Hardware · Nikhil Abraham · ♥ 208<br>Two arms work on a Christmas box through a browser control panel. The author describes a mid-task correction.</td>
+<td width="50%" valign="top"><a href="https://www.xiaohongshu.com/explore/6b20af66000000000c00c488"><img src="assets/demos/sorting.svg" width="100%" alt="Sort colored blocks" align="absmiddle"></a><br><b>#04　<a href="https://www.xiaohongshu.com/explore/6b20af66000000000c00c488">▶ Sort colored blocks</a></b>　🔥 72.0<br><img src="assets/labels/red.svg" alt="小红书" height="19" align="absmiddle">　Simulation · Embodied Momo · ♥ 102<br>Watch the overhead and wrist views as the operator switches step sizes on a simulated Panda.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://x.com/aravindr93/status/2132662449820336511"><img src="assets/demos/redirect.svg" width="100%" alt="Change the goal mid-sort" align="absmiddle"></a><br><b>#05　<a href="https://x.com/aravindr93/status/2132662449820336511">▶ Change the goal mid-sort</a></b>　🔥 70.0<br><img src="assets/labels/x.svg" alt="X" height="19" align="absmiddle">　Simulation · Aravind Rajeswaran · ♥ 104<br>At 1:17 the speaker changes the instruction during cylinder sorting. The author notes that most playback is sped up.</td>
+<td width="50%" valign="top"><a href="https://x.com/runtimesi/status/2132733325467082883"><img src="assets/demos/elephant.svg" width="100%" alt="Draw an elephant’s trunk" align="absmiddle"></a><br><b>#06　<a href="https://x.com/runtimesi/status/2132733325467082883">▶ Draw an elephant’s trunk</a></b>　🔥 54.6<br><img src="assets/labels/x.svg" alt="X" height="19" align="absmiddle">　Hardware · Runtime · ♥ 41<br>Runtime asks a physical arm to finish an elephant drawing and compares the stroke with other controllers.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://www.xiaohongshu.com/explore/6b20b3c3000000002a010c14"><img src="assets/demos/dock.svg" width="100%" alt="Dock a cylinder" align="absmiddle"></a><br><b>#07　<a href="https://www.xiaohongshu.com/explore/6b20b3c3000000002a010c14">▶ Dock a cylinder</a></b>　🔥 46.9<br><img src="assets/labels/red.svg" alt="小红书" height="19" align="absmiddle">　Simulation · 吃不胖火柴人 · ♥ 22<br>A wrist camera and keypad guide a simulated FR3 as it moves an orange cylinder onto a target.</td>
+<td width="50%" valign="top"><a href="https://github.com/vegetabledogzy/robo-panda"><img src="https://raw.githubusercontent.com/vegetabledogzy/robo-panda/main/media/preview.gif" width="100%" alt="robo-panda" align="absmiddle"></a><br><b>#08　<a href="https://github.com/vegetabledogzy/robo-panda">robo-panda</a></b>　🔥 39.3<br><img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　Simulation · vegetabledogzy · ★ 2<br>Drag the gripper in a browser. Try one of 42 instructions with the mouse or hand the controls to Skydive.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://x.com/Shi_Soul/status/2132712395860762666"><img src="assets/demos/g1.svg" width="100%" alt="Walk and reach with G1" align="absmiddle"></a><br><b>#09　<a href="https://x.com/Shi_Soul/status/2132712395860762666">▶ Walk and reach with G1</a></b>　🔥 37.5<br><img src="assets/labels/x.svg" alt="X" height="19" align="absmiddle">　Simulation · Weiji Xie · ♥ 11<br>Keyboard inputs steer a simulated G1. A locomotion policy handles walking and inverse kinematics controls its hands.</td>
+<td width="50%" valign="top"><a href="https://www.xiaohongshu.com/explore/6b20ea2f000000000b0396fa"><img src="assets/demos/textures.svg" width="100%" alt="Stack blocks in RoboDojo" align="absmiddle"></a><br><b>#10　<a href="https://www.xiaohongshu.com/explore/6b20ea2f000000000b0396fa">▶ Stack blocks in RoboDojo</a></b>　🔥 33.0<br><img src="assets/labels/red.svg" alt="小红书" height="19" align="absmiddle">　Simulation · 荣花直辉 · ♥ 12<br>A custom teleoperation panel brings three camera views and Cartesian controls to a three-block stacking task.</td>
 </tr>
 </table>
 
-## Give Skydive a prompt
+<sub>Images include original illustrations and project previews. Rankings measure interest, not robot performance. Some posts require sign-in.</sub>
 
-- [Sort two cubes](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt) — Pair each cube with its target zone and stop after releasing and lifting the gripper.
-- [Open the microwave](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt) — Use the vertical handle to open the door, then release it and back away.
+## More projects and recordings
 
-## Share an attempt
+<a href="https://github.com/MuQY1818/Skydive-Robot-Use"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/opening.png" width="56" alt="Skydive Robot Use" align="absmiddle"></a>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　#11 <a href="https://github.com/MuQY1818/Skydive-Robot-Use">Skydive Robot Use</a> · <a href="docs/projects.md#skydive-robot-use">How to run</a><br>
+<a href="https://x.com/DJiafei/status/2132760093397492181"><img src="assets/demos/yam.svg" width="56" alt="Pack a brick, then a ball" align="absmiddle"></a>　<img src="assets/labels/x.svg" alt="X" height="19" align="absmiddle">　#12 <a href="https://x.com/DJiafei/status/2132760093397492181">Pack a brick, then a ball</a>
 
-What did the gripper miss? Where did the agent recover? [Report a success or failure](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=trial.yml) with the task, controls and any human help. A short recording is enough to start.
+## Prompts
 
-Found a demo on **GitHub, X or Xiaohongshu**? [Send the original post](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml) with credit to the creator. You can also [contribute one YAML file](CONTRIBUTING.md) in English or Chinese.
+<a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt"><img src="assets/mini/prompt.svg" width="56" alt="Sort two cubes" align="absmiddle"></a>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt">Sort two cubes</a><br>
+<a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt"><img src="assets/mini/prompt.svg" width="56" alt="Open the microwave" align="absmiddle"></a>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt">Open the microwave</a>
 
-<details>
-<summary><b>Explore papers, benchmarks and tools</b></summary>
+## Papers and benchmarks
 
-### Papers
+<a href="https://github.com/RoboDojo-Benchmark/RoboDojo"><img src="assets/mini/benchmark.svg" width="56" alt="RoboDojo" align="absmiddle"></a>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/RoboDojo-Benchmark/RoboDojo">RoboDojo</a><br>
+<a href="https://github.com/RoboProbe/RoboProbe"><img src="assets/mini/benchmark.svg" width="56" alt="RoboProbe" align="absmiddle"></a>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/RoboProbe/RoboProbe">RoboProbe</a><br>
+<a href="https://github.com/VisionChengzhuo/skydive-embodied-harness"><img src="assets/mini/benchmark.svg" width="56" alt="Skydive-RUA" align="absmiddle"></a>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/VisionChengzhuo/skydive-embodied-harness">Skydive-RUA</a><br>
+<a href="https://arxiv.org/abs/2609.24170"><img src="assets/mini/paper.svg" width="56" alt="An Unexpected Robot Policy" align="absmiddle"></a>　<img src="assets/labels/others.svg" alt="Others" height="19" align="absmiddle">　<a href="https://arxiv.org/abs/2609.24170">An Unexpected Robot Policy</a>
 
-- [An Unexpected Robot Policy](https://arxiv.org/abs/2609.24170) — GPT-6 Astra on RoboDojo. The paper used a tool interface, so its scores belong to a separate experimental condition.
+## Guides and tools
 
-### Benchmarks and evaluation
-
-- [RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo) — Official simulation tasks and scoring. A target for a future desktop adapter.
-- [RoboProbe](https://github.com/RoboProbe/RoboProbe) — Compare desktop inputs with model-generated end-effector targets.
-- [Skydive-RUA](https://github.com/VisionChengzhuo/skydive-embodied-harness) — Compare a LIBERO controller that uses a model API and simulator state with screen-only control.
-
-### Guides
-
-- [Awesome Skydive](https://github.com/Wanli-Lee/awesome-skydive) — A broader collection of desktop use cases for comparison.
-- [Meet Skydive](https://openai.com/index/meet-skydive/) — How desktop video, voice and pointer actions work together.
-- [Skydive setup](https://learn.chatgpt.com/docs/features/skydive) — Check access and set up the Mac client before running a trial.
-
-### Tools
-
-- [MuJoCo](https://github.com/google-deepmind/mujoco) — Physics engine used by Skydive Robot Use and robo-panda. Useful for examining contact and friction failures.
-- [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie) — Robot models for new scenes. Check the license of each model before redistribution.
-
-</details>
+<a href="https://github.com/Wanli-Lee/awesome-skydive"><img src="assets/mini/guide.svg" width="56" alt="Awesome Skydive" align="absmiddle"></a>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/Wanli-Lee/awesome-skydive">Awesome Skydive</a><br>
+<a href="https://openai.com/index/meet-skydive/"><img src="assets/mini/guide.svg" width="56" alt="Meet Skydive" align="absmiddle"></a>　<img src="assets/labels/others.svg" alt="Others" height="19" align="absmiddle">　<a href="https://openai.com/index/meet-skydive/">Meet Skydive</a><br>
+<a href="https://github.com/google-deepmind/mujoco"><img src="assets/mini/tool.svg" width="56" alt="MuJoCo" align="absmiddle"></a>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/google-deepmind/mujoco">MuJoCo</a><br>
+<a href="https://github.com/google-deepmind/mujoco_menagerie"><img src="assets/mini/tool.svg" width="56" alt="MuJoCo Menagerie" align="absmiddle"></a>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/google-deepmind/mujoco_menagerie">MuJoCo Menagerie</a><br>
+<a href="https://learn.chatgpt.com/docs/features/skydive"><img src="assets/mini/guide.svg" width="56" alt="Skydive setup" align="absmiddle"></a>　<img src="assets/labels/others.svg" alt="Others" height="19" align="absmiddle">　<a href="https://learn.chatgpt.com/docs/features/skydive">Skydive setup</a>
 
 ---
 
-[How to compare runs](docs/trials.md) · [Download the catalog](data/resources.json) · [Contributing](CONTRIBUTING.md) · [CC0](LICENSE)
+[Add your work](CONTRIBUTING.md) · [Compare experiments](docs/trials.md) · [Full catalog](data/resources.json) · [CC0](LICENSE)
 
-Independent community project. Cover and task diagrams are illustrations. Project previews and videos belong to their credited sources.
+Independent community collection. Original posts, previews and code belong to their creators.

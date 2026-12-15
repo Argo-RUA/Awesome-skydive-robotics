@@ -11,7 +11,9 @@ An issue is enough. Share a public link and explain the connection to Skydive in
 1. Search [the catalog](data/resources.json) by name and URL. Prefer an update to a duplicate. / 按名称和网址查重，已有项目优先更新。
 2. Choose the path below. Replace `id` with a unique, stable lowercase slug such as `panda-door-01`. GitHub's **Add file → Create new file** accepts the entire path, even for a new directory. / 选择下表路径并替换 `id`。可以在 GitHub 网页直接输入完整路径创建目录和文件。
 3. Copy an example. Use only plain text in descriptions. Supply `en`, `zh` or both. If only one is present the other page marks the original language. / 复制示例，简介使用纯文本，中英至少填写一种。缺少译文时另一版会标注原文语言。
-4. Commit the YAML only. CI validates it and attaches the rendered pages and JSON as the **catalog** artifact. After merge the bot refreshes all three files. / 只提交 YAML，在 Actions 的 **catalog** 产物中预览。合并后机器人会更新两个首页和 JSON。
+4. Commit the YAML only. CI builds both homepages, the project guide and JSON. [Ranking data](docs/ranking.md) is maintained separately. / 只提交 YAML。CI 会生成双语首页、项目指南和 JSON。[热度数据](docs/ranking.md)由维护者单独更新。
+
+The source badge follows the primary URL. Use the original post and credit its creator with `author`. Related videos and trials should set `project` to the existing ID. Don't submit a score or edit the snapshot. / 来源标签按主链接自动识别。请用原帖链接并在 `author` 标明作者。已有项目的补充视频和实验请关联原项目 ID，投稿无需填写热度分或编辑快照。
 
 | Kind / 类型 | Path / 路径 | Example / 示例 |
 | --- | --- | --- |

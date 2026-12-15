@@ -1,0 +1,15 @@
+kind: video
+name: Walk and reach with G1
+name_zh: G1 行走与伸手
+author: Weiji Xie
+url: https://x.com/Shi_Soul/status/2132712395860762666
+added: 2026-12-15
+description:
+  en: Keyboard inputs steer a simulated G1. A locomotion policy handles walking and inverse kinematics controls its hands.
+  zh: Skydive 用键盘指挥 G1，行走由运动策略执行，手部由逆运动学控制。
+environment: [simulation]
+embodiment: [humanoid]
+tasks: [locomotion, manipulation]
+illustration: assets/demos/g1.svg
+evidence:
+  demonstrated: https://x.com/Shi_Soul/status/2132712395860762666

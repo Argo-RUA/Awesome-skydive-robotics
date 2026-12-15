@@ -42,6 +42,10 @@
       "$ref": "#/$defs/line",
       "maxLength": 100
     },
+    "author": {
+      "$ref": "#/$defs/line",
+      "maxLength": 80
+    },
     "url": {
       "$ref": "#/$defs/url"
     },
@@ -51,7 +55,7 @@
     },
     "illustration": {
       "type": "string",
-      "pattern": "^assets/tasks/[a-z0-9-]+\\.svg$"
+      "pattern": "^assets/(tasks|demos)/[a-z0-9-]+\\.svg$"
     },
     "added": {
       "type": "string",

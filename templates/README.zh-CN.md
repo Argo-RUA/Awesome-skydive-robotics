@@ -1,32 +1,26 @@
-<!-- 由模板和 YAML 生成。投稿请看 CONTRIBUTING.md。 -->
+<!-- 由目录数据生成。投稿请看 CONTRIBUTING.md。 -->
 ![Awesome Skydive Robotics](assets/skydive-robotics.jpg)
 
 <div align="center">
 
-**只看屏幕、只用鼠标和键盘，Skydive 能指挥机械臂拉开微波炉门吗？**
+**从语音指挥夹爪到人形机器人行走，看看大家怎么用 Skydive 操作机器人。**
 
-[浏览器里试一题](https://vegetabledogzy.github.io/robo-panda/sim.html#lang=zh&blind=1&n=1&by=agent)　·　[在 Mac 上运行](docs/start.md#local)　·　[分享演示](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)　·　[English](README.md)
+[English](README.md)　·　[动手试项目](docs/projects.md)　·　[分享演示](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)　·　[记录失败案例](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=trial.yml)
 
 </div>
 
-$projects
+## 🔥 综合热度前十　<sub>$as_of</sub>
 
-$community
+点击图片打开原帖或仓库。**🔥** 综合发布时间和平台热度，**♥** 是点赞数，**★** 是 Star 数。[查看计算方法](docs/ranking.md)
 
-$walkthroughs
+$board
 
-$prompts
+<sub>封面采用原创示意图和项目预览。热度反映社区关注度，不代表机器人性能。部分原帖需登录查看。</sub>
 
-## 你的机械臂卡在哪一步？
-
-夹爪擦过了把手，还是滑落后又抓了回来？[记录一次成功或失败](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=trial.yml)，写明任务、操作方式和人工介入情况。只有一段短录屏也欢迎投稿。
-
-在 **GitHub、X 或小红书** 上看到好玩的演示？[贴上作者的原帖链接](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)，或者[提交一份 YAML 文件](CONTRIBUTING.md)，中英文都可以。
-
-$reference
+$sections
 
 ---
 
-[如何对比实验](docs/trials.md) · [下载完整目录](data/resources.json) · [投稿指南](CONTRIBUTING.md) · [CC0](LICENSE)
+[参与共建](CONTRIBUTING.md) · [如何对比实验](docs/trials.md) · [完整数据](data/resources.json) · [CC0](LICENSE)
 
-社区独立维护。封面和任务图为示意插画，项目预览与视频来自标注的原作者。
+社区独立维护，原帖、项目预览和代码归原作者所有。

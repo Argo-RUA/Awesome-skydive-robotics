@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 306" width="640" height="306" role="img">
+<title>Mixed material stacking · task illustration</title>
+<defs>
+  <radialGradient id="sky" cx=".54" cy=".75" r=".85"><stop stop-color="#723572"/><stop offset="1" stop-color="#051232"/></radialGradient>
+  <linearGradient id="metal"><stop stop-color="#859dda"/><stop offset=".23" stop-color="white"/><stop offset=".66" stop-color="#dce7ff"/><stop offset="1" stop-color="#667fb8"/></linearGradient>
+  <linearGradient id="glass"><stop stop-color="#cefaff" stop-opacity=".9"/><stop offset=".3" stop-color="#d0f8ff" stop-opacity=".13"/><stop offset=".75" stop-color="#9fc9ff" stop-opacity=".28"/><stop offset="1" stop-color="#c8f1ff" stop-opacity=".72"/></linearGradient>
+  <pattern id="floor" patternUnits="userSpaceOnUse" width="96" height="44"><path d="M0 22 48 0 96 22 48 44Z" fill="none" stroke="#d4eaff" stroke-opacity=".14"/></pattern>
+  <marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6 1 3Z" fill="#ffb0eb"/></marker>
+</defs>
+<rect width="640" height="306" fill="url(#sky)"/>
+<path d="M0 158 320 56 640 158V306H0Z" fill="url(#floor)"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="320" cy="265" rx="98" ry="20" fill="#031033" opacity=".54"/>
+<g transform="translate(320 241) scale(0.89)" stroke="#ecfbff" stroke-opacity=".45" stroke-width="1.6">
+  <path fill="#327af4" d="M-58-62 0-38V20L-58-4Z"/><path fill="#2143c9" d="M58-62 0-38V20L58-4Z"/>
+  <path fill="#80d8ff" d="M-58-62 0-86 58-62 0-38Z"/>
+</g>
+<g transform="translate(320 189) scale(0.89)" stroke="#ecfbff" stroke-opacity=".45" stroke-width="1.6">
+  <path fill="#bd9362" d="M-58-62 0-38V20L-58-4Z"/><path fill="#91613f" d="M58-62 0-38V20L58-4Z"/>
+  <path fill="#f5dbab" d="M-58-62 0-86 58-62 0-38Z"/>
+</g>
+<path stroke="#682f13" opacity=".6" stroke-width="3" d="M276 148l36 15m-42-4 26 10m-4 10 23 10m15-9 37-15m-17 18 12-5"/>
+<g transform="translate(320 105) scale(0.9)" stroke="#ecfbff" stroke-opacity=".45" stroke-width="1.6">
+  <path fill="#b5cff9" d="M-58-62 0-38V20L-58-4Z"/><path fill="#7792c3" d="M58-62 0-38V20L58-4Z"/>
+  <path fill="#f2f7ff" d="M-58-62 0-86 58-62 0-38Z"/>
+</g>
+<g transform="translate(320 91) scale(0.91)">
+  <rect x="-29" y="-400" width="58" height="318" fill="url(#metal)"/>
+  <rect x="-36" y="-116" width="72" height="29" rx="9" fill="#101e48" stroke="#6895dc" stroke-width="2"/>
+  <path stroke="#51deff" stroke-width="4" d="M-34-101H34"/>
+  <path fill="none" stroke="url(#metal)" stroke-width="17" d="M-70-9V-55L-47-78H47L70-55V-9"/>
+  <rect x="-53" y="-92" width="106" height="31" rx="9" fill="url(#metal)"/>
+  <rect x="-32" y="-85" width="64" height="16" rx="6" fill="#12275a"/>
+  <circle cy="-77" r="5" fill="#47edff"/>
+  <path stroke="#0b1638" stroke-width="17" d="M-68-33V-9M68-33V-9"/>
+</g>
+<g stroke="#ffb0eb" fill="none" stroke-width="4"><path d="M177 59h-36v36m0 98v36h36m293 0h36v-36m0-98V59h-36"/><path d="M310 148h20m-10-10v20"/></g>
+<path d="M419 97V175" stroke="#ffb0eb" stroke-width="4" stroke-dasharray="7 10" marker-end="url(#tip)" fill="none"/>
+</g>
+<g transform="translate(585 250)">
+  <circle r="32" fill="#05132c" opacity=".84" stroke="#ffffff" stroke-opacity=".65" stroke-width="2"/>
+  <path fill="#fff" d="M-8-14V14L15 0Z"/>
+</g>
+</svg>

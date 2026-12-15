@@ -1,0 +1,15 @@
+kind: video
+name: Stack blocks in RoboDojo
+name_zh: RoboDojo 异材质堆叠
+author: 荣花直辉
+url: https://www.xiaohongshu.com/explore/6b20ea2f000000000b0396fa
+added: 2026-12-15
+description:
+  en: A custom teleoperation panel brings three camera views and Cartesian controls to a three-block stacking task.
+  zh: 通过自制界面观察头部和双腕相机，尝试叠起三种材质的方块。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [stacking]
+illustration: assets/demos/textures.svg
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b20ea2f000000000b0396fa

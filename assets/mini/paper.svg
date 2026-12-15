@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="76" viewBox="0 0 134 76">
+<title>paper</title>
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#363090"/><stop offset="1" stop-color="#071430"/></linearGradient></defs>
+<rect width="134" height="76" rx="8" fill="url(#g)"/>
+<circle cx="120" cy="5" r="49" fill="#9fbeff" opacity=".13"/>
+<g stroke-linecap="round" stroke-linejoin="round"><path d="M45 11h34l14 14v40H45Z" fill="white"/><path d="M79 11v14h14M53 33h31M53 41h31M53 49h17" fill="none" stroke="#4c56b7" stroke-width="4"/></g>
+</svg>

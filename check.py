@@ -24,7 +24,9 @@ def check_links(rendered):
             if parts.scheme:
                 continue
             target = (ROOT / Path(name).parent / parts.path).resolve() if parts.path else ROOT / name
-            if not target.is_relative_to(ROOT) or not target.is_file():
+            if not target.is_relative_to(ROOT) or (
+                not target.is_file() and target.relative_to(ROOT).as_posix() not in rendered
+            ):
                 raise ValueError(f"{name}: missing local link {url}")
             if parts.fragment:
                 page = docs.get(target.relative_to(ROOT).as_posix())

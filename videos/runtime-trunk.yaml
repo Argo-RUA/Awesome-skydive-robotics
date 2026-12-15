@@ -1,0 +1,16 @@
+kind: video
+name: Draw an elephant’s trunk
+name_zh: 补画大象鼻子
+author: Runtime
+url: https://x.com/runtimesi/status/2132733325467082883
+added: 2026-12-15
+description:
+  en: Runtime asks a physical arm to finish an elephant drawing and compares the stroke with other controllers.
+  zh: Runtime 让真机补画象鼻，并对比不同控制方法画出的线条。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [drawing]
+supervision: Not specified in the public post. Shared as an observation only.
+illustration: assets/demos/elephant.svg
+evidence:
+  demonstrated: https://x.com/runtimesi/status/2132733325467082883

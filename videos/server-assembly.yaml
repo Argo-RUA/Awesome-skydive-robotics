@@ -1,0 +1,15 @@
+kind: video
+name: Assemble a server
+name_zh: 按清单装服务器
+author: Yusenthebot
+url: https://www.xiaohongshu.com/explore/6b20c01f000000001203d729
+added: 2026-12-15
+description:
+  en: Skydive selects predefined skills from a checklist to fit components on a simulated motherboard.
+  zh: 读取装配清单，选择预设技能，把零件装到仿真主板上。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [assembly]
+illustration: assets/demos/chip.svg
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b20c01f000000001203d729

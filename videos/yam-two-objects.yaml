@@ -1,0 +1,15 @@
+kind: video
+name: Pack a brick, then a ball
+name_zh: 先装积木，再装球
+author: Jiafei Duan
+illustration: assets/demos/yam.svg
+url: https://x.com/DJiafei/status/2132760093397492181
+added: 2026-12-15
+description:
+  en: Four views and two sets of joint sliders guide the simulated arms through an ordered packing task.
+  zh: 通过四路视角和双臂关节滑杆，尝试按顺序将积木和球放进盒子。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [pick-and-place]
+evidence:
+  demonstrated: https://x.com/DJiafei/status/2132760093397492181

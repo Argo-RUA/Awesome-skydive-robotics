@@ -11,14 +11,14 @@
 
 `scripts/catalog.py` loads the YAML files and checks IDs, sources and relationships. `scripts/generate.py` renders the [English](../templates/README.md) and [Chinese](../templates/README.zh-CN.md) templates and the JSON export. The export preserves the old `category`, `en`, `zh` fields. Use `kind`, `environment` and `description` for new clients. A missing translation is only filled in the legacy fields and the display, never in the source.
 
-PR checks run with read-only repository permissions. After a push to main, a separate job publishes only the three generated files if needed. A superseded run skips publication. If repository policy blocks bot pushes, keep the policy and submit the generated diff via a maintainer PR. To recover, rerun Catalog on the latest main or run the following on an up-to-date checkout.
+PR checks run with read-only repository permissions. A separate job publishes generated views on main. It skips superseded runs. For [ranking](ranking.md), review original URLs and counts before accepting changes. If branch policy blocks bot pushes, submit generated changes in a maintainer PR.
 
-PR 检查以只读权限运行，主分支合并后独立作业只更新三个生成文件。若保护规则阻止机器人推送，请保留保护规则，通过维护者 PR 提交最新生成差异。可以在最新 main 手动重跑 Catalog，或在本地执行以下命令。
+PR 检查以只读权限运行，主分支合并后独立作业只更新生成文件。审核[排行榜](ranking.md)时请核对原始链接与互动数据。若保护规则阻止机器人推送，请通过维护者 PR 提交最新生成差异。
 
 ```bash
 python check.py --write
 python check.py --strict
-git diff -- README.md README.zh-CN.md data/resources.json
+git diff -- README.md README.zh-CN.md docs/projects.md data/resources.json
 ```
 
 `--strict` verifies exact output. Default checks preview changes in memory so contributors can leave generated files untouched. CI checks local links. External URLs and their claims require human review. / 严格模式比对生成内容，默认模式只在内存中预览。CI 检查本地链接，外部链接和具体声明需人工核验。

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="76" viewBox="0 0 134 76">
+<title>video</title>
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#0d3c95"/><stop offset="1" stop-color="#071430"/></linearGradient></defs>
+<rect width="134" height="76" rx="8" fill="url(#g)"/>
+<circle cx="120" cy="5" r="49" fill="#72d7ff" opacity=".13"/>
+<g stroke-linecap="round" stroke-linejoin="round"><circle cx="67" cy="38" r="27" fill="none" stroke="#fff" stroke-width="4"/><path d="M59 23 82 38 59 53Z" fill="white"/></g>
+</svg>

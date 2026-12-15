@@ -1,0 +1,15 @@
+kind: video
+name: Sort colored blocks
+name_zh: 按颜色搬方块
+author: Embodied Momo
+illustration: assets/demos/sorting.svg
+url: https://www.xiaohongshu.com/explore/6b20af66000000000c00c488
+added: 2026-12-15
+description:
+  en: Watch the overhead and wrist views as the operator switches step sizes on a simulated Panda.
+  zh: 从全景和腕部视角看 Panda 如何用不同步长对齐和搬运色块。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [sorting]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b20af66000000000c00c488

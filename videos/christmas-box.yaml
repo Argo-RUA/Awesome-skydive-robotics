@@ -1,0 +1,16 @@
+kind: video
+name: Assemble a gift box
+name_zh: 组装圣诞礼盒
+author: Nikhil Abraham
+url: https://x.com/nikhilabm/status/2132725993974743377
+added: 2026-12-15
+description:
+  en: Two arms work on a Christmas box through a browser control panel. The author describes a mid-task correction.
+  zh: 通过浏览器控制双臂组装圣诞礼盒，作者还记录了操作中的纠错。
+environment: [hardware]
+embodiment: [dual-arm]
+tasks: [assembly]
+supervision: Not specified in the public post. Shared as an observation only.
+illustration: assets/demos/gift.svg
+evidence:
+  demonstrated: https://x.com/nikhilabm/status/2132725993974743377

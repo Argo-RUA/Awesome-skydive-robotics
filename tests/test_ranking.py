@@ -1,0 +1,94 @@
+import json
+import unittest
+from copy import deepcopy
+
+from scripts.catalog import ROOT, load
+from scripts.generate import outputs
+from scripts.ranking import rank, score, source
+
+
+def fixture(n=12):
+    items = []
+    observations = {}
+    for i in range(n):
+        key = f"fixture-{i:02}"
+        url = f"https://x.com/author/status/{100+i}"
+        items.append(dict(id=key, name=key, url=url, kind="video",
+                          description={"en": "A recording"}, evidence={"demonstrated": url}))
+        observations[key] = dict(url=url, published="2026-12-08", checked="2026-12-15", likes=i)
+    return items, {"as_of": "2026-12-15", "observations": observations}
+
+
+class RankingTests(unittest.TestCase):
+    def test_domains(self):
+        for host, expected in (("www.xiaohongshu.com", "小红书"), ("xhslink.com", "小红书"),
+                               ("x.com", "X"), ("twitter.com", "X"), ("github.com", "GitHub"),
+                               ("lab.github.io", "GitHub"), ("example.com", "Others"),
+                               ("www.x.com.example.org", "Others"), ("notx.com", "Others")):
+            self.assertEqual(source(f"https://{host}/p"), expected)
+
+    def test_decay_and_ties(self):
+        pool = [1, 5, 5, 19]
+        points = score(pool, 5, 0, 0)
+        self.assertAlmostEqual(points, 20 + 80 * (2 + 5 * 5 / 55) / 9)
+        self.assertAlmostEqual(score(pool, 5, 7, 2), points / 2)
+        self.assertAlmostEqual(score(pool, 5, 7, 9), points / 4)
+        self.assertLess(score(pool, 1, 0, 0), points)
+        self.assertGreater(score(pool, 19, 0, 0), points)
+
+    def test_only_ten_large_cards_and_other_titles_are_compact(self):
+        items, snapshot = fixture()
+        views = outputs(items, snapshot)
+        for page in ("README.md", "README.zh-CN.md"):
+            text = views[page]
+            self.assertEqual(text.count('valign="top"'), 10)
+            self.assertEqual(text.count('width="56"'), 2)
+            self.assertEqual(text.count('alt="X"'), 12)
+            self.assertIn("#01", text)
+            self.assertIn("#12", text)
+            self.assertLess(text.index("fixture-11"), text.index("fixture-00"))
+
+    def test_equal_signals_are_stable_and_share_one_rank_per_project(self):
+        items, snapshot = fixture(3)
+        for row in snapshot["observations"].values():
+            row["likes"] = 7
+        for item in items[:2]:
+            item["project"] = "one-platform"
+        self.assertEqual([x["heat"].get("rank") for x in rank(list(reversed(items)), snapshot)],
+                         [2, None, 1])
+
+    def test_stale_missing_and_scripted_are_unranked(self):
+        items, snap = fixture(5)
+        snap["observations"]["fixture-00"].update(published="2026-11-01", checked="2026-11-30")
+        del snap["observations"]["fixture-01"]
+        items[2]["evidence"] = {"scripted": items[2]["url"]}
+        items[3]["evidence"] = {"related": items[3]["url"]}
+        result = rank(items, snap)
+        self.assertTrue(all("heat" not in x for x in result[:4]))
+        self.assertEqual(result[4]["heat"]["rank"], 1)
+
+    def test_counts_cannot_be_attached_to_unrelated_links(self):
+        items, snap = fixture(1)
+        for changes in ({"likes": -1}, {"likes": True}, {"checked": "2026-12-16"},
+                        {"published": "2026-12-17"}, {"url": "https://example.org"},
+                        {"stars": 15}, {"score": 99}):
+            bad = deepcopy(snap)
+            bad["observations"]["fixture-00"].update(changes)
+            with self.assertRaises(ValueError):
+                rank(items, bad)
+
+    def test_source_normalization_is_independent(self):
+        items, snap = fixture(3)
+        row = snap["observations"]["fixture-02"]
+        items[2]["url"] = row["url"] = "https://github.com/test/repo"
+        row["stars"] = row.pop("likes")
+        mixed = rank(items, snap)[2]["heat"]
+        isolated = rank(items[2:], snap)[0]["heat"]
+        self.assertEqual(mixed["score"], isolated["score"])
+        self.assertEqual(mixed["metric"], "stars")
+        self.assertEqual((mixed["rank"], isolated["rank"]), (2, 1))
+
+    def test_all_catalog_records_are_attributed(self):
+        data = json.loads(outputs(load())["data/resources.json"])
+        self.assertTrue(all(x["source_platform"] == source(x["url"]) for x in data))
+        self.assertTrue((ROOT / "data/heat.json").is_file())

@@ -77,8 +77,8 @@ def validate(entry):
     evidence = set(entry["evidence"])
     if "image" in entry and kind != "project":
         raise ValueError("only projects can provide an upstream image")
-    if "illustration" in entry and "scripted" not in evidence:
-        raise ValueError("task diagrams belong to scripted videos")
+    if "illustration" in entry and kind != "video":
+        raise ValueError("only video records can use an illustration")
     if "scripted" in evidence:
         if evidence != {"scripted"} or kind != "video":
             raise ValueError("scripted is exclusive to task walkthroughs")

@@ -25,7 +25,7 @@ jobs:
       - name: Check generated files if a PR edits them directly
         if: github.event_name == 'pull_request'
         run: |
-          if ! git diff --quiet HEAD^1 HEAD -- README.md README.zh-CN.md data/resources.json; then
+          if ! git diff --quiet HEAD^1 HEAD -- README.md README.zh-CN.md data/resources.json docs/projects.md; then
             python check.py --strict
           fi
       - name: Build and verify the catalog
@@ -40,6 +40,7 @@ jobs:
             README.md
             README.zh-CN.md
             data/resources.json
+            docs/projects.md
           if-no-files-found: error
           retention-days: 7
 
@@ -58,10 +59,10 @@ jobs:
           path: ${{ runner.temp }}/catalog
       - name: Publish only generated files for the current main commit
         run: |
-          for view in README.md README.zh-CN.md data/resources.json; do
+          for view in README.md README.zh-CN.md data/resources.json docs/projects.md; do
             cp "$RUNNER_TEMP/catalog/$view" "$view"
           done
-          git add -- README.md README.zh-CN.md data/resources.json
+          git add -- README.md README.zh-CN.md data/resources.json docs/projects.md
           if git diff --cached --quiet; then
             echo "Catalog already current"
             exit 0

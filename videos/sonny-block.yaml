@@ -1,0 +1,16 @@
+kind: video
+name: Voice-guided pick and place
+name_zh: 语音指令搬积木
+author: Josh Gruenstein
+illustration: assets/demos/voice.svg
+url: https://x.com/joshgruenstein/status/2132690652102037679
+added: 2026-12-15
+description:
+  en: A voice request starts a real-time pick-and-place attempt using a multi-camera interface.
+  zh: 从一句语音指令开始，通过多相机界面控制夹爪，把积木移向纸盒。
+environment: [hardware]
+embodiment: [dual-arm]
+tasks: [pick-and-place]
+supervision: Not specified in the public post. Shared as an observation only.
+evidence:
+  demonstrated: https://x.com/joshgruenstein/status/2132690652102037679

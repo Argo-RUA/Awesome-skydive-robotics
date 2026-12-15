@@ -50,10 +50,10 @@ class CatalogTests(unittest.TestCase):
         for kind, sample in self.example.items():
             self.put(f"{FOLDERS[kind]}/example-{kind}.yaml", sample)
         views = outputs(load(self.root))
-        self.assertIn("**失败**", views["README.zh-CN.md"])
-        self.assertIn("**Success**", views["README.md"])
-        self.assertIn("(ZH)", views["README.md"])
-        self.assertIn("(EN)", views["README.zh-CN.md"])
+        self.assertIn("失败 · Example missed handle", views["README.zh-CN.md"])
+        self.assertIn("Success · Example lift attempt", views["README.md"])
+        records = json.loads(views["data/resources.json"])
+        self.assertTrue(all(x["en"] and x["zh"] for x in records))
 
     def test_two_independent_submissions_combine_deterministically(self):
         self.project("beta")
@@ -64,7 +64,7 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(rendered, outputs(load(self.root)))
         for page in PAGES.values():
             for name in ("alpha", "beta"):
-                self.assertIn(f"(https://github.com/test/{name})", rendered[page])
+                self.assertIn(f'href="https://github.com/test/{name}"', rendered[page])
                 self.assertIn(f"projects/{name}/project.yaml", rendered["data/resources.json"])
 
     def test_one_source_controls_each_view_and_removal(self):
@@ -74,10 +74,12 @@ class CatalogTests(unittest.TestCase):
         before = outputs(load(self.root))
         (self.root / "projects/alpha/project.yaml").unlink()
         after = outputs(load(self.root))
-        for file in before:
+        for file in ("docs/projects.md", "data/resources.json"):
             self.assertIn("描述更新", before[file])
             self.assertNotIn("描述更新", after[file])
             self.assertNotIn("projects/alpha/", after[file])
+        for page in PAGES.values():
+            self.assertNotIn("https://github.com/test/alpha", after[page])
 
     def test_normalized_duplicate(self):
         self.project("alpha")
@@ -157,10 +159,11 @@ class CatalogTests(unittest.TestCase):
         self.put("videos/social.yaml", dict(self.example["video"], url="https://x.com/creator/status/123"))
         self.put("videos/test.yaml", dict(self.example["video"], project="alpha",
                  evidence={"scripted": "https://example.org/credits"}))
-        view = outputs(load(self.root))["README.md"]
-        self.assertIn("· X", view)
-        self.assertIn("Scripted walkthroughs", view)
-        self.assertLess(view.index("## Community recordings"), view.index("Scripted walkthroughs"))
+        pages = outputs(load(self.root))
+        view = pages["README.md"]
+        self.assertIn('alt="X"', view)
+        self.assertIn("Scripted walkthroughs", pages["docs/projects.md"])
+        self.assertNotIn("Scripted walkthroughs", view)
         self.assertNotIn("[Background]", view)
         self.assertNotIn("[Entry]", view)
 
@@ -186,7 +189,7 @@ class CatalogTests(unittest.TestCase):
     def test_plain_text_and_machine_export(self):
         self.project("alpha", description={"en": "<test> | [click](x)"})
         views = outputs(load(self.root))
-        self.assertIn(r"&lt;test&gt; \| \[click\](x)", views["README.md"])
+        self.assertIn(r"&lt;test&gt; \| \[click\](x)", views["docs/projects.md"])
         record = json.loads(views["data/resources.json"])[0]
         self.assertEqual(record["category"], "simulation")
         self.assertEqual(record["en"], record["zh"])

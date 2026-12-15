@@ -1,32 +1,26 @@
-<!-- Generated from templates and YAML. See CONTRIBUTING.md. -->
+<!-- Generated from the catalog. Contribute YAML, not a README edit. -->
 ![Awesome Skydive Robotics](assets/skydive-robotics.jpg)
 
 <div align="center">
 
-**Can Skydive open a microwave with just a screen, a mouse and a keyboard?**
+**From a voice-guided grasp to a walking humanoid. See what people are doing with Skydive.**
 
-[Try a blind task](https://vegetabledogzy.github.io/robo-panda/sim.html#lang=en&blind=1&n=1&by=agent)　·　[Run it on your Mac](docs/start.md#local)　·　[Share a demo](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)　·　[简体中文](README.zh-CN.md)
+[简体中文](README.zh-CN.md)　·　[Try a project](docs/projects.md)　·　[Share a demo](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)　·　[Report a failure](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=trial.yml)
 
 </div>
 
-$projects
+## 🔥 Top 10　<sub>$as_of</sub>
 
-$community
+Click a picture to open the original. **🔥** combines recency and platform engagement. **♥** counts likes and **★** counts stars. [How ranking works](docs/ranking.md)
 
-$walkthroughs
+$board
 
-$prompts
+<sub>Images include original illustrations and project previews. Rankings measure interest, not robot performance. Some posts require sign-in.</sub>
 
-## Share an attempt
-
-What did the gripper miss? Where did the agent recover? [Report a success or failure](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=trial.yml) with the task, controls and any human help. A short recording is enough to start.
-
-Found a demo on **GitHub, X or Xiaohongshu**? [Send the original post](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml) with credit to the creator. You can also [contribute one YAML file](CONTRIBUTING.md) in English or Chinese.
-
-$reference
+$sections
 
 ---
 
-[How to compare runs](docs/trials.md) · [Download the catalog](data/resources.json) · [Contributing](CONTRIBUTING.md) · [CC0](LICENSE)
+[Add your work](CONTRIBUTING.md) · [Compare experiments](docs/trials.md) · [Full catalog](data/resources.json) · [CC0](LICENSE)
 
-Independent community project. Cover and task diagrams are illustrations. Project previews and videos belong to their credited sources.
+Independent community collection. Original posts, previews and code belong to their creators.
