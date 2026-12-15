@@ -1,0 +1,28 @@
+name: Resource / 收录项目
+description: Suggest an experiment, guide or research link / 推荐实验、指南或研究
+title: "[Resource] "
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Primary URL / 原始链接
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: Evidence / 证据
+      options:
+        - Instructions / 操作说明
+        - Author demo / 作者演示
+        - Independent run / 独立复现
+        - Related resource / 相关资料
+    validations:
+      required: true
+  - type: textarea
+    id: observations
+    attributes:
+      label: Robot, task, environment, controls and evidence / 机器人、任务、环境、控制方式与证据
+      description: Include a trial card for results. Remove private information. / 成绩请附实验卡，删除隐私信息。
+    validations:
+      required: true
