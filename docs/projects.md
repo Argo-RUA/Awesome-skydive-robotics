@@ -12,6 +12,16 @@ This extension of Skydive in Robotics adds fingertip contact maps and external t
 
 [Controls / 操作说明](https://github.com/gulucaptain/skydive-GUI/blob/main/docs/guide.zh-CN.md) · [Preview / 原图](https://github.com/gulucaptain/skydive-GUI/blob/main/docs/preview.png)
 
+## skydive-humanoid
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive-Humanoid](https://github.com/ShengqianChen/Skydive-Humanoid)
+
+Skydive uses a browser console to guide a simulated Unitree G1 as it picks up a soda can and moves it to an open drawer or a blue plate. Each click refreshes the head camera’s color and depth views. / Skydive 通过网页控制仿真宇树 G1，任务是抓起饮料罐，放进打开的抽屉或放到蓝色盘子上。每次点击后，头部相机都会刷新彩色画面和深度图。
+
+[![Skydive-Humanoid](../assets/thumbnails/skydive-humanoid.jpg)](https://github.com/ShengqianChen/Skydive-Humanoid)
+
+[Launch / 在线体验](https://shengqianchen.github.io/Skydive-Humanoid/) · [Controls / 操作说明](https://github.com/ShengqianChen/Skydive-Humanoid#controls) · [Preview / 原图](https://github.com/ShengqianChen/Skydive-Humanoid/blob/main/docs/media/carry.webp)
+
 ## skyrua
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [SkyRUA](https://github.com/HexaFuture/SkyRUA)
