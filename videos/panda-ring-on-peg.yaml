@@ -1,0 +1,18 @@
+kind: video
+name: Slide the blue ring over the peg
+name_zh: Panda 蓝环套柱
+author: 619lyz
+url: https://github.com/619lyz/skydive-in-robotics/blob/main/docs/demos/ring-on-peg.gif
+added: 2026-12-15
+project: skydive-in-robotics
+frame: {at: "00:07"}
+description:
+  en: The Panda lifts a blue ring and lowers it over an orange peg. Watch the peg appear through the opening in the wrist view. The recording runs at 3× speed.
+  zh: Panda 提起蓝色圆环并将它套到橙色立柱上。腕部视角能看到柱头从环中露出，录像为三倍速。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [pick-and-place]
+platforms: [mujoco, browser]
+controls: [gui]
+evidence:
+  demonstrated: https://github.com/619lyz/skydive-in-robotics/blob/main/docs/demos/ring-on-peg.gif

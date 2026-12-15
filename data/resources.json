@@ -720,6 +720,49 @@
   },
   {
     "kind": "video",
+    "name": "Move the black bowl onto the plate",
+    "name_zh": "Panda 将黑碗放上白盘",
+    "author": "619lyz",
+    "url": "https://github.com/619lyz/skydive-in-robotics/blob/main/docs/demos/bowl-on-plate.gif",
+    "added": "2026-12-15",
+    "project": "skydive-in-robotics",
+    "frame": {
+      "at": "00:04"
+    },
+    "description": {
+      "en": "The simulated Panda moves a black bowl onto a white plate. The wrist camera shows the bowl settling inside the rim. The author shows the run at 3× speed.",
+      "zh": "仿真 Panda 把黑碗移到白盘上，腕部相机能看到碗落在盘沿内侧。作者以三倍速展示操作。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "pick-and-place"
+    ],
+    "platforms": [
+      "mujoco",
+      "browser"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://github.com/619lyz/skydive-in-robotics/blob/main/docs/demos/bowl-on-plate.gif"
+    },
+    "image": "assets/frames/panda-bowl-on-plate.jpg",
+    "id": "panda-bowl-on-plate",
+    "source": "videos/panda-bowl-on-plate.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The simulated Panda moves a black bowl onto a white plate. The wrist camera shows the bowl settling inside the rim. The author shows the run at 3× speed.",
+    "zh": "仿真 Panda 把黑碗移到白盘上，腕部相机能看到碗落在盘沿内侧。作者以三倍速展示操作。"
+  },
+  {
+    "kind": "video",
     "frame": {
       "at": "00:15"
     },
@@ -893,6 +936,49 @@
     "outcome": "unknown",
     "en": "Around 1:17, the operator asks for yellow instead of red while building a five-block tower. Most of the footage runs at 2× speed.",
     "zh": "约 1 分 17 秒时，操作者在搭五层积木塔的途中要求把红块换成黄块。多数片段为两倍速。"
+  },
+  {
+    "kind": "video",
+    "name": "Slide the blue ring over the peg",
+    "name_zh": "Panda 蓝环套柱",
+    "author": "619lyz",
+    "url": "https://github.com/619lyz/skydive-in-robotics/blob/main/docs/demos/ring-on-peg.gif",
+    "added": "2026-12-15",
+    "project": "skydive-in-robotics",
+    "frame": {
+      "at": "00:07"
+    },
+    "description": {
+      "en": "The Panda lifts a blue ring and lowers it over an orange peg. Watch the peg appear through the opening in the wrist view. The recording runs at 3× speed.",
+      "zh": "Panda 提起蓝色圆环并将它套到橙色立柱上。腕部视角能看到柱头从环中露出，录像为三倍速。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "pick-and-place"
+    ],
+    "platforms": [
+      "mujoco",
+      "browser"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://github.com/619lyz/skydive-in-robotics/blob/main/docs/demos/ring-on-peg.gif"
+    },
+    "image": "assets/frames/panda-ring-on-peg.jpg",
+    "id": "panda-ring-on-peg",
+    "source": "videos/panda-ring-on-peg.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The Panda lifts a blue ring and lowers it over an orange peg. Watch the peg appear through the opening in the wrist view. The recording runs at 3× speed.",
+    "zh": "Panda 提起蓝色圆环并将它套到橙色立柱上。腕部视角能看到柱头从环中露出，录像为三倍速。"
   },
   {
     "kind": "video",

@@ -51,6 +51,10 @@ Try five MuJoCo tasks in a browser. Compare the main and wrist camera views as y
 
 [Launch / 在线体验](https://619lyz.github.io/skydive-in-robotics/#sim) · [Controls / 操作说明](https://github.com/619lyz/skydive-in-robotics/blob/main/docs/guide.zh-CN.md) · [Preview / 原图](https://github.com/619lyz/skydive-in-robotics/blob/main/docs/preview.png)
 
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Move the black bowl onto the plate](https://github.com/619lyz/skydive-in-robotics/blob/main/docs/demos/bowl-on-plate.gif) / 仿真 Panda 把黑碗移到白盘上，腕部相机能看到碗落在盘沿内侧。作者以三倍速展示操作。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Slide the blue ring over the peg](https://github.com/619lyz/skydive-in-robotics/blob/main/docs/demos/ring-on-peg.gif) / Panda 提起蓝色圆环并将它套到橙色立柱上。腕部视角能看到柱头从环中露出，录像为三倍速。
+
 ## skydive-robot-use
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive Robot Use](https://github.com/MuQY1818/Skydive-Robot-Use)
