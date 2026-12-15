@@ -1,0 +1,24 @@
+kind: video
+name: Stack three bowls in RoboDojo
+name_zh: RoboDojo 双臂叠三只碗
+author: 樱花雪
+url: https://www.xiaohongshu.com/explore/6b212e30000000000d006196
+added: 2026-12-15
+indexed_at: "2026-12-15T21:04:23+08:00"
+frame: {at: "02:12"}
+description:
+  en: Skydive writes and runs Python commands to stack three bowls with two simulated arms. At 02:36 RoboDojo reports success with a score of 100 after 203 simulation steps.
+  zh: Skydive 在网页中编写并运行 Python 代码，控制仿真双臂把三只碗叠在一起。02:36，RoboDojo 显示任务成功，得分 100，共 203 个仿真步。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [stacking, pick-and-place]
+platforms: [robodojo]
+controls: [gui, python]
+outcome: success
+capability:
+  topic: bimanual
+  observation:
+    en: At 01:37 the right gripper is over the middle bowl. At 02:12 the left gripper lifts the remaining bowl while the right arm is clear of the stack.
+    zh: 01:37，右侧夹爪位于中间的碗上方。02:12，右臂已经退开，左侧夹爪提起剩下的一只碗。
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b212e30000000000d006196
