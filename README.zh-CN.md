@@ -30,28 +30,48 @@
 
 ## 更多项目与演示
 
-<a href="https://github.com/MuQY1818/Skydive-Robot-Use"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/opening.png" width="56" alt="Skydive Robot Use" align="absmiddle"></a>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　#11 <a href="https://github.com/MuQY1818/Skydive-Robot-Use">Skydive Robot Use</a> · <a href="docs/projects.md#skydive-robot-use">操作指南</a><br>
-<a href="https://x.com/DJiafei/status/2132760093397492181"><img src="https://pbs.twimg.com/amplify_video_thumb/2132759539787198464/img/aTEavoZ9WHuS-8U5?format=jpg&amp;name=medium" width="56" alt="先装积木，再装球" align="absmiddle"></a>　<img src="assets/labels/x.svg" alt="X" height="19" align="absmiddle">　#12 <a href="https://x.com/DJiafei/status/2132760093397492181">先装积木，再装球</a>
+<table>
+<tr><td width="84%" valign="middle"><b>#11 <a href="https://github.com/MuQY1818/Skydive-Robot-Use">Skydive Robot Use</a></b>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> · 仿真 · <a href="docs/projects.md#skydive-robot-use">操作指南</a><br>你和 Skydive 可以用同一套 MuJoCo 控制面板操控 Panda 机械臂，试试分拣方块或拉开微波炉门。</td><td align="right" valign="middle"><a href="https://github.com/MuQY1818/Skydive-Robot-Use"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/opening.png" width="112" alt="Skydive Robot Use" align="absmiddle"></a></td></tr>
+<tr><td width="84%" valign="middle"><b>#12 <a href="https://x.com/DJiafei/status/2132760093397492181">先装积木，再装球</a></b>　<img src="assets/labels/x.svg" alt="X" height="19" align="absmiddle"> · 仿真 · Jiafei Duan<br>从俯视、侧视和双腕相机观察仿真双臂，看看如何用关节滑杆先装入积木，再装入小球。</td><td align="right" valign="middle"><a href="https://x.com/DJiafei/status/2132760093397492181"><img src="https://pbs.twimg.com/amplify_video_thumb/2132759539787198464/img/aTEavoZ9WHuS-8U5?format=jpg&amp;name=medium" width="112" alt="先装积木，再装球" align="absmiddle"></a></td></tr>
+</table>
 
 ## 提示词
 
-<a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/blocks.png" width="56" alt="方块分拣" align="absmiddle"></a>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt">方块分拣</a><br>
-<a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/microwave.png" width="56" alt="拉开微波炉门" align="absmiddle"></a>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt">拉开微波炉门</a>
+<table>
+<tr><td width="84%" valign="middle"><b><a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt">方块分拣</a></b>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> · 仿真 · <a href="docs/projects.md#skydive-robot-use">Skydive Robot Use</a><br>把橙块放进绿框、蓝块放进黄框。等两块都完全入框，松开并抬起夹爪后停止。</td><td align="right" valign="middle"><a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/blocks.png" width="112" alt="方块分拣" align="absmiddle"></a></td></tr>
+<tr><td width="84%" valign="middle"><b><a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt">拉开微波炉门</a></b>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> · 仿真 · <a href="docs/projects.md#skydive-robot-use">Skydive Robot Use</a><br>抓住竖把手，把门拉到接近 90°，再松开并退离。遇阻时根据画面调整手腕，不重置场景。</td><td align="right" valign="middle"><a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/microwave.png" width="112" alt="拉开微波炉门" align="absmiddle"></a></td></tr>
+</table>
 
 ## 论文与评测
 
-<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/RoboDojo-Benchmark/RoboDojo">RoboDojo</a><br>
-<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/RoboProbe/RoboProbe">RoboProbe</a><br>
-<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/VisionChengzhuo/skydive-embodied-harness">Skydive-RUA</a><br>
-<img src="assets/labels/others.svg" alt="Others" height="19" align="absmiddle">　<a href="https://arxiv.org/abs/2609.24170">An Unexpected Robot Policy</a>
+- **[RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo)**　`GitHub`<br>
+  提供 42 项仿真任务和 18 项真机任务，方便按统一规则比较不同操作策略。
+
+- **[RoboProbe](https://github.com/RoboProbe/RoboProbe)**　`GitHub`<br>
+  按场景布局查看 GPT-6 Astra 的结果，修改策略后可单独复测一项 RoboDojo 任务。
+
+- **[Skydive-RUA](https://github.com/VisionChengzhuo/skydive-embodied-harness)**　`GitHub`<br>
+  展示如何在 LIBERO 中结合模型 API 和仿真器给出的物体三维位置，规划机械臂动作。
+
+- **[An Unexpected Robot Policy](https://arxiv.org/abs/2609.24170)**　`Others`<br>
+  对比三种模型在 42 项 RoboDojo 任务上的表现，分析 GPT-6 Astra 的双臂协作难点。
 
 ## 指南与工具
 
-<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/Wanli-Lee/awesome-skydive">Awesome Skydive</a><br>
-<img src="assets/labels/others.svg" alt="Others" height="19" align="absmiddle">　<a href="https://openai.com/index/meet-skydive/">Meet Skydive</a><br>
-<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/google-deepmind/mujoco">MuJoCo</a><br>
-<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/google-deepmind/mujoco_menagerie">MuJoCo Menagerie</a><br>
-<img src="assets/labels/others.svg" alt="Others" height="19" align="absmiddle">　<a href="https://learn.chatgpt.com/docs/features/skydive">Skydive setup</a>
+- **[Awesome Skydive](https://github.com/Wanli-Lee/awesome-skydive)**　`GitHub`<br>
+  浏览社区分享的桌面演示和失败记录，看看用户如何发现偏差并引导 Skydive 纠错。
+
+- **[Meet Skydive](https://openai.com/index/meet-skydive/)**　`Others`<br>
+  跟着 OpenAI 的演示，用语音或文字指挥 Skydive 点击、输入和中途更改操作。
+
+- **[MuJoCo](https://github.com/google-deepmind/mujoco)**　`GitHub`<br>
+  用物理引擎模拟接触和摩擦，排查方块为什么会滑落，或夹住把手后为什么拉不开门。
+
+- **[MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie)**　`GitHub`<br>
+  提供可直接加载的 MuJoCo 模型和示例场景，方便换用不同机器人尝试同一任务。
+
+- **[Skydive setup](https://learn.chatgpt.com/docs/features/skydive)**　`Others`<br>
+  检查 Mac 客户端和账号是否可用，按需配置录屏、电脑控制和麦克风权限。
 
 ---
 

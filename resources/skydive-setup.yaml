@@ -3,7 +3,7 @@ name: Skydive setup
 url: https://learn.chatgpt.com/docs/features/skydive
 added: 2026-12-15
 description:
-  en: Check access and set up the Mac client before running a trial.
-  zh: 检查账号是否可用，配置 Mac 客户端。
+  en: Check Mac app access, screen recording and control permissions, plus microphone access for voice.
+  zh: 检查 Mac 客户端和账号是否可用，按需配置录屏、电脑控制和麦克风权限。
 evidence:
   related: https://learn.chatgpt.com/docs/features/skydive

@@ -45,7 +45,8 @@ class RankingTests(unittest.TestCase):
             text = views[page]
             self.assertEqual(text.count('valign="top"'), 10)
             self.assertEqual(text.count('width="100%"'), 10)
-            self.assertEqual(text.count('width="56"'), 2)
+            self.assertEqual(text.count('width="112"'), 2)
+            self.assertEqual(text.count('<td align="right"'), 2)
             self.assertEqual(text.count('alt="X"'), 12)
             self.assertIn("#01", text)
             self.assertIn("#12", text)
@@ -56,10 +57,43 @@ class RankingTests(unittest.TestCase):
         for name, text in outputs(items, snapshot).items():
             if name.startswith("README"):
                 self.assertNotIn('width="100%"', text)
-                self.assertNotIn('width="56"', text)
+                self.assertNotIn('width="112"', text)
                 self.assertIn('href="https://x.com/author/status/111"', text)
                 self.assertNotIn('assets/mini/', text)
                 self.assertNotIn('assets/skydive-robotics.jpg', text)
+
+    def test_compact_previews_follow_titles_and_translated_descriptions(self):
+        items, snapshot = fixture(0)
+        for kind in ("project", "video", "prompt"):
+            items.append(dict(id=kind, kind=kind, name=f"{kind} title", url=f"https://example.org/{kind}",
+                              image=f"assets/frames/{kind}.jpg", evidence={"instructions": "https://example.org"},
+                              environment=["simulation"], description={"en": "Watch <this>", "zh": "查看演示"}))
+        views = outputs(items, snapshot)
+        for page, caption in (("README.md", "Watch &lt;this&gt;"), ("README.zh-CN.md", "查看演示")):
+            for item in items:
+                row = next(line for line in views[page].splitlines() if item["image"] in line)
+                left, right = row.split('<td align="right"')
+                self.assertIn(item["name"], left)
+                self.assertIn(caption, left)
+                self.assertIn(item["image"], right)
+                self.assertIn(f'href="{item["url"]}"', right)
+
+    def test_reference_sections_never_render_images(self):
+        items, snapshot = fixture(0)
+        for kind in ("paper", "benchmark", "guide", "tool", "dataset"):
+            url = f"https://github.com/test/{kind}"
+            items.append(dict(id=kind, name=kind, kind=kind, url=url, evidence={"related": url},
+                              image=f"https://raw.githubusercontent.com/test/{kind}/main/preview.png",
+                              description={"en": f"Read about {kind}.", "zh": f"介绍 {kind}。"}))
+        views = outputs(items, snapshot)
+        for page, desc in (("README.md", "Read about {}."), ("README.zh-CN.md", "介绍 {}。")):
+            text = views[page]
+            self.assertNotIn("<img", text)
+            self.assertNotIn("preview.png", text)
+            self.assertEqual(text.count("`GitHub`"), len(items))
+            for item in items:
+                self.assertIn(f'[{item["name"]}]({item["url"]})', text)
+                self.assertIn("<br>\n  " + desc.format(item["kind"]), text)
 
     def test_mixed_board_preserves_each_rank_and_original_link(self):
         items, snapshot = fixture(2)

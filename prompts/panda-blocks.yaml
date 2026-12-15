@@ -5,8 +5,8 @@ image: https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screens
 url: https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt
 added: 2026-12-15
 description:
-  en: Pair each cube with its target zone and stop after releasing and lifting the gripper.
-  zh: 把两个方块放进各自的目标区域，松开并抬起夹爪后停止。
+  en: Put the orange cube in the green square and the blue cube in the yellow one. Stop once both are inside and the open gripper is clear.
+  zh: 把橙块放进绿框、蓝块放进黄框。等两块都完全入框，松开并抬起夹爪后停止。
 project: skydive-robot-use
 environment: [simulation]
 tasks: [manipulation, sorting]

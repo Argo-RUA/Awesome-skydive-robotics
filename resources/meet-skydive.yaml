@@ -3,7 +3,7 @@ name: Meet Skydive
 url: https://openai.com/index/meet-skydive/
 added: 2026-12-15
 description:
-  en: How desktop video, voice and pointer actions work together.
-  zh: 了解桌面视频、语音和鼠标操作如何配合。
+  en: OpenAI shows how to use voice or text to steer Skydive and change instructions mid-task.
+  zh: 跟着 OpenAI 的演示，用语音或文字指挥 Skydive 点击、输入和中途更改操作。
 evidence:
   related: https://openai.com/index/meet-skydive/

@@ -33,12 +33,12 @@ These scripted clips demonstrate the tasks. / 以下为脚本回放，不计入 
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive Robot Use](https://github.com/MuQY1818/Skydive-Robot-Use)
 
-Rotate the wrist, grasp the handle and pull the door open with keyboard steps on a simulated Panda. / 在本地仿真里用按键转动手腕，夹住竖把手，沿着铰链的弧线拉开微波炉门。
+Use the same MuJoCo control panel as Skydive to steer a Panda arm, sort cubes or pull open a microwave door. / 你和 Skydive 可以用同一套 MuJoCo 控制面板操控 Panda 机械臂，试试分拣方块或拉开微波炉门。
 
 [![Skydive Robot Use](https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/opening.png)](https://github.com/MuQY1818/Skydive-Robot-Use)
 
 [Controls / 操作说明](https://github.com/MuQY1818/Skydive-Robot-Use#用桌面智能体测试) · [Preview / 原图](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/screenshots/opening.png)
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Sort two cubes](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt) / 把两个方块放进各自的目标区域，松开并抬起夹爪后停止。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Sort two cubes](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt) / 把橙块放进绿框、蓝块放进黄框。等两块都完全入框，松开并抬起夹爪后停止。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Open the microwave](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt) / 抓住竖把手拉开微波炉门，松开后退离。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Open the microwave](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt) / 抓住竖把手，把门拉到接近 90°，再松开并退离。遇阻时根据画面调整手腕，不重置场景。

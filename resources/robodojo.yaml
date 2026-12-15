@@ -3,8 +3,8 @@ name: RoboDojo
 url: https://github.com/RoboDojo-Benchmark/RoboDojo
 added: 2026-12-15
 description:
-  en: Official simulation tasks and scoring. A target for a future desktop adapter.
-  zh: 官方仿真任务与判分，可作为未来桌面适配的目标。
+  en: Compare manipulation policies on 42 simulated and 18 real-world tasks under shared scoring rules.
+  zh: 提供 42 项仿真任务和 18 项真机任务，方便按统一规则比较不同操作策略。
 environment: [simulation, hardware]
 tasks: [manipulation]
 platforms: [isaac-sim]

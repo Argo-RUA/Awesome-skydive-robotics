@@ -3,8 +3,8 @@ name: RoboProbe
 url: https://github.com/RoboProbe/RoboProbe
 added: 2026-12-15
 description:
-  en: Compare desktop inputs with model-generated end-effector targets.
-  zh: 可用来对照桌面操作与模型直接输出末端位姿两种方式。
+  en: Inspect GPT-6 Astra’s results by scene layout and rerun a single RoboDojo task to test a change.
+  zh: 按场景布局查看 GPT-6 Astra 的结果，修改策略后可单独复测一项 RoboDojo 任务。
 tasks: [manipulation]
 platforms: [robodojo]
 evidence:

@@ -4,8 +4,8 @@ author: MuQY1818
 url: https://github.com/MuQY1818/Skydive-Robot-Use
 added: 2026-12-15
 description:
-  en: Rotate the wrist, grasp the handle and pull the door open with keyboard steps on a simulated Panda.
-  zh: 在本地仿真里用按键转动手腕，夹住竖把手，沿着铰链的弧线拉开微波炉门。
+  en: Use the same MuJoCo control panel as Skydive to steer a Panda arm, sort cubes or pull open a microwave door.
+  zh: 你和 Skydive 可以用同一套 MuJoCo 控制面板操控 Panda 机械臂，试试分拣方块或拉开微波炉门。
 image: https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/opening.png
 environment: [simulation]
 embodiment: [single-arm]

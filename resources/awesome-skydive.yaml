@@ -3,7 +3,7 @@ name: Awesome Skydive
 url: https://github.com/Wanli-Lee/awesome-skydive
 added: 2026-12-15
 description:
-  en: A broader collection of desktop use cases for comparison.
-  zh: 对照其他桌面任务，寻找可迁移的交互方式。
+  en: Browse desktop demos and failure reports for examples of how people steer Skydive after a mistake.
+  zh: 浏览社区分享的桌面演示和失败记录，看看用户如何发现偏差并引导 Skydive 纠错。
 evidence:
   related: https://github.com/Wanli-Lee/awesome-skydive

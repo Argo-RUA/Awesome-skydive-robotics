@@ -3,8 +3,8 @@ name: An Unexpected Robot Policy
 url: https://arxiv.org/abs/2609.24170
 added: 2026-12-15
 description:
-  en: GPT-6 Astra on RoboDojo. The paper used a tool interface, so its scores belong to a separate experimental condition.
-  zh: GPT-6 Astra 在 RoboDojo 上的研究。论文使用工具调用，成绩需与桌面实验分开统计。
+  en: The paper tests three models on 42 RoboDojo tasks and analyzes failures in two-arm coordination.
+  zh: 对比三种模型在 42 项 RoboDojo 任务上的表现，分析 GPT-6 Astra 的双臂协作难点。
 tasks: [manipulation]
 platforms: [robodojo]
 evidence:

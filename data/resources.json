@@ -5,8 +5,8 @@
     "url": "https://github.com/Wanli-Lee/awesome-skydive",
     "added": "2026-12-15",
     "description": {
-      "en": "A broader collection of desktop use cases for comparison.",
-      "zh": "对照其他桌面任务，寻找可迁移的交互方式。"
+      "en": "Browse desktop demos and failure reports for examples of how people steer Skydive after a mistake.",
+      "zh": "浏览社区分享的桌面演示和失败记录，看看用户如何发现偏差并引导 Skydive 纠错。"
     },
     "evidence": {
       "related": "https://github.com/Wanli-Lee/awesome-skydive"
@@ -15,8 +15,8 @@
     "source": "resources/awesome-skydive.yaml",
     "source_platform": "GitHub",
     "category": "guide",
-    "en": "A broader collection of desktop use cases for comparison.",
-    "zh": "对照其他桌面任务，寻找可迁移的交互方式。"
+    "en": "Browse desktop demos and failure reports for examples of how people steer Skydive after a mistake.",
+    "zh": "浏览社区分享的桌面演示和失败记录，看看用户如何发现偏差并引导 Skydive 纠错。"
   },
   {
     "kind": "video",
@@ -104,8 +104,8 @@
     "url": "https://openai.com/index/meet-skydive/",
     "added": "2026-12-15",
     "description": {
-      "en": "How desktop video, voice and pointer actions work together.",
-      "zh": "了解桌面视频、语音和鼠标操作如何配合。"
+      "en": "OpenAI shows how to use voice or text to steer Skydive and change instructions mid-task.",
+      "zh": "跟着 OpenAI 的演示，用语音或文字指挥 Skydive 点击、输入和中途更改操作。"
     },
     "evidence": {
       "related": "https://openai.com/index/meet-skydive/"
@@ -114,8 +114,8 @@
     "source": "resources/meet-skydive.yaml",
     "source_platform": "Others",
     "category": "guide",
-    "en": "How desktop video, voice and pointer actions work together.",
-    "zh": "了解桌面视频、语音和鼠标操作如何配合。"
+    "en": "OpenAI shows how to use voice or text to steer Skydive and change instructions mid-task.",
+    "zh": "跟着 OpenAI 的演示，用语音或文字指挥 Skydive 点击、输入和中途更改操作。"
   },
   {
     "kind": "tool",
@@ -123,8 +123,8 @@
     "url": "https://github.com/google-deepmind/mujoco",
     "added": "2026-12-15",
     "description": {
-      "en": "Physics engine used by Skydive Robot Use and robo-panda. Useful for examining contact and friction failures.",
-      "zh": "Skydive Robot Use 和 robo-panda 使用的物理引擎，便于研究接触和摩擦导致的失败。"
+      "en": "A physics engine for studying how contact and friction affect a gripper’s hold on a block or handle.",
+      "zh": "用物理引擎模拟接触和摩擦，排查方块为什么会滑落，或夹住把手后为什么拉不开门。"
     },
     "environment": [
       "simulation"
@@ -136,8 +136,8 @@
     "source": "resources/mujoco.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "Physics engine used by Skydive Robot Use and robo-panda. Useful for examining contact and friction failures.",
-    "zh": "Skydive Robot Use 和 robo-panda 使用的物理引擎，便于研究接触和摩擦导致的失败。"
+    "en": "A physics engine for studying how contact and friction affect a gripper’s hold on a block or handle.",
+    "zh": "用物理引擎模拟接触和摩擦，排查方块为什么会滑落，或夹住把手后为什么拉不开门。"
   },
   {
     "kind": "tool",
@@ -145,8 +145,8 @@
     "url": "https://github.com/google-deepmind/mujoco_menagerie",
     "added": "2026-12-15",
     "description": {
-      "en": "Robot models for new scenes. Check the license of each model before redistribution.",
-      "zh": "可用来搭建新场景的机器人模型，二次分发前请检查各模型的许可。"
+      "en": "Try the same task on different robots using ready-to-run MuJoCo models and example scenes.",
+      "zh": "提供可直接加载的 MuJoCo 模型和示例场景，方便换用不同机器人尝试同一任务。"
     },
     "platforms": [
       "mujoco"
@@ -158,8 +158,8 @@
     "source": "resources/mujoco-menagerie.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "Robot models for new scenes. Check the license of each model before redistribution.",
-    "zh": "可用来搭建新场景的机器人模型，二次分发前请检查各模型的许可。"
+    "en": "Try the same task on different robots using ready-to-run MuJoCo models and example scenes.",
+    "zh": "提供可直接加载的 MuJoCo 模型和示例场景，方便换用不同机器人尝试同一任务。"
   },
   {
     "kind": "prompt",
@@ -169,8 +169,8 @@
     "url": "https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt",
     "added": "2026-12-15",
     "description": {
-      "en": "Pair each cube with its target zone and stop after releasing and lifting the gripper.",
-      "zh": "把两个方块放进各自的目标区域，松开并抬起夹爪后停止。"
+      "en": "Put the orange cube in the green square and the blue cube in the yellow one. Stop once both are inside and the open gripper is clear.",
+      "zh": "把橙块放进绿框、蓝块放进黄框。等两块都完全入框，松开并抬起夹爪后停止。"
     },
     "project": "skydive-robot-use",
     "environment": [
@@ -191,8 +191,8 @@
     "source": "prompts/panda-blocks.yaml",
     "source_platform": "GitHub",
     "category": "prompt",
-    "en": "Pair each cube with its target zone and stop after releasing and lifting the gripper.",
-    "zh": "把两个方块放进各自的目标区域，松开并抬起夹爪后停止。"
+    "en": "Put the orange cube in the green square and the blue cube in the yellow one. Stop once both are inside and the open gripper is clear.",
+    "zh": "把橙块放进绿框、蓝块放进黄框。等两块都完全入框，松开并抬起夹爪后停止。"
   },
   {
     "kind": "video",
@@ -282,8 +282,8 @@
     "url": "https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt",
     "added": "2026-12-15",
     "description": {
-      "en": "Use the vertical handle to open the door, then release it and back away.",
-      "zh": "抓住竖把手拉开微波炉门，松开后退离。"
+      "en": "Grip the vertical handle, pull the door open to about 90°, then release and back away. Adjust the wrist if the gripper gets stuck.",
+      "zh": "抓住竖把手，把门拉到接近 90°，再松开并退离。遇阻时根据画面调整手腕，不重置场景。"
     },
     "project": "skydive-robot-use",
     "environment": [
@@ -304,8 +304,8 @@
     "source": "prompts/panda-microwave.yaml",
     "source_platform": "GitHub",
     "category": "prompt",
-    "en": "Use the vertical handle to open the door, then release it and back away.",
-    "zh": "抓住竖把手拉开微波炉门，松开后退离。"
+    "en": "Grip the vertical handle, pull the door open to about 90°, then release and back away. Adjust the wrist if the gripper gets stuck.",
+    "zh": "抓住竖把手，把门拉到接近 90°，再松开并退离。遇阻时根据画面调整手腕，不重置场景。"
   },
   {
     "kind": "video",
@@ -528,8 +528,8 @@
     "url": "https://github.com/RoboDojo-Benchmark/RoboDojo",
     "added": "2026-12-15",
     "description": {
-      "en": "Official simulation tasks and scoring. A target for a future desktop adapter.",
-      "zh": "官方仿真任务与判分，可作为未来桌面适配的目标。"
+      "en": "Compare manipulation policies on 42 simulated and 18 real-world tasks under shared scoring rules.",
+      "zh": "提供 42 项仿真任务和 18 项真机任务，方便按统一规则比较不同操作策略。"
     },
     "environment": [
       "simulation",
@@ -548,8 +548,8 @@
     "source": "resources/robodojo.yaml",
     "source_platform": "GitHub",
     "category": "research",
-    "en": "Official simulation tasks and scoring. A target for a future desktop adapter.",
-    "zh": "官方仿真任务与判分，可作为未来桌面适配的目标。"
+    "en": "Compare manipulation policies on 42 simulated and 18 real-world tasks under shared scoring rules.",
+    "zh": "提供 42 项仿真任务和 18 项真机任务，方便按统一规则比较不同操作策略。"
   },
   {
     "kind": "video",
@@ -596,8 +596,8 @@
     "url": "https://github.com/RoboProbe/RoboProbe",
     "added": "2026-12-15",
     "description": {
-      "en": "Compare desktop inputs with model-generated end-effector targets.",
-      "zh": "可用来对照桌面操作与模型直接输出末端位姿两种方式。"
+      "en": "Inspect GPT-6 Astra’s results by scene layout and rerun a single RoboDojo task to test a change.",
+      "zh": "按场景布局查看 GPT-6 Astra 的结果，修改策略后可单独复测一项 RoboDojo 任务。"
     },
     "tasks": [
       "manipulation"
@@ -612,8 +612,8 @@
     "source": "resources/roboprobe.yaml",
     "source_platform": "GitHub",
     "category": "research",
-    "en": "Compare desktop inputs with model-generated end-effector targets.",
-    "zh": "可用来对照桌面操作与模型直接输出末端位姿两种方式。"
+    "en": "Inspect GPT-6 Astra’s results by scene layout and rerun a single RoboDojo task to test a change.",
+    "zh": "按场景布局查看 GPT-6 Astra 的结果，修改策略后可单独复测一项 RoboDojo 任务。"
   },
   {
     "kind": "video",
@@ -702,8 +702,8 @@
     "url": "https://github.com/MuQY1818/Skydive-Robot-Use",
     "added": "2026-12-15",
     "description": {
-      "en": "Rotate the wrist, grasp the handle and pull the door open with keyboard steps on a simulated Panda.",
-      "zh": "在本地仿真里用按键转动手腕，夹住竖把手，沿着铰链的弧线拉开微波炉门。"
+      "en": "Use the same MuJoCo control panel as Skydive to steer a Panda arm, sort cubes or pull open a microwave door.",
+      "zh": "你和 Skydive 可以用同一套 MuJoCo 控制面板操控 Panda 机械臂，试试分拣方块或拉开微波炉门。"
     },
     "image": "https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/opening.png",
     "environment": [
@@ -744,8 +744,8 @@
       "rank": 11
     },
     "category": "simulation",
-    "en": "Rotate the wrist, grasp the handle and pull the door open with keyboard steps on a simulated Panda.",
-    "zh": "在本地仿真里用按键转动手腕，夹住竖把手，沿着铰链的弧线拉开微波炉门。"
+    "en": "Use the same MuJoCo control panel as Skydive to steer a Panda arm, sort cubes or pull open a microwave door.",
+    "zh": "你和 Skydive 可以用同一套 MuJoCo 控制面板操控 Panda 机械臂，试试分拣方块或拉开微波炉门。"
   },
   {
     "kind": "benchmark",
@@ -753,8 +753,8 @@
     "url": "https://github.com/VisionChengzhuo/skydive-embodied-harness",
     "added": "2026-12-15",
     "description": {
-      "en": "Compare a LIBERO controller that uses a model API and simulator state with screen-only control.",
-      "zh": "对照 LIBERO 上通过模型 API 和仿真状态控制机械臂的方案，了解它与看屏操作的区别。"
+      "en": "See how a LIBERO controller combines model API calls with 3D object positions from the simulator.",
+      "zh": "展示如何在 LIBERO 中结合模型 API 和仿真器给出的物体三维位置，规划机械臂动作。"
     },
     "environment": [
       "simulation"
@@ -773,8 +773,8 @@
     "source": "resources/skydive-rua.yaml",
     "source_platform": "GitHub",
     "category": "research",
-    "en": "Compare a LIBERO controller that uses a model API and simulator state with screen-only control.",
-    "zh": "对照 LIBERO 上通过模型 API 和仿真状态控制机械臂的方案，了解它与看屏操作的区别。"
+    "en": "See how a LIBERO controller combines model API calls with 3D object positions from the simulator.",
+    "zh": "展示如何在 LIBERO 中结合模型 API 和仿真器给出的物体三维位置，规划机械臂动作。"
   },
   {
     "kind": "guide",
@@ -782,8 +782,8 @@
     "url": "https://learn.chatgpt.com/docs/features/skydive",
     "added": "2026-12-15",
     "description": {
-      "en": "Check access and set up the Mac client before running a trial.",
-      "zh": "检查账号是否可用，配置 Mac 客户端。"
+      "en": "Check Mac app access, screen recording and control permissions, plus microphone access for voice.",
+      "zh": "检查 Mac 客户端和账号是否可用，按需配置录屏、电脑控制和麦克风权限。"
     },
     "evidence": {
       "related": "https://learn.chatgpt.com/docs/features/skydive"
@@ -792,8 +792,8 @@
     "source": "resources/skydive-setup.yaml",
     "source_platform": "Others",
     "category": "guide",
-    "en": "Check access and set up the Mac client before running a trial.",
-    "zh": "检查账号是否可用，配置 Mac 客户端。"
+    "en": "Check Mac app access, screen recording and control permissions, plus microphone access for voice.",
+    "zh": "检查 Mac 客户端和账号是否可用，按需配置录屏、电脑控制和麦克风权限。"
   },
   {
     "kind": "video",
@@ -842,8 +842,8 @@
     "url": "https://arxiv.org/abs/2609.24170",
     "added": "2026-12-15",
     "description": {
-      "en": "GPT-6 Astra on RoboDojo. The paper used a tool interface, so its scores belong to a separate experimental condition.",
-      "zh": "GPT-6 Astra 在 RoboDojo 上的研究。论文使用工具调用，成绩需与桌面实验分开统计。"
+      "en": "The paper tests three models on 42 RoboDojo tasks and analyzes failures in two-arm coordination.",
+      "zh": "对比三种模型在 42 项 RoboDojo 任务上的表现，分析 GPT-6 Astra 的双臂协作难点。"
     },
     "tasks": [
       "manipulation"
@@ -858,8 +858,8 @@
     "source": "papers/unexpected-robot-policy.yaml",
     "source_platform": "Others",
     "category": "research",
-    "en": "GPT-6 Astra on RoboDojo. The paper used a tool interface, so its scores belong to a separate experimental condition.",
-    "zh": "GPT-6 Astra 在 RoboDojo 上的研究。论文使用工具调用，成绩需与桌面实验分开统计。"
+    "en": "The paper tests three models on 42 RoboDojo tasks and analyzes failures in two-arm coordination.",
+    "zh": "对比三种模型在 42 项 RoboDojo 任务上的表现，分析 GPT-6 Astra 的双臂协作难点。"
   },
   {
     "kind": "video",
@@ -911,8 +911,8 @@
     "url": "https://x.com/DJiafei/status/2132760093397492181",
     "added": "2026-12-15",
     "description": {
-      "en": "Four views and two sets of joint sliders guide the simulated arms through an ordered packing task.",
-      "zh": "通过四路视角和双臂关节滑杆，尝试按顺序将积木和球放进盒子。"
+      "en": "Watch a simulated pair of arms pack a brick, then a ball. Four camera views show each move alongside the joint controls.",
+      "zh": "从俯视、侧视和双腕相机观察仿真双臂，看看如何用关节滑杆先装入积木，再装入小球。"
     },
     "environment": [
       "simulation"
@@ -939,7 +939,7 @@
       "rank": 12
     },
     "category": "video",
-    "en": "Four views and two sets of joint sliders guide the simulated arms through an ordered packing task.",
-    "zh": "通过四路视角和双臂关节滑杆，尝试按顺序将积木和球放进盒子。"
+    "en": "Watch a simulated pair of arms pack a brick, then a ball. Four camera views show each move alongside the joint controls.",
+    "zh": "从俯视、侧视和双腕相机观察仿真双臂，看看如何用关节滑杆先装入积木，再装入小球。"
   }
 ]

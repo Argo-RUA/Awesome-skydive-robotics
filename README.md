@@ -30,28 +30,48 @@ Open the original demo by clicking its preview or title.　♥ Likes　★ Stars
 
 ## More projects and recordings
 
-<a href="https://github.com/MuQY1818/Skydive-Robot-Use"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/opening.png" width="56" alt="Skydive Robot Use" align="absmiddle"></a>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　#11 <a href="https://github.com/MuQY1818/Skydive-Robot-Use">Skydive Robot Use</a> · <a href="docs/projects.md#skydive-robot-use">How to run</a><br>
-<a href="https://x.com/DJiafei/status/2132760093397492181"><img src="https://pbs.twimg.com/amplify_video_thumb/2132759539787198464/img/aTEavoZ9WHuS-8U5?format=jpg&amp;name=medium" width="56" alt="Pack a brick, then a ball" align="absmiddle"></a>　<img src="assets/labels/x.svg" alt="X" height="19" align="absmiddle">　#12 <a href="https://x.com/DJiafei/status/2132760093397492181">Pack a brick, then a ball</a>
+<table>
+<tr><td width="84%" valign="middle"><b>#11 <a href="https://github.com/MuQY1818/Skydive-Robot-Use">Skydive Robot Use</a></b>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> · Simulation · <a href="docs/projects.md#skydive-robot-use">How to run</a><br>Use the same MuJoCo control panel as Skydive to steer a Panda arm, sort cubes or pull open a microwave door.</td><td align="right" valign="middle"><a href="https://github.com/MuQY1818/Skydive-Robot-Use"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/opening.png" width="112" alt="Skydive Robot Use" align="absmiddle"></a></td></tr>
+<tr><td width="84%" valign="middle"><b>#12 <a href="https://x.com/DJiafei/status/2132760093397492181">Pack a brick, then a ball</a></b>　<img src="assets/labels/x.svg" alt="X" height="19" align="absmiddle"> · Simulation · Jiafei Duan<br>Watch a simulated pair of arms pack a brick, then a ball. Four camera views show each move alongside the joint controls.</td><td align="right" valign="middle"><a href="https://x.com/DJiafei/status/2132760093397492181"><img src="https://pbs.twimg.com/amplify_video_thumb/2132759539787198464/img/aTEavoZ9WHuS-8U5?format=jpg&amp;name=medium" width="112" alt="Pack a brick, then a ball" align="absmiddle"></a></td></tr>
+</table>
 
 ## Prompts
 
-<a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/blocks.png" width="56" alt="Sort two cubes" align="absmiddle"></a>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt">Sort two cubes</a><br>
-<a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/microwave.png" width="56" alt="Open the microwave" align="absmiddle"></a>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt">Open the microwave</a>
+<table>
+<tr><td width="84%" valign="middle"><b><a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt">Sort two cubes</a></b>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> · Simulation · <a href="docs/projects.md#skydive-robot-use">Skydive Robot Use</a><br>Put the orange cube in the green square and the blue cube in the yellow one. Stop once both are inside and the open gripper is clear.</td><td align="right" valign="middle"><a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/blocks.png" width="112" alt="Sort two cubes" align="absmiddle"></a></td></tr>
+<tr><td width="84%" valign="middle"><b><a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt">Open the microwave</a></b>　<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> · Simulation · <a href="docs/projects.md#skydive-robot-use">Skydive Robot Use</a><br>Grip the vertical handle, pull the door open to about 90°, then release and back away. Adjust the wrist if the gripper gets stuck.</td><td align="right" valign="middle"><a href="https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/microwave.png" width="112" alt="Open the microwave" align="absmiddle"></a></td></tr>
+</table>
 
 ## Papers and benchmarks
 
-<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/RoboDojo-Benchmark/RoboDojo">RoboDojo</a><br>
-<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/RoboProbe/RoboProbe">RoboProbe</a><br>
-<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/VisionChengzhuo/skydive-embodied-harness">Skydive-RUA</a><br>
-<img src="assets/labels/others.svg" alt="Others" height="19" align="absmiddle">　<a href="https://arxiv.org/abs/2609.24170">An Unexpected Robot Policy</a>
+- **[RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo)**　`GitHub`<br>
+  Compare manipulation policies on 42 simulated and 18 real-world tasks under shared scoring rules.
+
+- **[RoboProbe](https://github.com/RoboProbe/RoboProbe)**　`GitHub`<br>
+  Inspect GPT-6 Astra’s results by scene layout and rerun a single RoboDojo task to test a change.
+
+- **[Skydive-RUA](https://github.com/VisionChengzhuo/skydive-embodied-harness)**　`GitHub`<br>
+  See how a LIBERO controller combines model API calls with 3D object positions from the simulator.
+
+- **[An Unexpected Robot Policy](https://arxiv.org/abs/2609.24170)**　`Others`<br>
+  The paper tests three models on 42 RoboDojo tasks and analyzes failures in two-arm coordination.
 
 ## Guides and tools
 
-<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/Wanli-Lee/awesome-skydive">Awesome Skydive</a><br>
-<img src="assets/labels/others.svg" alt="Others" height="19" align="absmiddle">　<a href="https://openai.com/index/meet-skydive/">Meet Skydive</a><br>
-<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/google-deepmind/mujoco">MuJoCo</a><br>
-<img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　<a href="https://github.com/google-deepmind/mujoco_menagerie">MuJoCo Menagerie</a><br>
-<img src="assets/labels/others.svg" alt="Others" height="19" align="absmiddle">　<a href="https://learn.chatgpt.com/docs/features/skydive">Skydive setup</a>
+- **[Awesome Skydive](https://github.com/Wanli-Lee/awesome-skydive)**　`GitHub`<br>
+  Browse desktop demos and failure reports for examples of how people steer Skydive after a mistake.
+
+- **[Meet Skydive](https://openai.com/index/meet-skydive/)**　`Others`<br>
+  OpenAI shows how to use voice or text to steer Skydive and change instructions mid-task.
+
+- **[MuJoCo](https://github.com/google-deepmind/mujoco)**　`GitHub`<br>
+  A physics engine for studying how contact and friction affect a gripper’s hold on a block or handle.
+
+- **[MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie)**　`GitHub`<br>
+  Try the same task on different robots using ready-to-run MuJoCo models and example scenes.
+
+- **[Skydive setup](https://learn.chatgpt.com/docs/features/skydive)**　`Others`<br>
+  Check Mac app access, screen recording and control permissions, plus microphone access for voice.
 
 ---
 

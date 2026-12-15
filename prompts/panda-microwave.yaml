@@ -5,8 +5,8 @@ image: https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screens
 url: https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt
 added: 2026-12-15
 description:
-  en: Use the vertical handle to open the door, then release it and back away.
-  zh: 抓住竖把手拉开微波炉门，松开后退离。
+  en: Grip the vertical handle, pull the door open to about 90°, then release and back away. Adjust the wrist if the gripper gets stuck.
+  zh: 抓住竖把手，把门拉到接近 90°，再松开并退离。遇阻时根据画面调整手腕，不重置场景。
 project: skydive-robot-use
 environment: [simulation]
 tasks: [manipulation, door-opening]

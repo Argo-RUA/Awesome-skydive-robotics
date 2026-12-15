@@ -34,12 +34,16 @@ def plain(text):
     return re.sub(r"([\\|\[\]*_~\x60])", r"\\\1", html.escape(text, quote=False))
 
 
-def description(item, lang):
+def localized_description(item, lang):
     texts = item["description"]
     if lang in texts:
-        return plain(texts[lang])
+        return texts[lang]
     other = "zh" if lang == "en" else "en"
-    return f"({other.upper()}) {plain(texts[other])}"
+    return f"({other.upper()}) {texts[other]}"
+
+
+def description(item, lang):
+    return plain(localized_description(item, lang))
 
 
 def title(item, lang):
@@ -77,7 +81,7 @@ def thumb(item, lang, compact=False, prefix=""):
     """Show a verified preview or leave the original title link on its own."""
     if not item.get("image"):
         return ""
-    width = "56" if compact else "100%"
+    width = "112" if compact else "100%"
     src, name = html.escape(item["image"]), html.escape(title(item, lang))
     if not src.startswith("https://"):
         src = prefix + src
@@ -87,7 +91,7 @@ def thumb(item, lang, compact=False, prefix=""):
         label = ("预览" if lang == "zh" else "Preview") if frame.get("source") == "preview" else ""
         timestamp = f'{label} {clip}{frame["at"]}'.strip()
         hint = f' title="{timestamp}"'
-    separator = "　" if compact else "<br>"
+    separator = "" if compact else "<br>"
     return (f'<a href="{html.escape(item["url"])}">'
             f'<img src="{src}" width="{width}" alt="{name}"{hint} align="absmiddle"></a>{separator}')
 
@@ -102,8 +106,7 @@ def card(item, lang):
     env = " / ".join(ENV[e][zh] for e in item.get("environment", []))
     name = ("▶ " if item["kind"] == "video" else "") + title(item, lang)
     action = anchor(item["url"], name)
-    text = item["description"]
-    caption = html.escape(text.get(lang) or ("(EN) " + text["en"] if zh else "(ZH) " + text["zh"]))
+    caption = html.escape(localized_description(item, lang))
     meta = " · ".join(v for v in [env, author, f"{unit} {heat['count']:,}"] if v)
     return (f'<b>#{place:02d}　{action}</b>　🔥 {score:.1f}'
             f'<br>{badge(item)}　{meta}<br>{caption}')
@@ -126,18 +129,35 @@ def leaderboard(top, lang):
     return "\n".join([*rows, "</table>"])
 
 
-def compact_row(item, lang):
+def compact_row(item, lang, projects):
     zh = lang == "zh"
     place = item.get("heat", {}).get("rank")
     prefix = f"#{place:02d} " if place else ""
     label = title(item, lang)
     if item["kind"] in RUNS:
         label = RESULTS[item["trial"]["outcome"]][zh] + " · " + label
-    detail = ""
+    details = [ENV[e][zh] for e in item.get("environment", [])]
     if item["kind"] == "project":
-        detail = " · " + anchor(f"docs/projects.md#{item['id']}", "操作指南" if zh else "How to run")
-    return (f'{thumb(item, lang, True)}{badge(item)}　{prefix}'
-            f'{anchor(item["url"], label)}{detail}')
+        details.append(anchor(f"docs/projects.md#{item['id']}", "操作指南" if zh else "How to run"))
+    elif item.get("project") in projects:
+        project = projects[item["project"]]
+        details.append(anchor(f"docs/projects.md#{project['id']}", title(project, lang)))
+    elif item.get("author"):
+        details.append(html.escape(item["author"]))
+    meta = " · ".join([badge(item), *details])
+    caption = html.escape(localized_description(item, lang))
+    body = f'<b>{prefix}{anchor(item["url"], label)}</b>　{meta}<br>{caption}'
+    image = thumb(item, lang, compact=True)
+    if not image:
+        return f'<tr><td colspan="2">{body}</td></tr>'
+    return (f'<tr><td width="84%" valign="middle">{body}</td>'
+            f'<td align="right" valign="middle">{image}</td></tr>')
+
+
+def reference_row(item, lang):
+    """Keep linked resources text-only even if a contributor supplies a preview."""
+    return (f'- **{link(item, lang)}**　`{item["source_platform"]}`<br>\n'
+            f'  {description(item, lang)}')
 
 
 def render(items, lang, as_of):
@@ -150,16 +170,23 @@ def render(items, lang, as_of):
     sections = []
     direct = [x for x in items if x not in top and not {"scripted", "related"}.intersection(x["evidence"])]
     direct.sort(key=lambda x: x.get("heat", {}).get("rank", float("inf")))
-    for kinds, names in [
-        ({"video", "project", "failure", "experiment"}, ("More projects and recordings", "更多项目与演示")),
-        ({"prompt"}, ("Prompts", "提示词")),
-        ({"paper", "benchmark"}, ("Papers and benchmarks", "论文与评测")),
-        ({"guide", "tool", "dataset"}, ("Guides and tools", "指南与工具")),
+    pool = direct + [x for x in items if "related" in x["evidence"]]
+    projects = {x["id"]: x for x in items if x["kind"] == "project"}
+    for kinds, names, previews in [
+        ({"video", "project", "failure", "experiment"}, ("More projects and recordings", "更多项目与演示"), True),
+        ({"prompt"}, ("Prompts", "提示词"), True),
+        ({"paper", "benchmark"}, ("Papers and benchmarks", "论文与评测"), False),
+        ({"guide", "tool", "dataset"}, ("Guides and tools", "指南与工具"), False),
     ]:
-        pool = direct + [x for x in items if "related" in x["evidence"]]
-        rows = [compact_row(x, lang) for x in pool if x["kind"] in kinds]
-        if rows:
-            sections.append("## " + names[zh] + "\n\n" + "<br>\n".join(rows))
+        records = [x for x in pool if x["kind"] in kinds]
+        if not records:
+            continue
+        if previews:
+            rows = [compact_row(x, lang, projects) for x in records]
+            body = "\n".join(["<table>", *rows, "</table>"])
+        else:
+            body = "\n\n".join(reference_row(x, lang) for x in records)
+        sections.append("## " + names[zh] + "\n\n" + body)
     template = (ROOT / "templates" / PAGES[lang]).read_text(encoding="utf-8")
     return Template(template).substitute(as_of=as_of, board=board, sections="\n\n".join(sections))
 
