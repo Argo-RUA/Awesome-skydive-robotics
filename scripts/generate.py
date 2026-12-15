@@ -77,14 +77,17 @@ def badge(item, prefix=""):
             f'alt="{label}" height="19" align="absmiddle">')
 
 
+def preview_src(item, prefix=""):
+    src = item.get("thumbnail") or item["image"]
+    return src if src.startswith("https://") else prefix + src
+
+
 def thumb(item, lang, compact=False, prefix=""):
     """Show a verified preview or leave the original title link on its own."""
     if not item.get("image"):
         return ""
     width = "112" if compact else "100%"
-    src, name = html.escape(item["image"]), html.escape(title(item, lang))
-    if not src.startswith("https://"):
-        src = prefix + src
+    src, name = html.escape(preview_src(item, prefix)), html.escape(title(item, lang))
     hint = ""
     if frame := item.get("frame"):
         clip = f'#{frame["clip"]} · ' if "clip" in frame else ""
@@ -200,7 +203,8 @@ def project_guide(items):
         lines.extend([f"## {pid}", f"{badge(project, '../')} {link(project, 'en')}",
                       description(project, "en") + " / " + description(project, "zh")])
         if "image" in project:
-            lines.append(f'[![{plain(project["name"])}]({project["image"]})]({project["url"]})')
+            src = preview_src(project, "../")
+            lines.append(f'[![{plain(project["name"])}]({src})]({project["url"]})')
         links = {"demo": "Launch / 在线体验", "protocol": "Protocol / 评测规则",
                  "instructions": "Controls / 操作说明", "preview": "Preview / 原图"}
         targets = {**project.get("links", {}), **project["evidence"]}

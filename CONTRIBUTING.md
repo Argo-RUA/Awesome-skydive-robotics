@@ -43,6 +43,17 @@ Use the creator’s actual demo. An `image` can reference the original GitHub re
 
 Keep the action and creator credits visible. Omit signed URLs, account UI and unrelated personal details. If a preview is unavailable, submit the original link alone. / 保留关键动作和作者署名。不要提交临时签名链接、登录界面或无关个人信息。没有合适的画面时只提交原帖链接，禁止用生成图、示意图或其他项目的素材代替。
 
+**16∶9 thumbnails · 缩略图**
+
+Use a 16∶9 preview for both the Top 10 and the compact list. If a still has a different shape, keep the original and run the following with FFmpeg. Replace the example ID and path with your own. / 前十和缩略列表共用 16∶9 预览。其他比例的静帧请保留原图，并用 FFmpeg 居中裁剪。把下例中的 ID 和原图路径换成自己的即可。
+
+```bash
+sh scripts/thumbnail.sh server-assembly assets/frames/server-assembly.jpg
+python check.py --write
+```
+
+Commit the crop at `assets/thumbnails/<entry-id>.jpg`. For a remote still, pass a local copy to the script and keep the original URL in `image`. Use an existing 16∶9 GIF directly to preserve animation. / 提交生成的缩略图。外链静图使用本地副本裁剪，`image` 保留原网址。已符合比例的 GIF 直接使用原图，保留动画。
+
 For a scripted walkthrough use only `evidence.scripted`, link to the author's explanation, and supply `project` and `environment: [simulation]`. Use `links.demo` for the playable scene. [Example](videos/panda-stack.yaml). Optional `name_zh` localizes the title. Project maintainers can use `image` for a permitted preview hosted on raw.githubusercontent.com.
 
 脚本演示只填 `evidence.scripted`，附原作者的脚本说明、项目 ID 和仿真环境。可用 `links.demo` 链接在线关卡，用 `name_zh` 补充中文标题。[示例](videos/panda-stack.yaml)。项目条目可用 `image` 指向允许展示的 GitHub 原始预览图。

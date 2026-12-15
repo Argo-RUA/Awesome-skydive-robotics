@@ -6,6 +6,7 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urlsplit
 
+import imagesize
 import yaml
 from jsonschema import Draft202012Validator, FormatChecker
 from .ranking import source
@@ -127,6 +128,37 @@ def validate(entry):
         raise ValueError("only an experiment or failure can have a trial")
 
 
+def check_jpeg(root, rel, label):
+    file = root / rel
+    if not file.is_file() or file.resolve() != root.resolve() / rel:
+        raise ValueError(f"missing or linked {label}: {rel}")
+    if file.stat().st_size > 512 * 1024:
+        raise ValueError(f"{label} must be at most 512 KiB")
+    data = file.read_bytes()
+    if not (data.startswith(b"\xff\xd8\xff") and data.endswith(b"\xff\xd9")):
+        raise ValueError(f"expected a JPEG {label}")
+    width, height = imagesize.get(str(file))
+    if width <= 0 or height <= 0:
+        raise ValueError(f"invalid dimensions for {rel}")
+    return width, height
+
+
+def attach_preview(entry, root, slug):
+    """Keep the source in image. A separate crop follows the entry through rank changes."""
+    dimensions = None
+    if "frame" in entry:
+        entry["image"] = f"assets/frames/{slug}.jpg"
+        dimensions = check_jpeg(root, entry["image"], "demo frame")
+    thumb = f"assets/thumbnails/{slug}.jpg"
+    if (root / thumb).exists() or (root / thumb).is_symlink():
+        if "image" not in entry:
+            raise ValueError(f"{thumb} needs an original image or frame")
+        dimensions = check_jpeg(root, thumb, "thumbnail")
+        entry["thumbnail"] = thumb
+    if dimensions and dimensions[0] * 9 != dimensions[1] * 16:
+        raise ValueError(f"expected a 16:9 preview, run sh scripts/thumbnail.sh {slug} SOURCE-IMAGE")
+
+
 def read_entry(path, root):
     if path.is_symlink() or path.stat().st_size > 65536:
         raise ValueError("use a regular YAML file up to 64 KiB")
@@ -139,17 +171,7 @@ def read_entry(path, root):
     expected = Path(FOLDERS[kind]) / (f"{slug}/project.yaml" if kind == "project" else f"{slug}.yaml")
     if path.relative_to(root) != expected:
         raise ValueError(f"expected path {expected}")
-    if "frame" in entry:
-        rel = f"assets/frames/{slug}.jpg"
-        file = root / rel
-        if not file.is_file() or file.resolve() != root.resolve() / rel:
-            raise ValueError(f"missing or linked demo frame: {rel}")
-        if file.stat().st_size > 512 * 1024:
-            raise ValueError("demo frames must be at most 512 KiB")
-        data = file.read_bytes()
-        if not (data.startswith(b"\xff\xd8\xff") and data.endswith(b"\xff\xd9")):
-            raise ValueError("expected a JPEG demo frame")
-        entry["image"] = rel
+    attach_preview(entry, root, slug)
     return dict(entry, id=slug, source=expected.as_posix())
 
 

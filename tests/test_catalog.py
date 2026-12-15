@@ -194,6 +194,39 @@ class CatalogTests(unittest.TestCase):
             self.assertIn('src="assets/frames/entry.jpg"', views[page])
             self.assertIn('title="#2 · 01:17"', views[page])
 
+    def test_center_crop_is_used_in_both_views_and_keeps_the_original(self):
+        self.put("videos/entry.yaml", dict(self.example["video"], frame={"at": "00:15"}))
+        original = self.root / "assets/frames/entry.jpg"
+        original.parent.mkdir(parents=True)
+        original.write_bytes((ROOT / "assets/frames/server-assembly.jpg").read_bytes())
+        with self.assertRaisesRegex(ValueError, "16:9"):
+            load(self.root)
+        crop = self.root / "assets/thumbnails/entry.jpg"
+        crop.parent.mkdir()
+        crop.write_bytes(original.read_bytes())
+        with self.assertRaisesRegex(ValueError, "16:9"):
+            load(self.root)
+        crop.write_bytes((ROOT / "assets/thumbnails/server-assembly.jpg").read_bytes())
+        views = outputs(load(self.root))
+        for page in PAGES.values():
+            self.assertIn('src="assets/thumbnails/entry.jpg"', views[page])
+            self.assertIn('title="00:15"', views[page])
+        record, = json.loads(views["data/resources.json"])
+        self.assertEqual(record["image"], "assets/frames/entry.jpg")
+        self.assertEqual(record["thumbnail"], "assets/thumbnails/entry.jpg")
+
+    def test_crop_requires_a_source_and_links_back_to_project(self):
+        self.project("alpha")
+        crop = self.root / "assets/thumbnails/alpha.jpg"
+        crop.parent.mkdir(parents=True)
+        crop.write_bytes((ROOT / "assets/thumbnails/skydive-robot-use.jpg").read_bytes())
+        with self.assertRaisesRegex(ValueError, "original image"):
+            load(self.root)
+        self.project("alpha", image="https://raw.githubusercontent.com/test/alpha/main/camera.png")
+        pages = outputs(load(self.root))
+        self.assertIn('src="assets/thumbnails/alpha.jpg"', pages["README.md"])
+        self.assertIn('(../assets/thumbnails/alpha.jpg)](https://github.com/test/alpha)', pages["docs/projects.md"])
+
     def test_generated_illustrations_and_unattributed_previews_rejected(self):
         for changes in (dict(illustration="assets/demos/voice.svg"), dict(frame={"at": "00:65"}),
                         dict(frame={"at": "00:06", "source": "preview"}),

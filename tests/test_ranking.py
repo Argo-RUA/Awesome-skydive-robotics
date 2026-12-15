@@ -62,6 +62,18 @@ class RankingTests(unittest.TestCase):
                 self.assertNotIn('assets/mini/', text)
                 self.assertNotIn('assets/skydive-robotics.jpg', text)
 
+    def test_same_thumbnail_follows_an_entry_into_the_top_ten(self):
+        items, snapshot = fixture(11)
+        for item in items:
+            item["image"] = f'assets/frames/{item["id"]}.jpg'
+        items[0]["thumbnail"] = "assets/thumbnails/fixture-00.jpg"
+        for count, width in [(0, "112"), (999, "100%")]:
+            snapshot["observations"]["fixture-00"]["likes"] = count
+            views = outputs(items, snapshot)
+            for page in ("README.md", "README.zh-CN.md"):
+                self.assertIn(f'src="assets/thumbnails/fixture-00.jpg" width="{width}"', views[page])
+                self.assertNotIn('src="assets/frames/fixture-00.jpg"', views[page])
+
     def test_compact_previews_follow_titles_and_translated_descriptions(self):
         items, snapshot = fixture(0)
         for kind in ("project", "video", "prompt"):

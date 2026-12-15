@@ -35,7 +35,7 @@ These scripted clips demonstrate the tasks. / 以下为脚本回放，不计入 
 
 Use the same MuJoCo control panel as Skydive to steer a Panda arm, sort cubes or pull open a microwave door. / 你和 Skydive 可以用同一套 MuJoCo 控制面板操控 Panda 机械臂，试试分拣方块或拉开微波炉门。
 
-[![Skydive Robot Use](https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/opening.png)](https://github.com/MuQY1818/Skydive-Robot-Use)
+[![Skydive Robot Use](../assets/thumbnails/skydive-robot-use.jpg)](https://github.com/MuQY1818/Skydive-Robot-Use)
 
 [Controls / 操作说明](https://github.com/MuQY1818/Skydive-Robot-Use#用桌面智能体测试) · [Preview / 原图](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/screenshots/opening.png)
 
