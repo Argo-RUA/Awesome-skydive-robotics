@@ -892,6 +892,62 @@
     "zh": "竖直夹住管帽，把三支试管逐一放入架孔。"
   },
   {
+    "kind": "video",
+    "name": "Stacking blocks on PiperX with and without visual cues",
+    "name_zh": "PiperX 真机叠方块，有无视觉提示对比",
+    "author": "舟舟不皱眉头",
+    "url": "https://www.xiaohongshu.com/explore/6b21169600000000040196a3",
+    "added": "2026-12-15",
+    "indexed_at": "2026-12-15T19:35:03+08:00",
+    "frame": {
+      "at": "00:48"
+    },
+    "description": {
+      "en": "At 00:48 the author compares two PiperX runs. The green block stays on the table without visual cues and lands on the red block with cues.",
+      "zh": "00:48，作者并排展示两次真机尝试。没有视觉提示时绿块留在桌上，加入目标标记后绿块叠到了红块上。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "pick-and-place",
+      "stacking"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "platforms": [
+      "piperx"
+    ],
+    "supervision": "The post does not specify supervision. Some segments are sped up.",
+    "outcome": "success",
+    "capability": {
+      "topic": "alignment",
+      "observation": {
+        "en": "The operator marks the green block in the overhead view. At 00:37 the wrist view shows the gripper approaching the red block in smaller steps.",
+        "zh": "在俯视画面标记绿块后，切换到腕部视角。00:37，夹爪带着绿块逐步靠近红块，界面提示缩小步长。"
+      }
+    },
+    "incident": {
+      "en": "Without visual cues the green block remained on the table. The author shows a successful second attempt with target markers. Parts of the recording are sped up.",
+      "zh": "无视觉提示的一次尝试中，绿块仍在桌上。作者展示了加入标记后叠放成功的第二次尝试，部分片段有加速。"
+    },
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b21169600000000040196a3"
+    },
+    "image": "assets/frames/piperx-visual-cues.jpg",
+    "id": "piperx-visual-cues",
+    "source": "videos/piperx-visual-cues.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "At 00:48 the author compares two PiperX runs. The green block stays on the table without visual cues and lands on the red block with cues.",
+    "zh": "00:48，作者并排展示两次真机尝试。没有视觉提示时绿块留在桌上，加入目标标记后绿块叠到了红块上。"
+  },
+  {
     "kind": "project",
     "name": "robo-panda",
     "author": "vegetabledogzy",
