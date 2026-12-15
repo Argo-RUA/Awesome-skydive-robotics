@@ -45,6 +45,7 @@ class RankingTests(unittest.TestCase):
             text = views[page]
             self.assertEqual(text.count('valign="top"'), 10)
             self.assertEqual(text.count('width="100%"'), 10)
+            self.assertEqual(text.count('align="bottom"></a><br><b>#'), 10)
             self.assertEqual(text.count('width="112"'), 2)
             self.assertEqual(text.count('<td align="right"'), 2)
             self.assertEqual(text.count('alt="X"'), 12)

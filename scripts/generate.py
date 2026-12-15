@@ -82,7 +82,7 @@ def preview_src(item, prefix=""):
     return src if src.startswith("https://") else prefix + src
 
 
-def thumb(item, lang, compact=False, prefix=""):
+def thumb(item, lang, compact=False, prefix="", *, align="absmiddle"):
     """Show a verified preview or leave the original title link on its own."""
     if not item.get("image"):
         return ""
@@ -96,7 +96,7 @@ def thumb(item, lang, compact=False, prefix=""):
         hint = f' title="{timestamp}"'
     separator = "" if compact else "<br>"
     return (f'<a href="{html.escape(item["url"])}">'
-            f'<img src="{src}" width="{width}" alt="{name}"{hint} align="absmiddle"></a>{separator}')
+            f'<img src="{src}" width="{width}" alt="{name}"{hint} align="{align}"></a>{separator}')
 
 
 def card(item, lang):
@@ -120,7 +120,8 @@ def leaderboard(top, lang):
     if not top:
         return ""
     if all(x.get("image") for x in top):
-        return grid([thumb(x, lang) + card(x, lang) for x in top])
+        # Baseline alignment leaves a little space above the title without a blank line.
+        return grid([thumb(x, lang, align="bottom") + card(x, lang) for x in top])
     rows = ["<table>"]
     for x in top:
         img = thumb(x, lang).removesuffix("<br>")
