@@ -1,0 +1,20 @@
+kind: tool
+name: NanoSkydive MuJoCo block sorting and stacking
+name_zh: NanoSkydive 在 MuJoCo 中分拣和堆叠方块
+author: TianyuCodings
+url: https://github.com/TianyuCodings/NanoSkydive
+added: 2026-12-16
+description:
+  en: NanoSkydive is an independent open-source implementation inspired by OpenAI Skydive. Its vision model uses drag commands on an overhead view to sort three blocks onto matching pads and then stack them in MuJoCo.
+  zh: NanoSkydive 是受 OpenAI Skydive 启发的独立开源实现。演示中，视觉模型在俯视图上发出拖拽指令，让 MuJoCo 仿真机械臂将三个方块放到同色区域，再叠成一摞。
+image: https://raw.githubusercontent.com/TianyuCodings/NanoSkydive/main/assets/robot.gif
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [pick-and-place, stacking]
+platforms: [mujoco]
+controls: [mouse]
+evidence:
+  related: https://github.com/TianyuCodings/NanoSkydive/blob/main/README.md
+links:
+  video: https://github.com/TianyuCodings/NanoSkydive/blob/main/assets/robot.mp4
+  preview: https://github.com/TianyuCodings/NanoSkydive/blob/main/assets/robot.gif

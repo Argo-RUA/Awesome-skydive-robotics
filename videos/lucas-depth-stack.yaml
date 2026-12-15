@@ -1,0 +1,18 @@
+kind: video
+name: Dual arms stack three blocks using color and depth views
+name_zh: 双臂真机借助彩色图和深度图叠放三个方块
+author: Lucas亡命天涯
+url: https://www.xiaohongshu.com/explore/6b21bdd600000000150249e4
+added: '2026-12-16'
+indexed_at: '2026-12-16T07:00:38+08:00'
+description:
+  en: Lucas reports that Skydive stacked three blocks in five minutes using a dual-arm control panel. It enlarged selected color and depth views to guide the gripper.
+  zh: 作者报告，Skydive 通过双臂控制面板用五分钟叠好三个方块。操作过程中，它会按需放大不同视角的彩色图和深度图，调整夹爪位置。
+tasks: [grasping, stacking]
+environment: [hardware]
+embodiment: [dual-arm]
+controls: [gui]
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b21bdd600000000150249e4
+supervision: The author describes live verbal guidance as an option but does not specify how often it was used.

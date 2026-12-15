@@ -489,6 +489,43 @@
   },
   {
     "kind": "video",
+    "name": "Dual arms stack three blocks using color and depth views",
+    "name_zh": "双臂真机借助彩色图和深度图叠放三个方块",
+    "author": "Lucas亡命天涯",
+    "url": "https://www.xiaohongshu.com/explore/6b21bdd600000000150249e4",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T07:00:38+08:00",
+    "description": {
+      "en": "Lucas reports that Skydive stacked three blocks in five minutes using a dual-arm control panel. It enlarged selected color and depth views to guide the gripper.",
+      "zh": "作者报告，Skydive 通过双臂控制面板用五分钟叠好三个方块。操作过程中，它会按需放大不同视角的彩色图和深度图，调整夹爪位置。"
+    },
+    "tasks": [
+      "grasping",
+      "stacking"
+    ],
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b21bdd600000000150249e4"
+    },
+    "supervision": "The author describes live verbal guidance as an option but does not specify how often it was used.",
+    "id": "lucas-depth-stack",
+    "source": "videos/lucas-depth-stack.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "Lucas reports that Skydive stacked three blocks in five minutes using a dual-arm control panel. It enlarged selected color and depth views to guide the gripper.",
+    "zh": "作者报告，Skydive 通过双臂控制面板用五分钟叠好三个方块。操作过程中，它会按需放大不同视角的彩色图和深度图，调整夹爪位置。"
+  },
+  {
+    "kind": "video",
     "name": "A robot arm lifts an orange object toward a mesh cup",
     "name_zh": "真机夹爪提起橙色物体并移向网杯",
     "author": "格子不吃蛋",
@@ -595,6 +632,48 @@
     "outcome": "unknown",
     "en": "The operator reports coordinating a wheeled base, torso and two arms with Skydive in a home setting. They note network delays and inverse kinematics issues.",
     "zh": "作者在家居环境中用 Skydive 协调轮式底盘、躯干和双臂，报告了网络延迟和双臂逆运动学问题。"
+  },
+  {
+    "kind": "tool",
+    "name": "NanoSkydive MuJoCo block sorting and stacking",
+    "name_zh": "NanoSkydive 在 MuJoCo 中分拣和堆叠方块",
+    "author": "TianyuCodings",
+    "url": "https://github.com/TianyuCodings/NanoSkydive",
+    "added": "2026-12-16",
+    "description": {
+      "en": "NanoSkydive is an independent open-source implementation inspired by OpenAI Skydive. Its vision model uses drag commands on an overhead view to sort three blocks onto matching pads and then stack them in MuJoCo.",
+      "zh": "NanoSkydive 是受 OpenAI Skydive 启发的独立开源实现。演示中，视觉模型在俯视图上发出拖拽指令，让 MuJoCo 仿真机械臂将三个方块放到同色区域，再叠成一摞。"
+    },
+    "image": "https://raw.githubusercontent.com/TianyuCodings/NanoSkydive/main/assets/robot.gif",
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "pick-and-place",
+      "stacking"
+    ],
+    "platforms": [
+      "mujoco"
+    ],
+    "controls": [
+      "mouse"
+    ],
+    "evidence": {
+      "related": "https://github.com/TianyuCodings/NanoSkydive/blob/main/README.md"
+    },
+    "links": {
+      "video": "https://github.com/TianyuCodings/NanoSkydive/blob/main/assets/robot.mp4",
+      "preview": "https://github.com/TianyuCodings/NanoSkydive/blob/main/assets/robot.gif"
+    },
+    "id": "nanoskydive",
+    "source": "resources/nanoskydive.yaml",
+    "source_platform": "GitHub",
+    "category": "building",
+    "en": "NanoSkydive is an independent open-source implementation inspired by OpenAI Skydive. Its vision model uses drag commands on an overhead view to sort three blocks onto matching pads and then stack them in MuJoCo.",
+    "zh": "NanoSkydive 是受 OpenAI Skydive 启发的独立开源实现。演示中，视觉模型在俯视图上发出拖拽指令，让 MuJoCo 仿真机械臂将三个方块放到同色区域，再叠成一摞。"
   },
   {
     "kind": "video",
