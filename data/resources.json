@@ -80,6 +80,7 @@
   {
     "kind": "prompt",
     "name": "Sort two cubes",
+    "name_zh": "方块分拣",
     "url": "https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt",
     "added": "2026-12-15",
     "description": {
@@ -108,8 +109,42 @@
     "zh": "把两个方块放进各自的目标区域，松开并抬起夹爪后停止。"
   },
   {
+    "kind": "video",
+    "name": "Find the hidden colors",
+    "name_zh": "遮挡记忆",
+    "url": "https://vegetabledogzy.github.io/robo-panda/media/cover.mp4",
+    "added": "2026-12-15",
+    "description": {
+      "en": "Cover all three blocks, then reveal red, green and blue in order.",
+      "zh": "盖住三个色块，再按红、绿、蓝的顺序揭杯。"
+    },
+    "project": "robo-panda",
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "mujoco"
+    ],
+    "illustration": "assets/tasks/03-cover.svg",
+    "evidence": {
+      "scripted": "https://github.com/vegetabledogzy/robo-panda#视频与练习"
+    },
+    "links": {
+      "demo": "https://vegetabledogzy.github.io/robo-panda/sim.html?task=cover"
+    },
+    "id": "panda-cover",
+    "source": "videos/panda-cover.yaml",
+    "category": "video",
+    "en": "Cover all three blocks, then reveal red, green and blue in order.",
+    "zh": "盖住三个色块，再按红、绿、蓝的顺序揭杯。"
+  },
+  {
     "kind": "prompt",
     "name": "Open the microwave",
+    "name_zh": "拉开微波炉门",
     "url": "https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt",
     "added": "2026-12-15",
     "description": {
@@ -138,14 +173,114 @@
     "zh": "抓住竖把手拉开微波炉门，松开后退离。"
   },
   {
+    "kind": "video",
+    "name": "Stack three cubes",
+    "name_zh": "三色堆叠",
+    "url": "https://vegetabledogzy.github.io/robo-panda/media/stack.mp4",
+    "added": "2026-12-15",
+    "description": {
+      "en": "Build the tower in the requested color order.",
+      "zh": "按指定色序把三个方块叠成塔。"
+    },
+    "project": "robo-panda",
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "mujoco"
+    ],
+    "illustration": "assets/tasks/01-stack.svg",
+    "evidence": {
+      "scripted": "https://github.com/vegetabledogzy/robo-panda#视频与练习"
+    },
+    "links": {
+      "demo": "https://vegetabledogzy.github.io/robo-panda/sim.html?task=stack"
+    },
+    "id": "panda-stack",
+    "source": "videos/panda-stack.yaml",
+    "category": "video",
+    "en": "Build the tower in the requested color order.",
+    "zh": "按指定色序把三个方块叠成塔。"
+  },
+  {
+    "kind": "video",
+    "name": "Swap the blocks",
+    "name_zh": "交换方块",
+    "url": "https://vegetabledogzy.github.io/robo-panda/media/swap.mp4",
+    "added": "2026-12-15",
+    "description": {
+      "en": "Use the spare pad and press the button after each move.",
+      "zh": "借空垫交换红蓝方块，每搬一次按一次黄钮。"
+    },
+    "project": "robo-panda",
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "mujoco"
+    ],
+    "illustration": "assets/tasks/02-swap.svg",
+    "evidence": {
+      "scripted": "https://github.com/vegetabledogzy/robo-panda#视频与练习"
+    },
+    "links": {
+      "demo": "https://vegetabledogzy.github.io/robo-panda/sim.html?task=swap"
+    },
+    "id": "panda-swap",
+    "source": "videos/panda-swap.yaml",
+    "category": "video",
+    "en": "Use the spare pad and press the button after each move.",
+    "zh": "借空垫交换红蓝方块，每搬一次按一次黄钮。"
+  },
+  {
+    "kind": "video",
+    "name": "Fill the rack",
+    "name_zh": "试管入架",
+    "url": "https://vegetabledogzy.github.io/robo-panda/media/tubes.mp4",
+    "added": "2026-12-15",
+    "description": {
+      "en": "Keep each tube upright as it slides into the rack.",
+      "zh": "竖直夹住管帽，把三支试管逐一放入架孔。"
+    },
+    "project": "robo-panda",
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "mujoco"
+    ],
+    "illustration": "assets/tasks/04-tubes.svg",
+    "evidence": {
+      "scripted": "https://github.com/vegetabledogzy/robo-panda#视频与练习"
+    },
+    "links": {
+      "demo": "https://vegetabledogzy.github.io/robo-panda/sim.html?task=tubes"
+    },
+    "id": "panda-tubes",
+    "source": "videos/panda-tubes.yaml",
+    "category": "video",
+    "en": "Keep each tube upright as it slides into the rack.",
+    "zh": "竖直夹住管帽，把三支试管逐一放入架孔。"
+  },
+  {
     "kind": "project",
     "name": "robo-panda",
     "url": "https://github.com/vegetabledogzy/robo-panda",
     "added": "2026-12-15",
     "description": {
-      "en": "Drag a gripper in the browser. Sample from 42 instructions across 28 templates and export the blind test as JSON or CSV.",
-      "zh": "在浏览器拖动夹爪。盲测从 28 种模板、42 条指令中抽题，支持导出 JSON 或 CSV。"
+      "en": "Drag the gripper in a browser. Try one of 42 instructions with the mouse or hand the controls to Skydive.",
+      "zh": "在浏览器里拖动夹爪，从 42 条指令中抽一题。自己试一次，或交给 Skydive。"
     },
+    "image": "https://raw.githubusercontent.com/vegetabledogzy/robo-panda/main/media/preview.gif",
     "environment": [
       "simulation"
     ],
@@ -173,8 +308,8 @@
     "id": "robo-panda",
     "source": "projects/robo-panda/project.yaml",
     "category": "simulation",
-    "en": "Drag a gripper in the browser. Sample from 42 instructions across 28 templates and export the blind test as JSON or CSV.",
-    "zh": "在浏览器拖动夹爪。盲测从 28 种模板、42 条指令中抽题，支持导出 JSON 或 CSV。"
+    "en": "Drag the gripper in a browser. Try one of 42 instructions with the mouse or hand the controls to Skydive.",
+    "zh": "在浏览器里拖动夹爪，从 42 条指令中抽一题。自己试一次，或交给 Skydive。"
   },
   {
     "kind": "benchmark",
@@ -234,9 +369,10 @@
     "url": "https://github.com/MuQY1818/Skydive-Robot-Use",
     "added": "2026-12-15",
     "description": {
-      "en": "A local Franka Panda with discrete steps. Try sorting two cubes, then open a hinged microwave door with wrist rotation.",
-      "zh": "用按键或按钮控制 Franka Panda。先分拣两个方块，再转动手腕拉开微波炉门。"
+      "en": "Rotate the wrist, grasp the handle and pull the door open with keyboard steps on a simulated Panda.",
+      "zh": "在本地仿真里用按键转动手腕，夹住竖把手，沿着铰链的弧线拉开微波炉门。"
     },
+    "image": "https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/opening.png",
     "environment": [
       "simulation"
     ],
@@ -265,8 +401,36 @@
     "id": "skydive-robot-use",
     "source": "projects/skydive-robot-use/project.yaml",
     "category": "simulation",
-    "en": "A local Franka Panda with discrete steps. Try sorting two cubes, then open a hinged microwave door with wrist rotation.",
-    "zh": "用按键或按钮控制 Franka Panda。先分拣两个方块，再转动手腕拉开微波炉门。"
+    "en": "Rotate the wrist, grasp the handle and pull the door open with keyboard steps on a simulated Panda.",
+    "zh": "在本地仿真里用按键转动手腕，夹住竖把手，沿着铰链的弧线拉开微波炉门。"
+  },
+  {
+    "kind": "benchmark",
+    "name": "Skydive-RUA",
+    "url": "https://github.com/VisionChengzhuo/skydive-embodied-harness",
+    "added": "2026-12-15",
+    "description": {
+      "en": "Compare a LIBERO controller that uses a model API and simulator state with screen-only control.",
+      "zh": "对照 LIBERO 上通过模型 API 和仿真状态控制机械臂的方案，了解它与看屏操作的区别。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "mujoco",
+      "libero"
+    ],
+    "evidence": {
+      "related": "https://github.com/VisionChengzhuo/skydive-embodied-harness#current-benchmark-snapshot-v2-40-tasks-across-all-4-libero-suites"
+    },
+    "id": "skydive-rua",
+    "source": "resources/skydive-rua.yaml",
+    "category": "research",
+    "en": "Compare a LIBERO controller that uses a model API and simulator state with screen-only control.",
+    "zh": "对照 LIBERO 上通过模型 API 和仿真状态控制机械臂的方案，了解它与看屏操作的区别。"
   },
   {
     "kind": "guide",

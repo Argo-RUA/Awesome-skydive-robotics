@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="306" viewBox="0 0 640 306" role="img">
+<title>Remember the hidden colors · task illustration</title>
+<defs>
+  <radialGradient id="sky" cx=".54" cy=".75" r=".85"><stop stop-color="#4337ac"/><stop offset="1" stop-color="#051232"/></radialGradient>
+  <linearGradient id="metal"><stop stop-color="#859dda"/><stop offset=".23" stop-color="white"/><stop offset=".66" stop-color="#dce7ff"/><stop offset="1" stop-color="#667fb8"/></linearGradient>
+  <linearGradient id="glass"><stop stop-color="#cefaff" stop-opacity=".9"/><stop offset=".3" stop-color="#d0f8ff" stop-opacity=".13"/><stop offset=".75" stop-color="#9fc9ff" stop-opacity=".28"/><stop offset="1" stop-color="#c8f1ff" stop-opacity=".72"/></linearGradient>
+  <pattern id="floor" patternUnits="userSpaceOnUse" width="96" height="44"><path d="M0 22 48 0 96 22 48 44Z" fill="none" stroke="#d4eaff" stroke-opacity=".14"/></pattern>
+  <marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6 1 3Z" fill="#e5b7ff"/></marker>
+</defs>
+<rect width="640" height="306" fill="url(#sky)"/>
+<path d="M0 158 320 56 640 158V306H0Z" fill="url(#floor)"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="143" cy="227" rx="86" ry="20" fill="#031033" opacity=".54"/>
+<ellipse cx="320" cy="227" rx="86" ry="20" fill="#031033" opacity=".54"/>
+<ellipse cx="497" cy="227" rx="86" ry="20" fill="#031033" opacity=".54"/>
+<g transform="translate(143 211)">
+  <path d="M-57-94L-71-4Q-72 24 0 24T71-4L57-94" fill="url(#metal)" stroke="#c4dcff" stroke-width="2"/>
+  <ellipse rx="57" ry="18" cy="-94" fill="#edf5ff" stroke="#a4bdeb" stroke-width="3"/>
+  <rect x="-24" y="-122" width="48" height="30" rx="5" fill="#273566"/>
+  <rect x="-24" y="-125" width="48" height="10" rx="5" fill="#5169aa"/>
+  <path d="M-68-13Q0 20 68-13" fill="none" stroke="#738dd3" stroke-width="5"/>
+</g>
+<g transform="translate(497 211)">
+  <path d="M-57-94L-71-4Q-72 24 0 24T71-4L57-94" fill="url(#metal)" stroke="#c4dcff" stroke-width="2"/>
+  <ellipse rx="57" ry="18" cy="-94" fill="#edf5ff" stroke="#a4bdeb" stroke-width="3"/>
+  <rect x="-24" y="-122" width="48" height="30" rx="5" fill="#273566"/>
+  <rect x="-24" y="-125" width="48" height="10" rx="5" fill="#5169aa"/>
+  <path d="M-68-13Q0 20 68-13" fill="none" stroke="#738dd3" stroke-width="5"/>
+</g>
+<g transform="translate(320 220) scale(0.63)" stroke="#ecfbff" stroke-opacity=".45" stroke-width="1.6">
+  <path fill="#ff532d" d="M-58-62 0-38V20L-58-4Z"/><path fill="#bf241b" d="M58-62 0-38V20L58-4Z"/>
+  <path fill="#ffa27b" d="M-58-62 0-86 58-62 0-38Z"/>
+</g>
+<g transform="translate(320 137)">
+  <path d="M-57-94L-71-4Q-72 24 0 24T71-4L57-94" fill="url(#metal)" stroke="#c4dcff" stroke-width="2"/>
+  <ellipse rx="57" ry="18" cy="-94" fill="#edf5ff" stroke="#a4bdeb" stroke-width="3"/>
+  <rect x="-24" y="-122" width="48" height="30" rx="5" fill="#273566"/>
+  <rect x="-24" y="-125" width="48" height="10" rx="5" fill="#5169aa"/>
+  <path d="M-68-13Q0 20 68-13" fill="none" stroke="#738dd3" stroke-width="5"/>
+</g>
+<path d="M406 144V88" stroke="#e5b7ff" stroke-width="4" stroke-dasharray="7 10" marker-end="url(#tip)" fill="none"/>
+<g fill="#203a72" font-family="Arial" font-size="37" font-weight="bold" text-anchor="middle"><text x="143" y="176">?</text><text x="497" y="176">?</text></g>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="bold">
+  <text x="25" y="40" fill="#e5b7ff" font-size="23" letter-spacing="2">03</text>
+  <path d="M26 55h35" stroke="#e5b7ff" stroke-width="3"/>
+  <rect x="506" y="242" width="114" height="44" rx="22" fill="#030923" fill-opacity=".86" stroke="#d3ecff" stroke-opacity=".4"/>
+  <path d="M526 254v20l16-10Z" fill="#e5b7ff"/>
+  <text x="553" y="271" font-size="20" fill="white">25.3s</text>
+</g></svg>

@@ -1,72 +1,77 @@
-<!-- Generated from templates and catalog entries. Edit one YAML file, then run python3 check.py. -->
-![Awesome Skydive Robotics](assets/cover.svg)
+<!-- Generated from templates and YAML. See CONTRIBUTING.md. -->
+![Awesome Skydive Robotics](assets/skydive-robotics.jpg)
 
 <div align="center">
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [JSON](data/resources.json) · [Contribute / 投稿](CONTRIBUTING.md)
+**Can Skydive open a microwave with just a screen, a mouse and a keyboard?**
+
+[Try a blind task](https://vegetabledogzy.github.io/robo-panda/sim.html#lang=en&blind=1&n=1&by=agent)　·　[Run it on your Mac](docs/start.md#local)　·　[Share a demo](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)　·　[简体中文](README.zh-CN.md)
 
 </div>
 
-# Awesome Skydive Robotics
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://vegetabledogzy.github.io/robo-panda/bench.html"><img src="https://raw.githubusercontent.com/vegetabledogzy/robo-panda/main/media/preview.gif" alt="robo-panda" width="100%"></a><br><b><a href="https://github.com/vegetabledogzy/robo-panda">robo-panda</a></b>　<a href="https://vegetabledogzy.github.io/robo-panda/bench.html">Launch simulator →</a><br>Drag the gripper in a browser. Try one of 42 instructions with the mouse or hand the controls to Skydive.</td>
+<td width="50%" valign="top"><a href="https://github.com/MuQY1818/Skydive-Robot-Use#用桌面智能体测试"><img src="https://raw.githubusercontent.com/MuQY1818/Skydive-Robot-Use/main/screenshots/opening.png" alt="Skydive Robot Use" width="100%"></a><br><b><a href="https://github.com/MuQY1818/Skydive-Robot-Use">Skydive Robot Use</a></b>　<a href="https://github.com/MuQY1818/Skydive-Robot-Use#用桌面智能体测试">See controls →</a><br>Rotate the wrist, grasp the handle and pull the door open with keyboard steps on a simulated Panda.</td>
+</tr>
+</table>
 
-**What can Skydive do with a screen, a pointer and a robot?** Explore projects, try tasks and share what happened, including failed attempts. This independent community knowledge base covers simulation and physical robots.
+*Previews by the project authors. Scripted replays illustrate the task and do not count as Skydive results.*
 
-[Try a browser task](docs/start.md#browser) · [Run a local scene](docs/start.md#local) · **[Submit a resource](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)** · **[Report a run or failure](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=trial.yml)**
+## Watch the move, then try it
 
-**12 entries** · 4 directly about Skydive robotics · 8 background resources
+[Scripted walkthroughs](https://github.com/vegetabledogzy/robo-panda#视频与练习) from [robo-panda](https://github.com/vegetabledogzy/robo-panda). Click an illustration to watch the clip or try the same scene.
 
-[Projects (2)](#projects) · [Prompts (2)](#prompts) · [Papers (1)](#papers) · [Benchmarks and evaluation (2)](#benchmarks-and-evaluation) · [Guides (3)](#guides) · [Tools (2)](#tools)
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://vegetabledogzy.github.io/robo-panda/media/stack.mp4"><img src="assets/tasks/01-stack.svg" alt="Stack three cubes" width="100%"></a><br><b><a href="https://vegetabledogzy.github.io/robo-panda/media/stack.mp4">▶ Stack three cubes</a></b>　<a href="https://vegetabledogzy.github.io/robo-panda/sim.html?task=stack">Try the task →</a><br>Build the tower in the requested color order.</td>
+<td width="50%" valign="top"><a href="https://vegetabledogzy.github.io/robo-panda/media/swap.mp4"><img src="assets/tasks/02-swap.svg" alt="Swap the blocks" width="100%"></a><br><b><a href="https://vegetabledogzy.github.io/robo-panda/media/swap.mp4">▶ Swap the blocks</a></b>　<a href="https://vegetabledogzy.github.io/robo-panda/sim.html?task=swap">Try the task →</a><br>Use the spare pad and press the button after each move.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vegetabledogzy.github.io/robo-panda/media/cover.mp4"><img src="assets/tasks/03-cover.svg" alt="Find the hidden colors" width="100%"></a><br><b><a href="https://vegetabledogzy.github.io/robo-panda/media/cover.mp4">▶ Find the hidden colors</a></b>　<a href="https://vegetabledogzy.github.io/robo-panda/sim.html?task=cover">Try the task →</a><br>Cover all three blocks, then reveal red, green and blue in order.</td>
+<td width="50%" valign="top"><a href="https://vegetabledogzy.github.io/robo-panda/media/tubes.mp4"><img src="assets/tasks/04-tubes.svg" alt="Fill the rack" width="100%"></a><br><b><a href="https://vegetabledogzy.github.io/robo-panda/media/tubes.mp4">▶ Fill the rack</a></b>　<a href="https://vegetabledogzy.github.io/robo-panda/sim.html?task=tubes">Try the task →</a><br>Keep each tube upright as it slides into the rack.</td>
+</tr>
+</table>
 
-**Recently added** · 2026-12-15 [Sort two cubes](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt) / [Open the microwave](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt) / [robo-panda](https://github.com/vegetabledogzy/robo-panda)
+## Give Skydive a prompt
 
-## Reading the evidence
+- [Sort two cubes](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt) — Pair each cube with its target zone and stop after releasing and lifting the gripper.
+- [Open the microwave](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt) — Use the vertical handle to open the door, then release it and back away.
 
-Follow the evidence links to see what each source documents. Instructions describe a workflow. Author demos show selected runs. Independent runs and scored evaluations need their own records. A failure can be reproduced too. Background resources provide context and make no claim of a Skydive run.
+## Share an attempt
 
-## Projects
+What did the gripper miss? Where did the agent recover? [Report a success or failure](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=trial.yml) with the task, controls and any human help. A short recording is enough to start.
 
-| Project | Setup & input | Task | Links & evidence |
-| --- | --- | --- | --- |
-| **[robo-panda](https://github.com/vegetabledogzy/robo-panda)** | Simulation · dual-arm · mouse | Drag a gripper in the browser. Sample from 42 instructions across 28 templates and export the blind test as JSON or CSV. | [Try it](https://vegetabledogzy.github.io/robo-panda/bench.html) · [Protocol](https://github.com/vegetabledogzy/robo-panda/blob/main/docs/BLIND.md) · [Instructions](https://github.com/vegetabledogzy/robo-panda#在-mac-上交给-skydive) · [Entry](projects/robo-panda/project.yaml) |
-| **[Skydive Robot Use](https://github.com/MuQY1818/Skydive-Robot-Use)** | Simulation · single-arm · keyboard · mouse | A local Franka Panda with discrete steps. Try sorting two cubes, then open a hinged microwave door with wrist rotation. | [Preview](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/screenshots/opening.png) · [Instructions](https://github.com/MuQY1818/Skydive-Robot-Use#用桌面智能体测试) · [Entry](projects/skydive-robot-use/project.yaml) |
+Found a demo on **GitHub, X or Xiaohongshu**? [Send the original post](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml) with credit to the creator. You can also [contribute one YAML file](CONTRIBUTING.md) in English or Chinese.
 
-## Prompts
+<details>
+<summary><b>Explore papers, benchmarks and tools</b></summary>
 
-- **[Sort two cubes](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt)** — Pair each cube with its target zone and stop after releasing and lifting the gripper.<br>
-  [Skydive Robot Use](https://github.com/MuQY1818/Skydive-Robot-Use) · [Instructions](https://github.com/MuQY1818/Skydive-Robot-Use#用桌面智能体测试) · [Entry](prompts/panda-blocks.yaml)
-- **[Open the microwave](https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/microwave.txt)** — Use the vertical handle to open the door, then release it and back away.<br>
-  [Skydive Robot Use](https://github.com/MuQY1818/Skydive-Robot-Use) · [Instructions](https://github.com/MuQY1818/Skydive-Robot-Use#用桌面智能体测试) · [Entry](prompts/panda-microwave.yaml)
+### Papers
 
-## Papers
+- [An Unexpected Robot Policy](https://arxiv.org/abs/2609.24170) — GPT-6 Astra on RoboDojo. The paper used a tool interface, so its scores belong to a separate experimental condition.
 
-- **[An Unexpected Robot Policy](https://arxiv.org/abs/2609.24170)** — GPT-6 Astra on RoboDojo. The paper used a tool interface, so its scores belong to a separate experimental condition.<br>
-  [Background](https://arxiv.org/abs/2609.24170) · [Entry](papers/unexpected-robot-policy.yaml)
+### Benchmarks and evaluation
 
-## Benchmarks and evaluation
+- [RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo) — Official simulation tasks and scoring. A target for a future desktop adapter.
+- [RoboProbe](https://github.com/RoboProbe/RoboProbe) — Compare desktop inputs with model-generated end-effector targets.
+- [Skydive-RUA](https://github.com/VisionChengzhuo/skydive-embodied-harness) — Compare a LIBERO controller that uses a model API and simulator state with screen-only control.
 
-- **[RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo)** — Official simulation tasks and scoring. A target for a future desktop adapter.<br>
-  [Background](https://github.com/RoboDojo-Benchmark/RoboDojo) · [Entry](resources/robodojo.yaml)
-- **[RoboProbe](https://github.com/RoboProbe/RoboProbe)** — Compare desktop inputs with model-generated end-effector targets.<br>
-  [Background](https://github.com/RoboProbe/RoboProbe) · [Entry](resources/roboprobe.yaml)
+### Guides
 
-## Guides
+- [Awesome Skydive](https://github.com/Wanli-Lee/awesome-skydive) — A broader collection of desktop use cases for comparison.
+- [Meet Skydive](https://openai.com/index/meet-skydive/) — How desktop video, voice and pointer actions work together.
+- [Skydive setup](https://learn.chatgpt.com/docs/features/skydive) — Check access and set up the Mac client before running a trial.
 
-- **[Awesome Skydive](https://github.com/Wanli-Lee/awesome-skydive)** — A broader collection of desktop use cases for comparison.<br>
-  [Background](https://github.com/Wanli-Lee/awesome-skydive) · [Entry](resources/awesome-skydive.yaml)
-- **[Meet Skydive](https://openai.com/index/meet-skydive/)** — How desktop video, voice and pointer actions work together.<br>
-  [Background](https://openai.com/index/meet-skydive/) · [Entry](resources/meet-skydive.yaml)
-- **[Skydive setup](https://learn.chatgpt.com/docs/features/skydive)** — Check access and set up the Mac client before running a trial.<br>
-  [Background](https://learn.chatgpt.com/docs/features/skydive) · [Entry](resources/skydive-setup.yaml)
+### Tools
 
-## Tools
+- [MuJoCo](https://github.com/google-deepmind/mujoco) — Physics engine used by Skydive Robot Use and robo-panda. Useful for examining contact and friction failures.
+- [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie) — Robot models for new scenes. Check the license of each model before redistribution.
 
-- **[MuJoCo](https://github.com/google-deepmind/mujoco)** — Physics engine used by Skydive Robot Use and robo-panda. Useful for examining contact and friction failures.<br>
-  [Background](https://github.com/google-deepmind/mujoco) · [Entry](resources/mujoco.yaml)
-- **[MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie)** — Robot models for new scenes. Check the license of each model before redistribution.<br>
-  [Background](https://github.com/google-deepmind/mujoco_menagerie) · [Entry](resources/mujoco-menagerie.yaml)
+</details>
 
-## Share your work
+---
 
-One public link and a summary in English or Chinese are enough to [suggest a resource](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml). For a PR, [add a single YAML file](CONTRIBUTING.md). The catalog rebuilds after merge. For trials, [record what the agent saw, how it acted and where it stopped](docs/trials.md). Only share material you can publish.
+[How to compare runs](docs/trials.md) · [Download the catalog](data/resources.json) · [Contributing](CONTRIBUTING.md) · [CC0](LICENSE)
 
-Independent of OpenAI and the teams listed here. [CC0](LICENSE) covers our original catalog and documentation. Linked material retains its own terms.
+Independent community project. Cover and task diagrams are illustrations. Project previews and videos belong to their credited sources.

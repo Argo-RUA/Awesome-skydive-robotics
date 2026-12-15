@@ -1,5 +1,6 @@
 kind: prompt
 name: Sort two cubes
+name_zh: 方块分拣
 url: https://github.com/MuQY1818/Skydive-Robot-Use/blob/main/prompts/blocks.txt
 added: 2026-12-15
 description:

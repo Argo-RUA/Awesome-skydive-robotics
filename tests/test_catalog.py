@@ -64,7 +64,8 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(rendered, outputs(load(self.root)))
         for page in PAGES.values():
             for name in ("alpha", "beta"):
-                self.assertIn(f"(projects/{name}/project.yaml)", rendered[page])
+                self.assertIn(f"(https://github.com/test/{name})", rendered[page])
+                self.assertIn(f"projects/{name}/project.yaml", rendered["data/resources.json"])
 
     def test_one_source_controls_each_view_and_removal(self):
         self.project("alpha")
@@ -149,6 +150,37 @@ class CatalogTests(unittest.TestCase):
         self.project("alpha")
         self.put("vidoes/entry.yaml", self.example["video"])
         with self.assertRaisesRegex(ValueError, "unknown catalog folder"):
+            load(self.root)
+
+    def test_scripted_and_agent_clips_stay_separate(self):
+        self.project("alpha")
+        self.put("videos/social.yaml", dict(self.example["video"], url="https://x.com/creator/status/123"))
+        self.put("videos/test.yaml", dict(self.example["video"], project="alpha",
+                 evidence={"scripted": "https://example.org/credits"}))
+        view = outputs(load(self.root))["README.md"]
+        self.assertIn("· X", view)
+        self.assertIn("Scripted walkthroughs", view)
+        self.assertLess(view.index("## Community recordings"), view.index("Scripted walkthroughs"))
+        self.assertNotIn("[Background]", view)
+        self.assertNotIn("[Entry]", view)
+
+    def test_mixed_evidence_is_rejected(self):
+        item = self.example["video"]
+        item["evidence"]["scripted"] = item["url"]
+        self.put("videos/mixed.yaml", item)
+        with self.assertRaisesRegex(ValueError, "exclusive"):
+            load(self.root)
+
+    def test_untrusted_image_cannot_be_embedded(self):
+        self.project("alpha", image="https://example.org/track.png")
+        with self.assertRaisesRegex(ValueError, "image"):
+            load(self.root)
+
+    def test_missing_illustration(self):
+        self.project("alpha")
+        self.put("videos/entry.yaml", dict(self.example["video"], project="alpha",
+                 illustration="assets/tasks/missing.svg", evidence={"scripted": "https://example.org/source"}))
+        with self.assertRaisesRegex(ValueError, "missing illustration"):
             load(self.root)
 
     def test_plain_text_and_machine_export(self):

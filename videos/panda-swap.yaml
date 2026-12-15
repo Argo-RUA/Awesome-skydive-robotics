@@ -1,0 +1,17 @@
+kind: video
+name: Swap the blocks
+name_zh: 交换方块
+url: https://vegetabledogzy.github.io/robo-panda/media/swap.mp4
+added: 2026-12-15
+description:
+  en: Use the spare pad and press the button after each move.
+  zh: 借空垫交换红蓝方块，每搬一次按一次黄钮。
+project: robo-panda
+environment: [simulation]
+tasks: [manipulation]
+platforms: [mujoco]
+illustration: assets/tasks/02-swap.svg
+evidence:
+  scripted: https://github.com/vegetabledogzy/robo-panda#视频与练习
+links:
+  demo: https://vegetabledogzy.github.io/robo-panda/sim.html?task=swap

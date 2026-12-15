@@ -1,0 +1,17 @@
+kind: video
+name: Stack three cubes
+name_zh: 三色堆叠
+url: https://vegetabledogzy.github.io/robo-panda/media/stack.mp4
+added: 2026-12-15
+description:
+  en: Build the tower in the requested color order.
+  zh: 按指定色序把三个方块叠成塔。
+project: robo-panda
+environment: [simulation]
+tasks: [manipulation]
+platforms: [mujoco]
+illustration: assets/tasks/01-stack.svg
+evidence:
+  scripted: https://github.com/vegetabledogzy/robo-panda#视频与练习
+links:
+  demo: https://vegetabledogzy.github.io/robo-panda/sim.html?task=stack

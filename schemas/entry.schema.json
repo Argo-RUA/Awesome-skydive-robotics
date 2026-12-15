@@ -38,8 +38,20 @@
       "$ref": "#/$defs/line",
       "maxLength": 100
     },
+    "name_zh": {
+      "$ref": "#/$defs/line",
+      "maxLength": 100
+    },
     "url": {
       "$ref": "#/$defs/url"
+    },
+    "image": {
+      "$ref": "#/$defs/url",
+      "pattern": "^https://raw\\.githubusercontent\\.com/[A-Za-z0-9_./-]+\\.(gif|png|jpg|webp)$"
+    },
+    "illustration": {
+      "type": "string",
+      "pattern": "^assets/tasks/[a-z0-9-]+\\.svg$"
     },
     "added": {
       "type": "string",
@@ -127,6 +139,9 @@
           "$ref": "#/$defs/url"
         },
         "related": {
+          "$ref": "#/$defs/url"
+        },
+        "scripted": {
           "$ref": "#/$defs/url"
         }
       },

@@ -75,6 +75,16 @@ def validate(entry):
         url_key(url)
     kind = entry["kind"]
     evidence = set(entry["evidence"])
+    if "image" in entry and kind != "project":
+        raise ValueError("only projects can provide an upstream image")
+    if "illustration" in entry and "scripted" not in evidence:
+        raise ValueError("task diagrams belong to scripted videos")
+    if "scripted" in evidence:
+        if evidence != {"scripted"} or kind != "video":
+            raise ValueError("scripted is exclusive to task walkthroughs")
+        require(entry, ["project", "environment"])
+        if entry["environment"] != ["simulation"]:
+            raise ValueError("scripted walkthroughs must use simulation")
     if "related" in evidence:
         if len(evidence) != 1 or kind in RUNS | {"project", "prompt", "video"}:
             raise ValueError("related is exclusive and only for background resources")
@@ -84,7 +94,7 @@ def validate(entry):
         require(entry, ["environment", "embodiment", "tasks", "controls"])
         if "project" in entry:
             raise ValueError("a project cannot be a child of another project")
-    if kind == "video" and not evidence.intersection({"demonstrated", "reproduced", "benchmarked"}):
+    if kind == "video" and not evidence.intersection({"demonstrated", "reproduced", "benchmarked", "scripted"}):
         raise ValueError("a video needs demo or run evidence")
     if kind in RUNS:
         require(entry, ["environment", "controls", "trial"])
@@ -108,6 +118,8 @@ def read_entry(path, root):
         raise ValueError("use a regular YAML file up to 64 KiB")
     entry = yaml.load(path.read_text(encoding="utf-8"), Loader=EntryLoader)
     validate(entry)
+    if "illustration" in entry and not (root / entry["illustration"]).is_file():
+        raise ValueError("missing illustration file")
     kind = entry["kind"]
     slug = path.parent.name if kind == "project" else path.stem
     if not re.fullmatch(SCHEMA["$defs"]["slug"]["pattern"], slug) or len(slug) > 72:

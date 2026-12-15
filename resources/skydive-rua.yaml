@@ -1,0 +1,12 @@
+kind: benchmark
+name: Skydive-RUA
+url: https://github.com/VisionChengzhuo/skydive-embodied-harness
+added: 2026-12-15
+description:
+  en: Compare a LIBERO controller that uses a model API and simulator state with screen-only control.
+  zh: 对照 LIBERO 上通过模型 API 和仿真状态控制机械臂的方案，了解它与看屏操作的区别。
+environment: [simulation]
+tasks: [manipulation]
+platforms: [mujoco, libero]
+evidence:
+  related: https://github.com/VisionChengzhuo/skydive-embodied-harness#current-benchmark-snapshot-v2-40-tasks-across-all-4-libero-suites

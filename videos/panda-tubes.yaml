@@ -1,0 +1,17 @@
+kind: video
+name: Fill the rack
+name_zh: 试管入架
+url: https://vegetabledogzy.github.io/robo-panda/media/tubes.mp4
+added: 2026-12-15
+description:
+  en: Keep each tube upright as it slides into the rack.
+  zh: 竖直夹住管帽，把三支试管逐一放入架孔。
+project: robo-panda
+environment: [simulation]
+tasks: [manipulation]
+platforms: [mujoco]
+illustration: assets/tasks/04-tubes.svg
+evidence:
+  scripted: https://github.com/vegetabledogzy/robo-panda#视频与练习
+links:
+  demo: https://vegetabledogzy.github.io/robo-panda/sim.html?task=tubes

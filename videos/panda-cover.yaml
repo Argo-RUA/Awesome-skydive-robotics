@@ -1,0 +1,17 @@
+kind: video
+name: Find the hidden colors
+name_zh: 遮挡记忆
+url: https://vegetabledogzy.github.io/robo-panda/media/cover.mp4
+added: 2026-12-15
+description:
+  en: Cover all three blocks, then reveal red, green and blue in order.
+  zh: 盖住三个色块，再按红、绿、蓝的顺序揭杯。
+project: robo-panda
+environment: [simulation]
+tasks: [manipulation]
+platforms: [mujoco]
+illustration: assets/tasks/03-cover.svg
+evidence:
+  scripted: https://github.com/vegetabledogzy/robo-panda#视频与练习
+links:
+  demo: https://vegetabledogzy.github.io/robo-panda/sim.html?task=cover

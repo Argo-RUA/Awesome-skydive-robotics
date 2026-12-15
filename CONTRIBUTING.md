@@ -29,6 +29,14 @@ Use `added` for the date submitted (YYYY-MM-DD). One primary HTTPS URL per entry
 
 ## Video
 
+Link to the original post on GitHub, X, Xiaohongshu or the creator's site. Include the author and describe the visible action. A video can be submitted without hosting it here. The homepage separates recordings of Skydive from scripted simulation walkthroughs.
+
+请提供 GitHub、X、小红书或作者网站的原帖链接，注明作者和视频中的操作。不需要把视频上传到仓库。首页分别展示 Skydive 实测和脚本演示。
+
+For a scripted walkthrough use only `evidence.scripted`, link to the author's explanation, and supply `project` and `environment: [simulation]`. Use `links.demo` for the playable scene. [Example](videos/panda-stack.yaml). Optional `name_zh` localizes the title. Project maintainers can use `image` for a permitted preview hosted on raw.githubusercontent.com.
+
+脚本演示只填 `evidence.scripted`，附原作者的脚本说明、项目 ID 和仿真环境。可用 `links.demo` 链接在线关卡，用 `name_zh` 补充中文标题。[示例](videos/panda-stack.yaml)。项目条目可用 `image` 指向允许展示的 GitHub 原始预览图。
+
 Example only / 格式示例。Replace the URLs, names and date before submitting. / 投稿前请替换链接、名称和日期。
 
 ```yaml
@@ -61,9 +69,9 @@ Each project needs `environment`, `embodiment`, `tasks` and `controls`. Add `pla
 
 Except for environment, tags can be extended with lowercase words and hyphens. For Skydive work involving hardware add `supervision` and describe human oversight. A maintainer checks the underlying evidence before accepting a claim. / 除环境外，标签可以用小写字母、数字和连字符扩展。涉及 Skydive 真机操作的记录请用 `supervision` 说明人工监督情况，维护者会审核证据。
 
-Each evidence key points to a public source. Multiple keys are welcome except for `related`, which stands alone. Evidence describes what is documented, independent of whether the attempt succeeded.
+Each evidence key points to a public source. The labels `related` and `scripted` must each stand alone. Other labels can coexist regardless of task outcome.
 
-每项证据都需要公开链接，可以同时提供多种证据。`related` 只能独立使用。证据类型与任务成功与否分别记录。
+每项证据都需要公开链接。`related` 和 `scripted` 各自只能独立使用，其他证据可以并列。证据类型与任务结果分别记录。
 
 | Key | Use / 使用条件 |
 | --- | --- |
@@ -72,6 +80,7 @@ Each evidence key points to a public source. Multiple keys are welcome except fo
 | `reproduced` | Independent attempt with setup and outcome / 有配置和结果的独立复现 |
 | `benchmarked` | Scored evaluation with protocol and raw counts / 有评测协议和原始计数的量化结果 |
 | `related` | Background paper, tool, benchmark, guide or dataset / 仅作背景的论文、工具、基准、指南或数据集 |
+| `scripted` | Script-driven simulation video / 脚本驱动的仿真任务视频 |
 
 ## Local checks · 本地检查
 

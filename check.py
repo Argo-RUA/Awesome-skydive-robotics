@@ -1,5 +1,6 @@
 """Validate a contribution, refresh the three views, or audit a published checkout."""
 import argparse
+import html
 import re
 import sys
 from pathlib import Path
@@ -16,7 +17,9 @@ def check_links(rendered):
             for p in folder.glob("*.md") if p.name not in rendered}
     docs.update({p: text for p, text in rendered.items() if p.endswith(".md")})
     for name, text in docs.items():
-        for url in re.findall(r"(?<!\\)\]\(([^)]+)\)", text):
+        urls = re.findall(r"(?<!\\)\]\(([^)]+)\)", text)
+        urls.extend(html.unescape(x) for x in re.findall(r'(?:src|href)="([^"]+)"', text))
+        for url in urls:
             parts = urlsplit(url)
             if parts.scheme:
                 continue
@@ -29,7 +32,8 @@ def check_links(rendered):
                     ids = {h.lower().replace(" ", "-") for h in re.findall(r"^#+ (.+)$", page, re.M)}
                     if parts.fragment not in ids:
                         raise ValueError(f"{name}: missing heading {url}")
-    ElementTree.parse(ROOT / "assets/cover.svg")
+    for diagram in (ROOT / "assets").rglob("*.svg"):
+        ElementTree.parse(diagram)
 
 
 def main():
