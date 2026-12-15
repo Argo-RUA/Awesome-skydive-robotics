@@ -1,0 +1,18 @@
+kind: video
+name: Four cubes flank a tray in a dual-arm simulation
+name_zh: 双臂仿真挑战托盘两侧的四个方块
+author: 夏天喝可乐
+url: https://www.xiaohongshu.com/explore/6b215d46000000001b0298a8
+added: '2026-12-16'
+indexed_at: '2026-12-16T03:04:08+08:00'
+description:
+  en: For a harder Skydive trial, the author places two orange cubes on the left and two blue cubes on the right. The simulated arms share an empty tray in the middle.
+  zh: 作者在第二次 Skydive 双臂仿真中增加了难度。两个橙色方块在左侧，两个蓝色方块在右侧，两臂之间放着一个空托盘。
+tasks:
+- manipulation
+environment:
+- simulation
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b215d46000000001b0298a8
+embodiment:
+- dual-arm

@@ -1,0 +1,18 @@
+kind: video
+name: Switching tasks in a dual-arm tray simulation
+name_zh: 双臂仿真中切换积木操作任务
+author: 夏天喝可乐
+url: https://www.xiaohongshu.com/explore/6b21558a000000000f02be71
+added: '2026-12-16'
+indexed_at: '2026-12-16T03:04:08+08:00'
+description:
+  en: In the author’s simulator, the right gripper hovers over a blue cube in a tray, with an orange cube to the left. The author attributes a pause when Skydive switches tasks to network latency.
+  zh: 作者在自建仿真环境里用 Skydive 遥操双臂。右夹爪悬在托盘里的蓝色方块上方，橙色方块在托盘左侧。作者将切换任务时的停顿归因于网络延迟。
+tasks:
+- manipulation
+environment:
+- simulation
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b21558a000000000f02be71
+embodiment:
+- dual-arm

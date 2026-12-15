@@ -1,0 +1,19 @@
+kind: video
+name: Real gripper approaches an orange block
+name_zh: 真机夹爪对准橙色积木
+author: 我先睡一步
+url: https://www.xiaohongshu.com/explore/6b2189d1000000000d0385ba
+added: '2026-12-16'
+indexed_at: '2026-12-16T03:04:08+08:00'
+description:
+  en: The recording shows the gripper approaching an orange block beside a panel for arm pose and gripper width. The author reports running Skydive at a conservative arm speed and showing the take at normal speed.
+  zh: 画面中，夹爪靠近橙色积木，旁边的面板显示机械臂位姿和夹爪开度。作者称这次 Skydive 真机测试采用较低的运动速度，全程一镜到底，按原速播放。
+tasks:
+- manipulation
+environment:
+- hardware
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2189d1000000000d0385ba
+supervision: The author does not specify the level of human supervision.
+controls:
+- gui

@@ -1,0 +1,17 @@
+kind: video
+name: Retrying a physical task with a cardboard box
+name_zh: 纸箱场景中的真机失败重试
+author: 藝
+url: https://www.xiaohongshu.com/explore/6b2110eb0000000010034c1a
+added: '2026-12-16'
+indexed_at: '2026-12-16T03:04:08+08:00'
+description:
+  en: The recording shows a cardboard box on the worktable alongside the computer display. The author reports that Skydive tries again after a failed attempt on the real robot.
+  zh: 作者拍下了真机工作台上的纸箱和电脑画面，并记录了 Skydive 在操作失败后再次尝试的过程。
+tasks:
+- manipulation
+environment:
+- hardware
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2110eb0000000010034c1a
+supervision: The author does not specify the level of human supervision.

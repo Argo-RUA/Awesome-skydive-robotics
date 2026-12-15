@@ -152,6 +152,70 @@
   },
   {
     "kind": "video",
+    "name": "Four cubes flank a tray in a dual-arm simulation",
+    "name_zh": "双臂仿真挑战托盘两侧的四个方块",
+    "author": "夏天喝可乐",
+    "url": "https://www.xiaohongshu.com/explore/6b215d46000000001b0298a8",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T03:04:08+08:00",
+    "description": {
+      "en": "For a harder Skydive trial, the author places two orange cubes on the left and two blue cubes on the right. The simulated arms share an empty tray in the middle.",
+      "zh": "作者在第二次 Skydive 双臂仿真中增加了难度。两个橙色方块在左侧，两个蓝色方块在右侧，两臂之间放着一个空托盘。"
+    },
+    "tasks": [
+      "manipulation"
+    ],
+    "environment": [
+      "simulation"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b215d46000000001b0298a8"
+    },
+    "embodiment": [
+      "dual-arm"
+    ],
+    "id": "dual-arm-four-cubes",
+    "source": "videos/dual-arm-four-cubes.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "For a harder Skydive trial, the author places two orange cubes on the left and two blue cubes on the right. The simulated arms share an empty tray in the middle.",
+    "zh": "作者在第二次 Skydive 双臂仿真中增加了难度。两个橙色方块在左侧，两个蓝色方块在右侧，两臂之间放着一个空托盘。"
+  },
+  {
+    "kind": "video",
+    "name": "Switching tasks in a dual-arm tray simulation",
+    "name_zh": "双臂仿真中切换积木操作任务",
+    "author": "夏天喝可乐",
+    "url": "https://www.xiaohongshu.com/explore/6b21558a000000000f02be71",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T03:04:08+08:00",
+    "description": {
+      "en": "In the author’s simulator, the right gripper hovers over a blue cube in a tray, with an orange cube to the left. The author attributes a pause when Skydive switches tasks to network latency.",
+      "zh": "作者在自建仿真环境里用 Skydive 遥操双臂。右夹爪悬在托盘里的蓝色方块上方，橙色方块在托盘左侧。作者将切换任务时的停顿归因于网络延迟。"
+    },
+    "tasks": [
+      "manipulation"
+    ],
+    "environment": [
+      "simulation"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b21558a000000000f02be71"
+    },
+    "embodiment": [
+      "dual-arm"
+    ],
+    "id": "dual-arm-tray-switch",
+    "source": "videos/dual-arm-tray-switch.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "In the author’s simulator, the right gripper hovers over a blue cube in a tray, with an orange cube to the left. The author attributes a pause when Skydive switches tasks to network latency.",
+    "zh": "作者在自建仿真环境里用 Skydive 遥操双臂。右夹爪悬在托盘里的蓝色方块上方，橙色方块在托盘左侧。作者将切换任务时的停顿归因于网络延迟。"
+  },
+  {
+    "kind": "video",
     "name": "Galbot G1 handles a glasses case and an apple",
     "name_zh": "银河通用 G1 尝试依次搬放眼镜盒和苹果",
     "author": "John Cat",
@@ -194,6 +258,39 @@
   },
   {
     "kind": "video",
+    "name": "Real gripper approaches an orange block",
+    "name_zh": "真机夹爪对准橙色积木",
+    "author": "我先睡一步",
+    "url": "https://www.xiaohongshu.com/explore/6b2189d1000000000d0385ba",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T03:04:08+08:00",
+    "description": {
+      "en": "The recording shows the gripper approaching an orange block beside a panel for arm pose and gripper width. The author reports running Skydive at a conservative arm speed and showing the take at normal speed.",
+      "zh": "画面中，夹爪靠近橙色积木，旁边的面板显示机械臂位姿和夹爪开度。作者称这次 Skydive 真机测试采用较低的运动速度，全程一镜到底，按原速播放。"
+    },
+    "tasks": [
+      "manipulation"
+    ],
+    "environment": [
+      "hardware"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2189d1000000000d0385ba"
+    },
+    "supervision": "The author does not specify the level of human supervision.",
+    "controls": [
+      "gui"
+    ],
+    "id": "gripper-pose-blocks",
+    "source": "videos/gripper-pose-blocks.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The recording shows the gripper approaching an orange block beside a panel for arm pose and gripper width. The author reports running Skydive at a conservative arm speed and showing the take at normal speed.",
+    "zh": "画面中，夹爪靠近橙色积木，旁边的面板显示机械臂位姿和夹爪开度。作者称这次 Skydive 真机测试采用较低的运动速度，全程一镜到底，按原速播放。"
+  },
+  {
+    "kind": "video",
     "name": "Real arm retries after empty grasps",
     "name_zh": "真机夹爪抓空后反复下降重试",
     "author": "汉英小词典",
@@ -228,6 +325,36 @@
     "outcome": "unknown",
     "en": "The operator built a web panel with trajectory drawing and end-effector buttons. Skydive aligns the gripper, closes it and lifts to check the grasp, repeating after misses.",
     "zh": "作者自建的网页支持画轨迹和点击按钮控制末端。Skydive 对齐目标后下降、闭合夹爪、抬起检查，多次抓空后继续尝试。"
+  },
+  {
+    "kind": "video",
+    "name": "Retrying a physical task with a cardboard box",
+    "name_zh": "纸箱场景中的真机失败重试",
+    "author": "藝",
+    "url": "https://www.xiaohongshu.com/explore/6b2110eb0000000010034c1a",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T03:04:08+08:00",
+    "description": {
+      "en": "The recording shows a cardboard box on the worktable alongside the computer display. The author reports that Skydive tries again after a failed attempt on the real robot.",
+      "zh": "作者拍下了真机工作台上的纸箱和电脑画面，并记录了 Skydive 在操作失败后再次尝试的过程。"
+    },
+    "tasks": [
+      "manipulation"
+    ],
+    "environment": [
+      "hardware"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2110eb0000000010034c1a"
+    },
+    "supervision": "The author does not specify the level of human supervision.",
+    "id": "hardware-box-retry",
+    "source": "videos/hardware-box-retry.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The recording shows a cardboard box on the worktable alongside the computer display. The author reports that Skydive tries again after a failed attempt on the real robot.",
+    "zh": "作者拍下了真机工作台上的纸箱和电脑画面，并记录了 Skydive 在操作失败后再次尝试的过程。"
   },
   {
     "kind": "video",
