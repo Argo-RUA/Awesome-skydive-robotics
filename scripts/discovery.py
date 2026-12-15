@@ -60,12 +60,6 @@ def with_replications(items):
     return [dict(item, replications=reports.get(item["id"], [])) for item in items]
 
 
-def count_works(items):
-    """Count unranked work too. A replication always links to an existing project or demo."""
-    return len({item.get("project", item["id"]) for item in items
-                if eligible(item) and "replication_of" not in item})
-
-
 def task_keys(item):
     if item["kind"] == "benchmark":
         return {"benchmarks"}

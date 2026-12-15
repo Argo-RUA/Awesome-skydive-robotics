@@ -4,9 +4,13 @@
 
 ## Project count · 项目总数
 
-The homepage counts each project once, including its linked demos and trials. Standalone demos and attempts count even without public engagement data. Replications, scripted walkthroughs and reference materials add no extra projects.
+The homepage total adds the cards in **Top 10** and the rows in **More projects and recordings**. Each displayed entry counts once, including unranked demos and separate recordings from the same project. Links in task indexes and other sections do not add to the total.
 
-首页按项目去重，同一项目及其关联演示、实验合计一次。独立演示和独立实验即使没有公开热度数据也计入总数。关联复测、脚本回放和参考资料不额外计数。
+首页总数等于「热度前十」的卡片数加上「更多项目与演示」的列表行数。同一项目的不同演示只要单独展示就分别计数，未上榜的条目也计入总数。任务索引等其他版块的链接不重复计数。
+
+Display numbers run continuously across both sections. Ranked entries come first in heat order. Entries without their own rank follow, newest first by initial catalog time (`indexed_at`) or date (`added`). Ties use descending entry ID. A display number alone does not give a recording a heat score.
+
+两个版块连续编号。已有热度排名的条目按排名展示，其余条目排在后面，按首次收录时间（`indexed_at`）从新到旧排列。没有精确时间时用收录日期（`added`），时间相同时按条目 ID 降序排列。展示序号不参与热度计算。
 
 ## What the score measures · 分数含义
 

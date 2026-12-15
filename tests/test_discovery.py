@@ -1,4 +1,5 @@
 import json
+import re
 import unittest
 
 from scripts.catalog import SCHEMA, validate
@@ -47,7 +48,7 @@ class DiscoveryTests(unittest.TestCase):
             self.assertIn("Kun Song<br>仿真 · 单臂", table)
         self.assertIn("♥185<br>", board)
 
-    def test_homepage_counts_distinct_work_even_without_engagement(self):
+    def test_homepage_counts_displayed_projects_and_recordings(self):
         project = dict(demo("arm"), kind="project")
         clip = demo("lift", project="arm", tasks=["sorting", "long-horizon"])
         repeat = dict(demo("repeat", replication_of="lift"), kind="experiment",
@@ -56,10 +57,44 @@ class DiscoveryTests(unittest.TestCase):
         paper = dict(demo("paper"), kind="paper", evidence={"related": "https://example.org/paper"})
         entries = [project, clip, repeat, replay, paper, demo("independent")]
         snapshot = {"as_of": project["added"], "observations": {}}
-        for expected, catalog in [(2, entries), (3, entries + [demo("new-demo")])]:
+        # The project, its clip, the replication and the independent demo each have a row.
+        for expected, catalog in [(4, entries), (5, entries + [demo("new-demo")])]:
             views = outputs(catalog, snapshot)
             self.assertIn(f"**{expected} Skydive projects and demos**", views["README.md"])
             self.assertIn(f"**{expected} 个项目与演示**", views["README.zh-CN.md"])
+
+    def test_moving_a_demo_into_the_top_ten_preserves_the_total(self):
+        entries = [demo(f"clip-{i}") for i in range(12)]
+        day = entries[0]["added"]
+        for ranked in (0, 1, 10, 11):
+            with self.subTest(ranked=ranked):
+                observations = {item["id"]: dict(url=item["url"], likes=7, published=day, checked=day)
+                                for item in entries[:ranked]}
+                views = outputs(entries, {"as_of": day, "observations": observations})
+                self.assertIn("**12 Skydive projects and demos**", views["README.md"])
+                self.assertIn("**12 个项目与演示**", views["README.zh-CN.md"])
+                for page in ("README.md", "README.zh-CN.md"):
+                    numbers = re.findall(r"<b>#(\d+)", views[page])
+                    self.assertEqual(numbers, [f"{i:02d}" for i in range(1, 13)])
+
+    def test_unranked_entries_follow_ranked_entries_by_first_catalog_time(self):
+        ranked = demo("ranked")
+        early = demo("z-early", indexed_at="2026-12-15T08:00:00+08:00")
+        late = demo("a-late", indexed_at="2026-12-15T19:00:00+08:00")
+        newer = dict(demo("newer"), kind="project", added="2026-12-16")
+        linked = dict(demo("linked", project="ranked"), added="2026-12-14")
+        prompt = dict(demo("prompt"), kind="prompt")
+        entries = [linked, early, newer, late, ranked, prompt]
+        snapshot = {"as_of": "2026-12-16", "observations": {
+            "ranked": dict(url=ranked["url"], likes=7, published=ranked["added"], checked=ranked["added"])}}
+        views = outputs(entries, snapshot)
+        for page in ("README.md", "README.zh-CN.md"):
+            self.assertEqual(re.findall(r"<b>#(\d+)", views[page]), ["01", "02", "03", "04", "05"])
+            for i, item in enumerate([newer, late, early, linked], start=2):
+                self.assertIn(f'<b>#{i:02d} <a href="{item["url"]}">', views[page])
+        for item in json.loads(views["data/resources.json"]):
+            if item["id"] != "ranked":
+                self.assertNotIn("heat", item)
 
     def test_video_results_do_not_affect_ranking_or_assume_completion(self):
         clip = demo("lift", embodiment=["single-arm"])

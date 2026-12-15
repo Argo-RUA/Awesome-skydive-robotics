@@ -8,7 +8,7 @@ from string import Template
 from .ranking import TOP_N, rank, source
 
 from .catalog import ROOT, RUNS
-from .discovery import CAPABILITIES, FAILURES, count_works, outcome, task_groups, with_replications
+from .discovery import CAPABILITIES, FAILURES, outcome, task_groups, with_replications
 
 PAGES = {"en": "README.md", "zh": "README.zh-CN.md"}
 POST_CLOCK = "https://skydive-robotics-clock.neatorchid1.chatgpt.site"
@@ -213,10 +213,9 @@ def leaderboard(top, lang):
     return "\n".join([*rows, "</table>"])
 
 
-def compact_row(item, lang, projects):
+def compact_row(item, lang, projects, position=None):
     zh = lang == "zh"
-    place = item.get("heat", {}).get("rank")
-    prefix = f"#{place:02d} " if place else ""
+    prefix = f"#{position:02d} " if position is not None else ""
     label = title(item, lang)
     if item["kind"] in RUNS:
         label = result_label(item, lang) + " · " + label
@@ -375,10 +374,10 @@ def render(items, lang, as_of, checked=None):
                     key=lambda x: x["heat"]["rank"])
     top = ranked[:TOP_N]
     board = leaderboard(top, lang)
-    # Only one large card per work. Additional evidence remains discoverable.
+    # Count each displayed card or compact listing, including unranked recordings.
+    work_count = len(top)
     sections, more = [], ""
     direct = [x for x in items if x not in top and not {"scripted", "related"}.intersection(x["evidence"])]
-    direct.sort(key=lambda x: x.get("heat", {}).get("rank", float("inf")))
     pool = direct + [x for x in items if "related" in x["evidence"]]
     projects = {x["id"]: x for x in items if x["kind"] == "project"}
     for kinds, names, previews in [
@@ -390,19 +389,28 @@ def render(items, lang, as_of, checked=None):
         records = [x for x in pool if x["kind"] in kinds]
         if not records:
             continue
+        numbered = "video" in kinds
+        if numbered:
+            # Keep ranks in the heat snapshot separate from positions in the full list.
+            unranked = [x for x in records if "rank" not in x.get("heat", {})]
+            unranked.sort(key=lambda x: (x.get("indexed_at") or x.get("added", ""), x["id"]),
+                          reverse=True)
+            records = ranked[TOP_N:] + unranked
         if previews:
-            rows = [compact_row(x, lang, projects) for x in records]
+            rows = [compact_row(x, lang, projects, i if numbered else None)
+                    for i, x in enumerate(records, start=len(top) + 1)]
             body = "\n".join(["<table>", *rows, "</table>"])
         else:
             body = "\n\n".join(reference_row(x, lang) for x in records)
         section = "## " + names[zh] + "\n\n" + body
-        if "video" in kinds:
+        if numbered:
+            work_count += len(records)
             more = section + "\n\n"
         else:
             sections.append(section)
     template = (ROOT / "templates" / PAGES[lang]).read_text(encoding="utf-8")
     return Template(template).substitute(
-        as_of=as_of, freshness=freshness(items, lang, checked), work_count=count_works(items),
+        as_of=as_of, freshness=freshness(items, lang, checked), work_count=work_count,
         board=board, more=more, tasks=task_index(items, lang),
         capabilities=capability_table(items, lang), failures=failure_list(items, lang),
         sections="\n\n".join(sections))
