@@ -88,6 +88,44 @@
   },
   {
     "kind": "video",
+    "name": "Skydive steers a simulated gripper to sort colored blocks",
+    "name_zh": "Skydive 操控仿真夹爪按颜色分拣积木",
+    "author": "Ashwin Mathews",
+    "url": "https://x.com/shw1nm/status/2133056982315946185",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2133056508783194112/img/ndXBnMQz3Qk-M4_a?format=jpg&name=medium",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T12:34:53+08:00",
+    "description": {
+      "en": "Mathews tests Skydive in a custom simulator with directional buttons and grab and release controls. At 00:28 the simulator marks the second trial as passed after the yellow block lands in the bin, with one pass in two attempts so far.",
+      "zh": "Mathews 用自建模拟器测试 Skydive，通过方向键和抓取、释放按钮操控夹爪。视频 00:28，黄色积木落入收纳箱，第二轮判定通过，此时前两轮共通过一轮。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "gripper"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://x.com/shw1nm/status/2133056982315946185"
+    },
+    "thumbnail": "assets/thumbnails/ashwin-pickup.jpg",
+    "id": "ashwin-pickup",
+    "source": "videos/ashwin-pickup.yaml",
+    "source_platform": "X",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Mathews tests Skydive in a custom simulator with directional buttons and grab and release controls. At 00:28 the simulator marks the second trial as passed after the yellow block lands in the bin, with one pass in two attempts so far.",
+    "zh": "Mathews 用自建模拟器测试 Skydive，通过方向键和抓取、释放按钮操控夹爪。视频 00:28，黄色积木落入收纳箱，第二轮判定通过，此时前两轮共通过一轮。"
+  },
+  {
+    "kind": "video",
     "name": "A simulated Unitree G1 closes the top drawer in BiGym 2.0",
     "name_zh": "宇树 G1 在 BiGym 2.0 仿真中关上顶层抽屉",
     "author": "Nagi-ovo",
