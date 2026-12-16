@@ -1,0 +1,16 @@
+kind: project
+name: skylive-so-arm101
+name_zh: skylive-so-arm101 机械臂网页控制台
+author: monicaffy108-alt
+url: https://github.com/monicaffy108-alt/skylive-so-arm101
+added: 2026-12-16
+description:
+  en: The guide asks Skydive to move a red block into a box using browser controls for the arm and gripper. The server defaults to a mock arm. The repository includes a serial driver but shows no Skydive hardware trial.
+  zh: 作者给出的 Skydive 示例任务是点击网页上的机械臂和夹爪控件，将红色方块放入盒中。服务默认模拟机械臂。仓库已提供串口驱动，尚未展示 Skydive 真机实测。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [pick-and-place]
+platforms: [browser]
+controls: [gui, mouse]
+evidence:
+  instructions: https://github.com/monicaffy108-alt/skylive-so-arm101#use-with-skydive

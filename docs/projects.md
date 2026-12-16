@@ -42,6 +42,14 @@ Skydive reads three camera views and types one command at a time to control two 
 
 [Protocol / 评测规则](https://github.com/by-luckk/skydive-robot-harness#protocol) · [Controls / 操作说明](https://github.com/by-luckk/skydive-robot-harness#live-skydive)
 
+## skylive-so-arm101
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [skylive-so-arm101](https://github.com/monicaffy108-alt/skylive-so-arm101)
+
+The guide asks Skydive to move a red block into a box using browser controls for the arm and gripper. The server defaults to a mock arm. The repository includes a serial driver but shows no Skydive hardware trial. / 作者给出的 Skydive 示例任务是点击网页上的机械臂和夹爪控件，将红色方块放入盒中。服务默认模拟机械臂。仓库已提供串口驱动，尚未展示 Skydive 真机实测。
+
+[Controls / 操作说明](https://github.com/monicaffy108-alt/skylive-so-arm101#use-with-skydive)
+
 ## skyrua
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [SkyRUA](https://github.com/HexaFuture/SkyRUA)
