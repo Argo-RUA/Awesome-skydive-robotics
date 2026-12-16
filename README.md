@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://x.com/ARXrobotics/status/2132931639974273124"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797393345/elapsed.svg" alt="Latest update 2026-12-16 11:55:45 UTC+8" title="2026-12-16 11:55:45 UTC+8" width="440"></a><br>
+<a href="https://x.com/ARXrobotics/status/2132931639974273124"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797394366/elapsed.svg" alt="Latest update 2026-12-16 12:12:46 UTC+8" title="2026-12-16 12:12:46 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/x.svg" alt="X" height="19" align="absmiddle"> <b><a href="https://x.com/ARXrobotics/status/2132931639974273124">ARXbot dual-arm fruit manipulation</a></b>
 
 **75 Skydive projects and demos**　·　Currently checking for new posts **every 30 minutes**
