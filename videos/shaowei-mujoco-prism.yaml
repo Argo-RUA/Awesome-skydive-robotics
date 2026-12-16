@@ -1,0 +1,18 @@
+kind: video
+name: A MuJoCo arm places a purple hexagonal prism in the green zone
+name_zh: MuJoCo 机械臂将紫色六棱柱放入绿区
+author: 少威shaowei
+url: https://www.xiaohongshu.com/explore/6b21deca000000001401b1e4
+added: '2026-12-16'
+indexed_at: '2026-12-16T09:05:22+08:00'
+description:
+  en: In Shaowei’s Skydive test, a simulated arm picks up a purple hexagonal prism from a grid of nine objects. The control panel confirms delivery to the green zone before the arm picks up a pink capsule.
+  zh: 少威在 MuJoCo 多物体抓取实验台上测试 Skydive。机械臂从九个物体中抓起紫色六棱柱，放入绿区。面板确认放置成功后，机械臂又夹起了粉色胶囊。
+tasks: [grasping, pick-and-place]
+environment: [simulation]
+embodiment: [single-arm]
+platforms: [mujoco, browser]
+controls: [gui, mouse]
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b21deca000000001401b1e4

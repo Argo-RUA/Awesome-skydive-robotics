@@ -893,6 +893,47 @@
     "zh": "受于超 THU 的 Skydive 演示启发，作者在自建模拟器中用 Qwen3-VL-4B 测试移动目标抓取和连续触点选择。两项任务合计，暂停模式成功 9/10 次，实时模式成功 0/10 次。该实验未运行 Skydive 或完整的 RUABench 套件。"
   },
   {
+    "kind": "video",
+    "name": "A MuJoCo arm places a purple hexagonal prism in the green zone",
+    "name_zh": "MuJoCo 机械臂将紫色六棱柱放入绿区",
+    "author": "少威shaowei",
+    "url": "https://www.xiaohongshu.com/explore/6b21deca000000001401b1e4",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T09:05:22+08:00",
+    "description": {
+      "en": "In Shaowei’s Skydive test, a simulated arm picks up a purple hexagonal prism from a grid of nine objects. The control panel confirms delivery to the green zone before the arm picks up a pink capsule.",
+      "zh": "少威在 MuJoCo 多物体抓取实验台上测试 Skydive。机械臂从九个物体中抓起紫色六棱柱，放入绿区。面板确认放置成功后，机械臂又夹起了粉色胶囊。"
+    },
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "platforms": [
+      "mujoco",
+      "browser"
+    ],
+    "controls": [
+      "gui",
+      "mouse"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b21deca000000001401b1e4"
+    },
+    "id": "shaowei-mujoco-prism",
+    "source": "videos/shaowei-mujoco-prism.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "In Shaowei’s Skydive test, a simulated arm picks up a purple hexagonal prism from a grid of nine objects. The control panel confirms delivery to the green zone before the arm picks up a pink capsule.",
+    "zh": "少威在 MuJoCo 多物体抓取实验台上测试 Skydive。机械臂从九个物体中抓起紫色六棱柱，放入绿区。面板确认放置成功后，机械臂又夹起了粉色胶囊。"
+  },
+  {
     "kind": "tool",
     "name": "SkyDive Robot Use Agent Interface",
     "author": "jimmy-h16",
