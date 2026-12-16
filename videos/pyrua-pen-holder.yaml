@@ -1,0 +1,17 @@
+kind: video
+name: Skydive places a blue pen in a holder using PyRUA
+name_zh: Skydive 通过 PyRUA 操控真机将蓝笔放入笔筒
+author: DQZ
+url: https://www.xiaohongshu.com/explore/6b21fa1d000000001203b171
+added: '2026-12-16'
+indexed_at: '2026-12-16T11:31:17+08:00'
+description:
+  en: The robot picks up a blue pen, places it upright in the holder and returns to its home pose. DQZ reports about 28 seconds for Skydive and 30 seconds for PyRUA-Coder 1.0 in the runs shown. Both used the same PyRUA robot primitives.
+  zh: 机械臂从桌上夹起蓝笔，竖直放入笔筒后回到初始位置。DQZ 报告，在这次使用同一套 PyRUA 机器人操作接口的对照演示中，Skydive 用时约 28 秒，PyRUA-Coder 1.0 用时约 30 秒。
+environment: [hardware]
+embodiment: [dual-arm]
+tasks: [grasping, pick-and-place]
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b21fa1d000000001203b171
+supervision: The author does not specify the level of human supervision during the recorded runs.

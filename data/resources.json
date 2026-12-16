@@ -978,6 +978,40 @@
   },
   {
     "kind": "video",
+    "name": "Skydive places a blue pen in a holder using PyRUA",
+    "name_zh": "Skydive 通过 PyRUA 操控真机将蓝笔放入笔筒",
+    "author": "DQZ",
+    "url": "https://www.xiaohongshu.com/explore/6b21fa1d000000001203b171",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T11:31:17+08:00",
+    "description": {
+      "en": "The robot picks up a blue pen, places it upright in the holder and returns to its home pose. DQZ reports about 28 seconds for Skydive and 30 seconds for PyRUA-Coder 1.0 in the runs shown. Both used the same PyRUA robot primitives.",
+      "zh": "机械臂从桌上夹起蓝笔，竖直放入笔筒后回到初始位置。DQZ 报告，在这次使用同一套 PyRUA 机器人操作接口的对照演示中，Skydive 用时约 28 秒，PyRUA-Coder 1.0 用时约 30 秒。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b21fa1d000000001203b171"
+    },
+    "supervision": "The author does not specify the level of human supervision during the recorded runs.",
+    "id": "pyrua-pen-holder",
+    "source": "videos/pyrua-pen-holder.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "The robot picks up a blue pen, places it upright in the holder and returns to its home pose. DQZ reports about 28 seconds for Skydive and 30 seconds for PyRUA-Coder 1.0 in the runs shown. Both used the same PyRUA robot primitives.",
+    "zh": "机械臂从桌上夹起蓝笔，竖直放入笔筒后回到初始位置。DQZ 报告，在这次使用同一套 PyRUA 机器人操作接口的对照演示中，Skydive 用时约 28 秒，PyRUA-Coder 1.0 用时约 30 秒。"
+  },
+  {
+    "kind": "video",
     "name": "Hold-to-move control before and after a demonstration",
     "name_zh": "按住移动、松开停止：示教前后的操作对比",
     "author": "厂长李同学",
@@ -3074,12 +3108,13 @@
   {
     "kind": "project",
     "name": "robo-panda",
+    "name_zh": "robo-panda 桌面与多机械臂仿真评测",
     "author": "vegetabledogzy",
     "url": "https://github.com/vegetabledogzy/robo-panda",
     "added": "2026-12-15",
     "description": {
-      "en": "The MuJoCo benchmark now covers 48 instructions across 28 task templates. Skydive can control the arms through the Mac desktop. A separate evaluation runner supports up to 16 parallel browser workers.",
-      "zh": "这套 MuJoCo 基准现有 48 条指令，覆盖 28 种任务模板。Skydive 可通过 Mac 桌面操作机械臂。另有并行评测工具，最多可同时运行 16 个浏览器环境。"
+      "en": "The MuJoCo benchmark now covers 48 instructions across 28 task templates. Skydive can control the arms through the Mac desktop. The runner supports up to 16 browser workers. Six new household tasks are scored separately. The local console also supports mixed pairs such as Panda and Sawyer.",
+      "zh": "这套 MuJoCo 基准现有 48 条指令，覆盖 28 种任务模板。Skydive 可通过 Mac 桌面操作机械臂。评测工具最多可并行运行 16 个浏览器环境。新增的六项家务任务单独计分，本地控制台还支持 Panda 和 Sawyer 等不同机械臂配对。"
     },
     "image": "https://raw.githubusercontent.com/vegetabledogzy/robo-panda/main/media/preview.gif",
     "environment": [
@@ -3104,7 +3139,8 @@
     },
     "links": {
       "demo": "https://vegetabledogzy.github.io/robo-panda/bench.html",
-      "protocol": "https://github.com/vegetabledogzy/robo-panda/blob/main/docs/BLIND.md"
+      "protocol": "https://github.com/vegetabledogzy/robo-panda/blob/main/docs/BLIND.md",
+      "code": "https://github.com/vegetabledogzy/robo-panda/tree/main/evaluation"
     },
     "id": "robo-panda",
     "source": "projects/robo-panda/project.yaml",
@@ -3118,8 +3154,8 @@
       "score": 66.1
     },
     "category": "simulation",
-    "en": "The MuJoCo benchmark now covers 48 instructions across 28 task templates. Skydive can control the arms through the Mac desktop. A separate evaluation runner supports up to 16 parallel browser workers.",
-    "zh": "这套 MuJoCo 基准现有 48 条指令，覆盖 28 种任务模板。Skydive 可通过 Mac 桌面操作机械臂。另有并行评测工具，最多可同时运行 16 个浏览器环境。"
+    "en": "The MuJoCo benchmark now covers 48 instructions across 28 task templates. Skydive can control the arms through the Mac desktop. The runner supports up to 16 browser workers. Six new household tasks are scored separately. The local console also supports mixed pairs such as Panda and Sawyer.",
+    "zh": "这套 MuJoCo 基准现有 48 条指令，覆盖 28 种任务模板。Skydive 可通过 Mac 桌面操作机械臂。评测工具最多可并行运行 16 个浏览器环境。新增的六项家务任务单独计分，本地控制台还支持 Panda 和 Sawyer 等不同机械臂配对。"
   },
   {
     "kind": "benchmark",
@@ -3841,12 +3877,13 @@
   },
   {
     "kind": "benchmark",
-    "name": "Skydive-RUA",
-    "url": "https://github.com/VisionChengzhuo/skydive-embodied-harness",
+    "name": "Robodive (formerly Skydive-RUA)",
+    "name_zh": "Robodive 仿真评测（原 Skydive-RUA）",
+    "url": "https://github.com/OpenDCAI/Robodive",
     "added": "2026-12-15",
     "description": {
-      "en": "With GPT-6.2 Astra, RGB-D and SAM 3, the authors report 33/40 on LIBERO, 19/28 on LIBERO-Plus and 22/32 on LIBERO-Pro. They also report 17/32 on RoboTwin 2.0, 3/16 on RoboCasa atomic16 and 9/32 on RoboDojo. Each suite uses its own evaluation protocol.",
-      "zh": "作者使用 GPT-6.2 Astra、RGB-D 和 SAM 3，报告 LIBERO 完成 33/40，LIBERO-Plus 完成 19/28，LIBERO-Pro 完成 22/32。另在 RoboTwin 2.0 完成 17/32，RoboCasa atomic16 完成 3/16，RoboDojo 完成 9/32。各套件的评测规则不同。"
+      "en": "The authors report GPT-6.2 Astra results of 33/40 on LIBERO, 19/28 on LIBERO-Plus, 22/32 on LIBERO-Pro, 17/32 on RoboTwin 2.0 and 9/32 on RoboDojo. In the first LIBERO Spatial comparison with matched initial states, the full streaming system completed 10/10 trials and the single-move baseline completed 5/10.",
+      "zh": "作者报告，GPT-6.2 Astra 在 LIBERO 完成 33/40，LIBERO-Plus 完成 19/28，LIBERO-Pro 完成 22/32，RoboTwin 2.0 完成 17/32，RoboDojo 完成 9/32。在 LIBERO Spatial 第一组相同初始状态的对照实验中，完整流式系统完成 10/10，单步基线完成 5/10。"
     },
     "environment": [
       "simulation"
@@ -3861,17 +3898,17 @@
       "robodojo"
     ],
     "evidence": {
-      "related": "https://github.com/VisionChengzhuo/skydive-embodied-harness#readme"
+      "related": "https://github.com/OpenDCAI/Robodive#readme"
     },
     "links": {
-      "protocol": "https://github.com/VisionChengzhuo/skydive-embodied-harness/blob/4bd9571e7d201598d05c8bbef480e88f0eeeeae8/README.md#unified-1-codebase-x-6-benchmark-results"
+      "protocol": "https://github.com/OpenDCAI/Robodive/blob/70f405c52acdb43c04efd14d0fcfa1112c1565c7/README.md#unified-five-benchmark-evaluation"
     },
     "id": "skydive-rua",
     "source": "resources/skydive-rua.yaml",
     "source_platform": "GitHub",
     "category": "research",
-    "en": "With GPT-6.2 Astra, RGB-D and SAM 3, the authors report 33/40 on LIBERO, 19/28 on LIBERO-Plus and 22/32 on LIBERO-Pro. They also report 17/32 on RoboTwin 2.0, 3/16 on RoboCasa atomic16 and 9/32 on RoboDojo. Each suite uses its own evaluation protocol.",
-    "zh": "作者使用 GPT-6.2 Astra、RGB-D 和 SAM 3，报告 LIBERO 完成 33/40，LIBERO-Plus 完成 19/28，LIBERO-Pro 完成 22/32。另在 RoboTwin 2.0 完成 17/32，RoboCasa atomic16 完成 3/16，RoboDojo 完成 9/32。各套件的评测规则不同。"
+    "en": "The authors report GPT-6.2 Astra results of 33/40 on LIBERO, 19/28 on LIBERO-Plus, 22/32 on LIBERO-Pro, 17/32 on RoboTwin 2.0 and 9/32 on RoboDojo. In the first LIBERO Spatial comparison with matched initial states, the full streaming system completed 10/10 trials and the single-move baseline completed 5/10.",
+    "zh": "作者报告，GPT-6.2 Astra 在 LIBERO 完成 33/40，LIBERO-Plus 完成 19/28，LIBERO-Pro 完成 22/32，RoboTwin 2.0 完成 17/32，RoboDojo 完成 9/32。在 LIBERO Spatial 第一组相同初始状态的对照实验中，完整流式系统完成 10/10，单步基线完成 5/10。"
   },
   {
     "kind": "guide",

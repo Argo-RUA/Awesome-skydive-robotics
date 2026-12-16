@@ -1,10 +1,11 @@
 kind: benchmark
-name: Skydive-RUA
-url: https://github.com/VisionChengzhuo/skydive-embodied-harness
+name: Robodive (formerly Skydive-RUA)
+name_zh: Robodive 仿真评测（原 Skydive-RUA）
+url: https://github.com/OpenDCAI/Robodive
 added: 2026-12-15
 description:
-  en: With GPT-6.2 Astra, RGB-D and SAM 3, the authors report 33/40 on LIBERO, 19/28 on LIBERO-Plus and 22/32 on LIBERO-Pro. They also report 17/32 on RoboTwin 2.0, 3/16 on RoboCasa atomic16 and 9/32 on RoboDojo. Each suite uses its own evaluation protocol.
-  zh: 作者使用 GPT-6.2 Astra、RGB-D 和 SAM 3，报告 LIBERO 完成 33/40，LIBERO-Plus 完成 19/28，LIBERO-Pro 完成 22/32。另在 RoboTwin 2.0 完成 17/32，RoboCasa atomic16 完成 3/16，RoboDojo 完成 9/32。各套件的评测规则不同。
+  en: The authors report GPT-6.2 Astra results of 33/40 on LIBERO, 19/28 on LIBERO-Plus, 22/32 on LIBERO-Pro, 17/32 on RoboTwin 2.0 and 9/32 on RoboDojo. In the first LIBERO Spatial comparison with matched initial states, the full streaming system completed 10/10 trials and the single-move baseline completed 5/10.
+  zh: 作者报告，GPT-6.2 Astra 在 LIBERO 完成 33/40，LIBERO-Plus 完成 19/28，LIBERO-Pro 完成 22/32，RoboTwin 2.0 完成 17/32，RoboDojo 完成 9/32。在 LIBERO Spatial 第一组相同初始状态的对照实验中，完整流式系统完成 10/10，单步基线完成 5/10。
 environment:
 - simulation
 tasks:
@@ -15,6 +16,6 @@ platforms:
 - robotwin
 - robodojo
 evidence:
-  related: https://github.com/VisionChengzhuo/skydive-embodied-harness#readme
+  related: https://github.com/OpenDCAI/Robodive#readme
 links:
-  protocol: https://github.com/VisionChengzhuo/skydive-embodied-harness/blob/4bd9571e7d201598d05c8bbef480e88f0eeeeae8/README.md#unified-1-codebase-x-6-benchmark-results
+  protocol: https://github.com/OpenDCAI/Robodive/blob/70f405c52acdb43c04efd14d0fcfa1112c1565c7/README.md#unified-five-benchmark-evaluation

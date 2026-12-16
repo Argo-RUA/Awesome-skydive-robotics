@@ -90,7 +90,7 @@ A browser interface for Skydive with camera views, keyboard controls and per-run
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [robo-panda](https://github.com/vegetabledogzy/robo-panda)
 
-The MuJoCo benchmark now covers 48 instructions across 28 task templates. Skydive can control the arms through the Mac desktop. A separate evaluation runner supports up to 16 parallel browser workers. / 这套 MuJoCo 基准现有 48 条指令，覆盖 28 种任务模板。Skydive 可通过 Mac 桌面操作机械臂。另有并行评测工具，最多可同时运行 16 个浏览器环境。
+The MuJoCo benchmark now covers 48 instructions across 28 task templates. Skydive can control the arms through the Mac desktop. The runner supports up to 16 browser workers. Six new household tasks are scored separately. The local console also supports mixed pairs such as Panda and Sawyer. / 这套 MuJoCo 基准现有 48 条指令，覆盖 28 种任务模板。Skydive 可通过 Mac 桌面操作机械臂。评测工具最多可并行运行 16 个浏览器环境。新增的六项家务任务单独计分，本地控制台还支持 Panda 和 Sawyer 等不同机械臂配对。
 
 [![robo-panda](https://raw.githubusercontent.com/vegetabledogzy/robo-panda/main/media/preview.gif)](https://github.com/vegetabledogzy/robo-panda)
 
