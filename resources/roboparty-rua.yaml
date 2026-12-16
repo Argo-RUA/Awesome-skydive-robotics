@@ -1,10 +1,19 @@
 kind: tool
-name: RoboParty RUA 0.2
+name: RoboParty RUA 0.3
+name_zh: RoboParty RUA 0.3 仿真按键与中途改目标
 author: Roboparty
 url: https://github.com/Roboparty/skydive-RUA
 added: 2026-12-16
 description:
-  en: RoboParty reports one bottle transfer in seven RP1 simulation runs with a grasp routine. The only direct-control run timed out. Prompts differed. The public pad replay uses a local RGB controller.
-  zh: RoboParty 报告，早期 RP1 仿真中，Skydive 调用抓取子程序后，7 次有 1 次把瓶子放入箱中。直接控制仅试 1 次，超时。两组提示不同。公开按键回放使用本地 RGB 控制器。
+  en: In two MuJoCo recordings, Skydive presses red then blue, or switches to yellow then green when the operator changes the goal mid-motion. RoboParty reports 3 passes in 9 development attempts across two layouts and several revisions. Five attempts had connection or video problems and one stalled after yellow.
+  zh: 两段 MuJoCo 录像中，Skydive 一次依次按下红、蓝两键，另一次在操作员中途更改目标后改按黄、绿两键。RoboParty 在两种布局、多个版本上共尝试 9 次，3 次通过，5 次遇到连接或视频问题，1 次按下黄键后停滞。
+image: https://raw.githubusercontent.com/Roboparty/skydive-RUA/7416113555fbf5a7610f63e6b1992462631d4f25/docs/panel.png
+environment: [simulation]
+tasks: [manipulation]
+platforms: [mujoco]
 evidence:
-  related: https://github.com/Roboparty/skydive-RUA#research-context
+  demonstrated: https://github.com/Roboparty/skydive-RUA/blob/7416113555fbf5a7610f63e6b1992462631d4f25/docs/transport.md#development-evidence
+links:
+  demo: https://github.com/Roboparty/skydive-RUA/blob/7416113555fbf5a7610f63e6b1992462631d4f25/docs/skydive.mp4
+  video: https://github.com/Roboparty/skydive-RUA/blob/7416113555fbf5a7610f63e6b1992462631d4f25/docs/steer.mp4
+  protocol: https://github.com/Roboparty/skydive-RUA#research-context

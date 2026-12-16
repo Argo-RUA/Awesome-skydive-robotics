@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b21f0e3000000000b0391dc"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797388464/elapsed.svg" alt="Latest update 2026-12-16 10:34:24 UTC+8" title="2026-12-16 10:34:24 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b21f0e3000000000b0391dc"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797390157/elapsed.svg" alt="Latest update 2026-12-16 11:02:37 UTC+8" title="2026-12-16 11:02:37 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b21f0e3000000000b0391dc">A simulated Unitree G1 closes the top drawer in BiGym 2.0</a></b>
 
 **71 Skydive projects and demos**　·　Currently checking for new posts **every 30 minutes**
@@ -184,11 +184,11 @@ If the footage only shows an intermediate step, the final outcome stays unknown.
 
 ## Guides and tools
 
+- **[RoboParty RUA 0.3](https://github.com/Roboparty/skydive-RUA)**　`GitHub`<br>
+  In two MuJoCo recordings, Skydive presses red then blue, or switches to yellow then green when the operator changes the goal mid-motion. RoboParty reports 3 passes in 9 development attempts across two layouts and several revisions. Five attempts had connection or video problems and one stalled after yellow.
+
 - **[NanoSkydive MuJoCo block sorting and stacking](https://github.com/TianyuCodings/NanoSkydive)**　`GitHub`<br>
   NanoSkydive is an independent open-source implementation inspired by OpenAI Skydive. Its vision model uses drag commands on an overhead view to sort three blocks onto matching pads and then stack them in MuJoCo.
-
-- **[RoboParty RUA 0.2](https://github.com/Roboparty/skydive-RUA)**　`GitHub`<br>
-  RoboParty reports one bottle transfer in seven RP1 simulation runs with a grasp routine. The only direct-control run timed out. Prompts differed. The public pad replay uses a local RGB controller.
 
 - **[RoboSky](https://github.com/phy17/RoboSky)**　`GitHub`<br>
   RoboSky gives a vision-language model camera views and keyboard controls for two simulated arms. The author cites Skydive as inspiration. The demos use other models.

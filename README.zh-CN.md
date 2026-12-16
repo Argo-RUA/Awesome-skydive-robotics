@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b21f0e3000000000b0391dc"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797388464/elapsed.svg" alt="最近更新 2026-12-16 10:34:24 UTC+8" title="2026-12-16 10:34:24 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b21f0e3000000000b0391dc"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797390157/elapsed.svg" alt="最近更新 2026-12-16 11:02:37 UTC+8" title="2026-12-16 11:02:37 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b21f0e3000000000b0391dc">宇树 G1 在 BiGym 2.0 仿真中关上顶层抽屉</a></b>
@@ -187,11 +187,11 @@
 
 ## 指南与工具
 
+- **[RoboParty RUA 0.3 仿真按键与中途改目标](https://github.com/Roboparty/skydive-RUA)**　`GitHub`<br>
+  两段 MuJoCo 录像中，Skydive 一次依次按下红、蓝两键，另一次在操作员中途更改目标后改按黄、绿两键。RoboParty 在两种布局、多个版本上共尝试 9 次，3 次通过，5 次遇到连接或视频问题，1 次按下黄键后停滞。
+
 - **[NanoSkydive 在 MuJoCo 中分拣和堆叠方块](https://github.com/TianyuCodings/NanoSkydive)**　`GitHub`<br>
   NanoSkydive 是受 OpenAI Skydive 启发的独立开源实现。演示中，视觉模型在俯视图上发出拖拽指令，让 MuJoCo 仿真机械臂将三个方块放到同色区域，再叠成一摞。
-
-- **[RoboParty RUA 0.2](https://github.com/Roboparty/skydive-RUA)**　`GitHub`<br>
-  RoboParty 报告，早期 RP1 仿真中，Skydive 调用抓取子程序后，7 次有 1 次把瓶子放入箱中。直接控制仅试 1 次，超时。两组提示不同。公开按键回放使用本地 RGB 控制器。
 
 - **[RoboSky 双臂仿真工具](https://github.com/phy17/RoboSky)**　`GitHub`<br>
   RoboSky 将仿真双臂的相机画面和夹爪状态显示在屏幕上，让视觉语言模型通过按键控制双臂。作者说明设计受 Skydive 启发，演示使用了其他模型。
