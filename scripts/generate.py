@@ -336,19 +336,24 @@ def failure_list(items, lang):
     return "\n".join(lines)
 
 
-def freshness(items, lang):
-    """Use the same original post for both the clock and its link."""
+def freshness(items, lang, checked=None):
+    """Keep the discovery clock independent of the latest original post."""
     last = max((x for x in items if "indexed_at" in x and source(x["url"]) in {"X", "小红书"}
                 and x["kind"] in RUNS | {"video"} and not {"scripted", "related"}.intersection(x["evidence"])),
                key=lambda x: (x["indexed_at"], x["id"]), default=None)
     if not last:
         return ""
-    stamp = datetime.fromisoformat(last["indexed_at"])
+    if checked is None:
+        checked = json.loads((ROOT / "data/last-check.json").read_text(encoding="utf-8"))["last_check"]
+    stamp = datetime.fromisoformat(checked)
+    if stamp.tzinfo is None or not checked.endswith("+08:00"):
+        raise ValueError("Expected Beijing time for last_check")
+    clock_label = "上次巡检" if lang == "zh" else "Last check"
     label = "最近更新" if lang == "zh" else "Latest update"
     src = f"{POST_CLOCK}/{lang}/{int(stamp.timestamp())}/elapsed.svg"
     exact = stamp.strftime("%Y-%m-%d %H:%M:%S") + " UTC+8"
     clock = (f'<a href="{html.escape(last["url"])}"><img src="{html.escape(src)}" '
-             f'alt="{label} {exact}" title="{exact}" width="440"></a>')
+             f'alt="{clock_label} {exact}" title="{exact}" width="440"></a>')
     lead = f'<b>{label}</b> · {badge(last)}'
     post = f'<b>{anchor(last["url"], title(last, lang))}</b>'
     if lang == "zh":
@@ -356,7 +361,7 @@ def freshness(items, lang):
     return f'{clock}<br>\n{lead} {post}\n\n'
 
 
-def render(items, lang, as_of):
+def render(items, lang, as_of, checked):
     zh = lang == "zh"
     items = with_replications(items)
     ranked = sorted((x for x in items if "rank" in x.get("heat", {})),
@@ -399,7 +404,7 @@ def render(items, lang, as_of):
             sections.append(section)
     template = (ROOT / "templates" / PAGES[lang]).read_text(encoding="utf-8")
     return Template(template).substitute(
-        as_of=as_of, freshness=freshness(items, lang), work_count=work_count,
+        as_of=as_of, freshness=freshness(items, lang, checked), work_count=work_count,
         board=board, more=more, tasks=task_index(items, lang),
         capabilities=capability_table(items, lang), failures=failure_list(items, lang),
         sections="\n\n".join(sections))
@@ -466,11 +471,11 @@ def export(item):
     return entry
 
 
-def outputs(items, snapshot=None):
+def outputs(items, snapshot=None, *, checked=None):
     if snapshot is None:
         snapshot = json.loads((ROOT / "data/heat.json").read_text(encoding="utf-8"))
     records = rank(items, snapshot)
-    pages = {name: render(records, lang, snapshot["as_of"]) for lang, name in PAGES.items()}
+    pages = {name: render(records, lang, snapshot["as_of"], checked) for lang, name in PAGES.items()}
     pages["docs/projects.md"] = project_guide(records)
     pages["data/resources.json"] = json.dumps(
         [export(x) for x in records], indent=2, ensure_ascii=False, allow_nan=False

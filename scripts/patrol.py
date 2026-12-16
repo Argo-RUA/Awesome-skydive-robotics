@@ -38,10 +38,32 @@ def record(data, name, status, started, now):
     return {"source": name, "notify": alert, **row}
 
 
+CHECK_FILE = Path(__file__).resolve().parents[1] / "data/last-check.json"
+
+
+def stamp(started, statuses, now, path=CHECK_FILE):
+    """Publish only the coverage time of a complete, successful discovery pass."""
+    if set(statuses) != set(SOURCES) or any(v != "ok" for v in statuses.values()):
+        raise ValueError("Incomplete discovery pass")
+    if started.tzinfo is None or started > now:
+        raise ValueError("Invalid check time")
+    if path.exists():
+        previous = datetime.fromisoformat(json.loads(path.read_text())["last_check"])
+        if started < previous:
+            raise ValueError("Cannot roll the clock back")
+    public = {"last_check": started.astimezone(CN).isoformat(timespec="seconds")}
+    path.write_text(json.dumps(public, indent=2) + "\n", encoding="utf-8")
+    return public
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="action", required=True)
     sub.add_parser("plan")
+    clock = sub.add_parser("stamp")
+    clock.add_argument("started", type=datetime.fromisoformat)
+    for name in SOURCES:
+        clock.add_argument("--" + name, required=True, choices=STATES)
     save = sub.add_parser("record")
     save.add_argument("source", choices=SOURCES)
     save.add_argument("status", choices=STATES)
@@ -55,6 +77,8 @@ def main():
         now = datetime.now(CN).replace(microsecond=0)
         if args.action == "plan":
             result = plan(data, now)
+        elif args.action == "stamp":
+            result = stamp(args.started, {k: getattr(args, k) for k in SOURCES}, now)
         else:
             result = record(data, args.source, args.status, args.started, now)
             with tempfile.NamedTemporaryFile("w", dir=ROOT, delete=False) as fp:

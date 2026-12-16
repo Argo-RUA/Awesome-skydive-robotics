@@ -58,7 +58,7 @@ class RefreshTests(unittest.TestCase):
         self.assertEqual(set(rows), {urls[0], urls[100]})
         self.assertEqual(rows[urls[0]], {"likes": 7, "published": "2026-12-16"})
 
-    def test_badge_changes_only_for_new_original_post(self):
+    def test_latest_link_changes_only_for_new_original_post(self):
         items = [self.x]
         before = freshness(items, "zh")
         new = merge(items, self.old, {self.url: {"likes": 999}}, self.time)
@@ -73,7 +73,7 @@ class RefreshTests(unittest.TestCase):
         newest = dict(self.x, id="latest", indexed_at=self.time.isoformat(), added="2026-12-16",
                       url="https://www.xiaohongshu.com/explore/6b20e0ee000000000901e750",
                       name="Latest demo", name_zh="最新演示")
-        views = outputs([newest, self.x], {"as_of": "2026-12-16", "observations": {}})
+        views = outputs([newest, self.x], {"as_of": "2026-12-16", "observations": {}}, checked=self.time.isoformat())
         for path, name, cadence in [("README.md", "Latest demo", "30 minutes"),
                                      ("README.zh-CN.md", "最新演示", "30 分钟")]:
             header = views[path].split("</div>", 1)[0]
@@ -96,6 +96,16 @@ class RefreshTests(unittest.TestCase):
             self.assertIn(freshness([self.x], lang), header)
             self.assertIn(f'href="{self.url}"', header)
         self.assertEqual(checked["observations"], self.old["observations"])
+
+    def test_empty_pass_advances_only_clock(self):
+        a = outputs([self.x], self.old, checked="2026-12-16T10:00:00+08:00")
+        b = outputs([self.x], self.old, checked="2026-12-16T10:30:00+08:00")
+        self.assertEqual({p for p in a if a[p] != b[p]}, {"README.md", "README.zh-CN.md"})
+        for path in ("README.md", "README.zh-CN.md"):
+            self.assertIn("10:30:00 UTC+8", b[path])
+            self.assertIn(self.url, b[path])
+            self.assertEqual([line for line in a[path].splitlines() if "elapsed.svg" not in line],
+                             [line for line in b[path].splitlines() if "elapsed.svg" not in line])
 
     def test_urls_and_index_dates(self):
         self.assertEqual(url_key("https://twitter.com/a/status/123?s=7"),

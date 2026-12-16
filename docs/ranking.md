@@ -52,9 +52,9 @@ For a newly accepted X or rednote recording or trial, set `indexed_at` once, for
 
 新收录的 X 或 rednote 演示与实验在 YAML 里填写一次 `indexed_at`，采用首次收录的北京时间，与 `added` 同日。空巡检、修订、单独新增 GitHub 项目及热度刷新均不改动新帖时间。
 
-The clock uses the linked post’s first inclusion time (`indexed_at`). Store each platform’s last successful discovery outside Git. Only verified engagement updates change `data/heat.json` and its `updated_at`.
+The clock shows the coverage time of the last successful X, rednote and GitHub check. Use the exact `started` from `python -m scripts.patrol plan`. After all three searches succeed, run `python -m scripts.patrol stamp "$started" --x ok --rednote ok --github ok` before generating the pages. Publish `data/last-check.json` and both READMEs even on an empty pass. Keep the previous clock on partial coverage, login failure or a heat refresh. The featured link follows the newest original post.
 
-计时牌取所链接原帖的首次收录时间。各平台独立记录成功巡检时间，存放在仓库外。只有核实热度时才更新热度快照和其中的 `updated_at`。
+计时牌显示距上次成功巡检的时间。三平台均查完后，用本轮开始时间作为已覆盖到的时间，写入独立文件。即使没有新帖，也更新两版首页。登录失效、覆盖不全或单独刷新热度时不重置。下方链接仍指向最近收录的原帖，分平台断点保存在仓库外。
 
 ## Refresh · 维护
 

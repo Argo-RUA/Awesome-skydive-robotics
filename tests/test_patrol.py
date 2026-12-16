@@ -1,7 +1,9 @@
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from datetime import datetime, timedelta
 
-from scripts.patrol import CN, STATES, plan, record
+from scripts.patrol import CN, STATES, plan, record, stamp
 
 
 class PatrolTests(unittest.TestCase):
@@ -30,3 +32,19 @@ class PatrolTests(unittest.TestCase):
         for bad in (now, now - timedelta(hours=1), now + timedelta(hours=1), now.replace(tzinfo=None)):
             with self.assertRaises(ValueError):
                 record(data, "github", "ok", bad, now)
+
+    def test_stamp_requires_full_coverage_and_monotonic_time(self):
+        now = datetime(2026, 12, 16, 13, tzinfo=CN)
+        ok = dict(x="ok", rednote="ok", github="ok")
+        with TemporaryDirectory() as root:
+            path = Path(root) / "last-check.json"
+            self.assertEqual(stamp(now, ok, now, path), {"last_check": now.isoformat()})
+            before = path.read_bytes()
+            for states in (dict(x="ok"), dict(ok, x="offline"), dict(ok, rednote="login"),
+                           dict(ok, github="partial")):
+                with self.assertRaises(ValueError):
+                    stamp(now, states, now, path)
+            for wrong in (now + timedelta(hours=1), now - timedelta(hours=1), now.replace(tzinfo=None)):
+                with self.assertRaises(ValueError):
+                    stamp(wrong, ok, now, path)
+            self.assertEqual(before, path.read_bytes())
