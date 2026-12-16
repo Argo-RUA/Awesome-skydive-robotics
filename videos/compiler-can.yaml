@@ -1,0 +1,16 @@
+kind: video
+name: A simulated humanoid carries a red can in HUA Skydive
+name_zh: Skydive 操控仿真人形机器人搬运红罐
+author: Compiler
+url: https://www.xiaohongshu.com/explore/6b2221c000000000150272f5
+frame: {at: "01:21"}
+added: 2026-12-16
+indexed_at: "2026-12-16T13:40:54+08:00"
+description:
+  en: Compiler shows a simulated humanoid holding a red can beside a table in HUA Skydive. The external view runs alongside the robot’s camera feeds. The author says the uncut recording starts at 01:41.
+  zh: Compiler 在 HUA Skydive 中展示仿真人形机器人手持红罐靠近桌子的过程，外部视角与机器人相机画面同步显示。作者注明 01:41 起为原速未剪辑录像。
+environment: [simulation]
+embodiment: [humanoid]
+tasks: [manipulation]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2221c000000000150272f5

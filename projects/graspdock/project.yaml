@@ -1,0 +1,19 @@
+kind: project
+name: GraspDock · G1 grasping workbench
+name_zh: GraspDock 仿真 G1 抓取实验台
+author: jinjjm
+url: https://github.com/jinjjm/graspdock
+added: 2026-12-16
+image: https://raw.githubusercontent.com/jinjjm/graspdock/main/docs/gripper.png
+description:
+  en: The author reports that Skydive used the browser controls to pick up an object with the simulated G1’s two-finger gripper. The five-finger hand is harder to control. The debug demos replay preset trajectories and do not measure Skydive performance.
+  zh: 作者报告，Skydive 操作网页控件，成功用仿真 G1 的双指夹爪抓起物体，五指灵巧手更难控制。调试模式回放预设轨迹，不计入 Skydive 的抓取表现。
+environment: [simulation]
+embodiment: [humanoid]
+tasks: [grasping]
+platforms: [mujoco, unitree-g1]
+controls: [gui]
+evidence:
+  instructions: https://github.com/jinjjm/graspdock#使用-skydive-抓取
+links:
+  demo: https://jinjjm.github.io/graspdock/gripper/

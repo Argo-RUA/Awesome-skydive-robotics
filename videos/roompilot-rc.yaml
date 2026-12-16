@@ -1,0 +1,17 @@
+kind: video
+name: Driving a simulated RC car in RoomPilot
+name_zh: Skydive 驾驶仿真遥控车寻找红球和书架
+author: Hideyoshi Moriya
+url: https://x.com/hm0429/status/2132888993708818762
+image: https://pbs.twimg.com/amplify_video_thumb/2132888345407803392/img/spYO1MVEZDPcvpEm?format=jpg&name=medium
+added: 2026-12-16
+indexed_at: "2026-12-16T13:40:54+08:00"
+description:
+  en: Moriya built a simulated RC car and asked Skydive to drive toward a red ball in a furnished room. The next instruction switches the goal to finding a bookshelf.
+  zh: Moriya 在模拟器里搭建了遥控车，先让 Skydive 驾车靠近客厅里的红球，随后将目标改为寻找书架。
+environment: [simulation]
+embodiment: [wheeled]
+tasks: [navigation]
+controls: [gui]
+evidence:
+  demonstrated: https://x.com/hm0429/status/2132888993708818762

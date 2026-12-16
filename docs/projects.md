@@ -14,6 +14,16 @@ BiGym provides a Skydive prompt for closing a kitchen drawer with a simulated G1
 
 <img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [A simulated Unitree G1 closes the top drawer in BiGym 2.0](https://www.xiaohongshu.com/explore/6b21f0e3000000000b0391dc) / Skydive 根据头部和双腕相机的三路画面，通过网页控件操纵 G1 推上顶层抽屉。作者称，仿真以 50 Hz 实时运行，一句指令后约 40 秒完成任务。片尾 BiGym 显示成功。
 
+## graspdock
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [GraspDock · G1 grasping workbench](https://github.com/jinjjm/graspdock)
+
+The author reports that Skydive used the browser controls to pick up an object with the simulated G1’s two-finger gripper. The five-finger hand is harder to control. The debug demos replay preset trajectories and do not measure Skydive performance. / 作者报告，Skydive 操作网页控件，成功用仿真 G1 的双指夹爪抓起物体，五指灵巧手更难控制。调试模式回放预设轨迹，不计入 Skydive 的抓取表现。
+
+[![GraspDock · G1 grasping workbench](../assets/thumbnails/graspdock.jpg)](https://github.com/jinjjm/graspdock)
+
+[Launch / 在线体验](https://jinjjm.github.io/graspdock/gripper/) · [Controls / 操作说明](https://github.com/jinjjm/graspdock#使用-skydive-抓取)
+
 ## pyrua-skydive
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [PyRUA-Skydive · Multi-camera robot control](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Skydive)

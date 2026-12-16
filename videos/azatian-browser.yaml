@@ -1,0 +1,18 @@
+kind: video
+name: Skydive operates a physical arm through a browser
+name_zh: Skydive 通过浏览器操控真机机械臂
+author: Zak Azatian
+url: https://x.com/coksi_pella/status/2133070779948700012
+image: https://pbs.twimg.com/amplify_video_thumb/2133069583053701120/img/7uF4nrvNYZ0flkJ6?format=jpg&name=medium
+added: 2026-12-16
+indexed_at: "2026-12-16T13:40:54+08:00"
+description:
+  en: Azatian tests Skydive on a physical robot using the Metal arms web interface. The dashboard shows a target near a pen on the table, live gripper height and two wrist views.
+  zh: Azatian 用 Skydive 操作 Metal arms 网页控制台。画面同时显示桌面上笔旁的目标点、夹爪实时高度和两路腕部视角。
+environment: [hardware]
+embodiment: [dual-arm]
+tasks: [manipulation]
+controls: [gui]
+supervision: The author does not specify the level of human assistance.
+evidence:
+  demonstrated: https://x.com/coksi_pella/status/2133070779948700012

@@ -126,6 +126,44 @@
   },
   {
     "kind": "video",
+    "name": "Skydive operates a physical arm through a browser",
+    "name_zh": "Skydive 通过浏览器操控真机机械臂",
+    "author": "Zak Azatian",
+    "url": "https://x.com/coksi_pella/status/2133070779948700012",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2133069583053701120/img/7uF4nrvNYZ0flkJ6?format=jpg&name=medium",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T13:40:54+08:00",
+    "description": {
+      "en": "Azatian tests Skydive on a physical robot using the Metal arms web interface. The dashboard shows a target near a pen on the table, live gripper height and two wrist views.",
+      "zh": "Azatian 用 Skydive 操作 Metal arms 网页控制台。画面同时显示桌面上笔旁的目标点、夹爪实时高度和两路腕部视角。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The author does not specify the level of human assistance.",
+    "evidence": {
+      "demonstrated": "https://x.com/coksi_pella/status/2133070779948700012"
+    },
+    "thumbnail": "assets/thumbnails/azatian-browser.jpg",
+    "id": "azatian-browser",
+    "source": "videos/azatian-browser.yaml",
+    "source_platform": "X",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Azatian tests Skydive on a physical robot using the Metal arms web interface. The dashboard shows a target near a pen on the table, live gripper height and two wrist views.",
+    "zh": "Azatian 用 Skydive 操作 Metal arms 网页控制台。画面同时显示桌面上笔旁的目标点、夹爪实时高度和两路腕部视角。"
+  },
+  {
+    "kind": "video",
     "name": "A simulated Unitree G1 closes the top drawer in BiGym 2.0",
     "name_zh": "宇树 G1 在 BiGym 2.0 仿真中关上顶层抽屉",
     "author": "Nagi-ovo",
@@ -265,6 +303,42 @@
     "outcome": "unknown",
     "en": "The Skydive test shows a cola bottle beside a cardboard box on a round table. Two wrist cameras complement the wide view. The author reports two successful grasps in three attempts.",
     "zh": "作者用 Skydive 测试真机抓取圆桌上纸盒旁的可乐瓶。录像同时展示全景和两路腕部画面，作者报告三次尝试中成功两次。"
+  },
+  {
+    "kind": "video",
+    "name": "A simulated humanoid carries a red can in HUA Skydive",
+    "name_zh": "Skydive 操控仿真人形机器人搬运红罐",
+    "author": "Compiler",
+    "url": "https://www.xiaohongshu.com/explore/6b2221c000000000150272f5",
+    "frame": {
+      "at": "01:21"
+    },
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T13:40:54+08:00",
+    "description": {
+      "en": "Compiler shows a simulated humanoid holding a red can beside a table in HUA Skydive. The external view runs alongside the robot’s camera feeds. The author says the uncut recording starts at 01:41.",
+      "zh": "Compiler 在 HUA Skydive 中展示仿真人形机器人手持红罐靠近桌子的过程，外部视角与机器人相机画面同步显示。作者注明 01:41 起为原速未剪辑录像。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "humanoid"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2221c000000000150272f5"
+    },
+    "image": "assets/frames/compiler-can.jpg",
+    "id": "compiler-can",
+    "source": "videos/compiler-can.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Compiler shows a simulated humanoid holding a red can beside a table in HUA Skydive. The external view runs alongside the robot’s camera feeds. The author says the uncut recording starts at 01:41.",
+    "zh": "Compiler 在 HUA Skydive 中展示仿真人形机器人手持红罐靠近桌子的过程，外部视角与机器人相机画面同步显示。作者注明 01:41 起为原速未剪辑录像。"
   },
   {
     "kind": "video",
@@ -596,6 +670,48 @@
     "outcome": "unknown",
     "en": "The operator identifies the robot as a physical Galbot G1 despite the SIM label. Skydive was asked to put a glasses case on a baking tray, then an apple on a plate. The operator shared the best take and reported repeated missed grasps.",
     "zh": "界面标有 SIM，作者称实际使用银河通用 G1 真机。语音任务是先把眼镜盒放上烤盘，再把苹果放进盘子。作者只展示了表现最好的一段，并报告多次抓空。"
+  },
+  {
+    "kind": "project",
+    "name": "GraspDock · G1 grasping workbench",
+    "name_zh": "GraspDock 仿真 G1 抓取实验台",
+    "author": "jinjjm",
+    "url": "https://github.com/jinjjm/graspdock",
+    "added": "2026-12-16",
+    "image": "https://raw.githubusercontent.com/jinjjm/graspdock/main/docs/gripper.png",
+    "description": {
+      "en": "The author reports that Skydive used the browser controls to pick up an object with the simulated G1’s two-finger gripper. The five-finger hand is harder to control. The debug demos replay preset trajectories and do not measure Skydive performance.",
+      "zh": "作者报告，Skydive 操作网页控件，成功用仿真 G1 的双指夹爪抓起物体，五指灵巧手更难控制。调试模式回放预设轨迹，不计入 Skydive 的抓取表现。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "humanoid"
+    ],
+    "tasks": [
+      "grasping"
+    ],
+    "platforms": [
+      "mujoco",
+      "unitree-g1"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/jinjjm/graspdock#使用-skydive-抓取"
+    },
+    "links": {
+      "demo": "https://jinjjm.github.io/graspdock/gripper/"
+    },
+    "thumbnail": "assets/thumbnails/graspdock.jpg",
+    "id": "graspdock",
+    "source": "projects/graspdock/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "The author reports that Skydive used the browser controls to pick up an object with the simulated G1’s two-finger gripper. The five-finger hand is harder to control. The debug demos replay preset trajectories and do not measure Skydive performance.",
+    "zh": "作者报告，Skydive 操作网页控件，成功用仿真 G1 的双指夹爪抓起物体，五指灵巧手更难控制。调试模式回放预设轨迹，不计入 Skydive 的抓取表现。"
   },
   {
     "kind": "video",
@@ -1330,6 +1446,43 @@
     "category": "building",
     "en": "RoboSky gives a vision-language model camera views and keyboard controls for two simulated arms. The author cites Skydive as inspiration. The demos use other models.",
     "zh": "RoboSky 将仿真双臂的相机画面和夹爪状态显示在屏幕上，让视觉语言模型通过按键控制双臂。作者说明设计受 Skydive 启发，演示使用了其他模型。"
+  },
+  {
+    "kind": "video",
+    "name": "Driving a simulated RC car in RoomPilot",
+    "name_zh": "Skydive 驾驶仿真遥控车寻找红球和书架",
+    "author": "Hideyoshi Moriya",
+    "url": "https://x.com/hm0429/status/2132888993708818762",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2132888345407803392/img/spYO1MVEZDPcvpEm?format=jpg&name=medium",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T13:40:54+08:00",
+    "description": {
+      "en": "Moriya built a simulated RC car and asked Skydive to drive toward a red ball in a furnished room. The next instruction switches the goal to finding a bookshelf.",
+      "zh": "Moriya 在模拟器里搭建了遥控车，先让 Skydive 驾车靠近客厅里的红球，随后将目标改为寻找书架。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "wheeled"
+    ],
+    "tasks": [
+      "navigation"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://x.com/hm0429/status/2132888993708818762"
+    },
+    "thumbnail": "assets/thumbnails/roompilot-rc.jpg",
+    "id": "roompilot-rc",
+    "source": "videos/roompilot-rc.yaml",
+    "source_platform": "X",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Moriya built a simulated RC car and asked Skydive to drive toward a red ball in a furnished room. The next instruction switches the goal to finding a bookshelf.",
+    "zh": "Moriya 在模拟器里搭建了遥控车，先让 Skydive 驾车靠近客厅里的红球，随后将目标改为寻找书架。"
   },
   {
     "kind": "benchmark",
