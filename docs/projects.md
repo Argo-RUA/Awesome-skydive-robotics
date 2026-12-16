@@ -12,6 +12,8 @@ BiGym provides a Skydive prompt for closing a kitchen drawer with a simulated G1
 
 [Controls / 操作说明](https://github.com/swirl-uk/BiGym2#drive-a-humanoid-with-a-computer-use-agent) · [Preview / 原图](https://github.com/swirl-uk/BiGym2/blob/main/docs/images/teleop.webp)
 
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [A simulated Unitree G1 closes the top drawer in BiGym 2.0](https://www.xiaohongshu.com/explore/6b21f0e3000000000b0391dc) / Skydive 根据头部和双腕相机的三路画面，通过网页控件操纵 G1 推上顶层抽屉。作者称，仿真以 50 Hz 实时运行，一句指令后约 40 秒完成任务。片尾 BiGym 显示成功。
+
 ## skydive-gui
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive GUI](https://github.com/gulucaptain/skydive-GUI)

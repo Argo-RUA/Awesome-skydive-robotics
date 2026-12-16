@@ -1,0 +1,19 @@
+kind: video
+name: A simulated Unitree G1 closes the top drawer in BiGym 2.0
+name_zh: 宇树 G1 在 BiGym 2.0 仿真中关上顶层抽屉
+author: Nagi-ovo
+project: bigym-teleop
+url: https://www.xiaohongshu.com/explore/6b21f0e3000000000b0391dc
+added: '2026-12-16'
+indexed_at: '2026-12-16T10:34:09+08:00'
+description:
+  en: Skydive uses the head and wrist camera views to guide the G1 through browser controls. The author reports about 40 seconds from a single instruction in a real-time simulation running at 50 Hz. The video ends with BiGym marking the drawer task as successful.
+  zh: Skydive 根据头部和双腕相机的三路画面，通过网页控件操纵 G1 推上顶层抽屉。作者称，仿真以 50 Hz 实时运行，一句指令后约 40 秒完成任务。片尾 BiGym 显示成功。
+environment: [simulation]
+embodiment: [humanoid]
+tasks: [manipulation]
+platforms: [mujoco, browser]
+controls: [gui, mouse]
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b21f0e3000000000b0391dc

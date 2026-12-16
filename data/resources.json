@@ -44,6 +44,47 @@
     "zh": "作者录制了 Skydive 操作橙色仿真机械臂的取料过程。蓝色工件位于 A 取料点，界面将 B 标为放置点。"
   },
   {
+    "kind": "video",
+    "name": "A simulated Unitree G1 closes the top drawer in BiGym 2.0",
+    "name_zh": "宇树 G1 在 BiGym 2.0 仿真中关上顶层抽屉",
+    "author": "Nagi-ovo",
+    "project": "bigym-teleop",
+    "url": "https://www.xiaohongshu.com/explore/6b21f0e3000000000b0391dc",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T10:34:09+08:00",
+    "description": {
+      "en": "Skydive uses the head and wrist camera views to guide the G1 through browser controls. The author reports about 40 seconds from a single instruction in a real-time simulation running at 50 Hz. The video ends with BiGym marking the drawer task as successful.",
+      "zh": "Skydive 根据头部和双腕相机的三路画面，通过网页控件操纵 G1 推上顶层抽屉。作者称，仿真以 50 Hz 实时运行，一句指令后约 40 秒完成任务。片尾 BiGym 显示成功。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "humanoid"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "mujoco",
+      "browser"
+    ],
+    "controls": [
+      "gui",
+      "mouse"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b21f0e3000000000b0391dc"
+    },
+    "id": "bigym-g1-drawer",
+    "source": "videos/bigym-g1-drawer.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "Skydive uses the head and wrist camera views to guide the G1 through browser controls. The author reports about 40 seconds from a single instruction in a real-time simulation running at 50 Hz. The video ends with BiGym marking the drawer task as successful.",
+    "zh": "Skydive 根据头部和双腕相机的三路画面，通过网页控件操纵 G1 推上顶层抽屉。作者称，仿真以 50 Hz 实时运行，一句指令后约 40 秒完成任务。片尾 BiGym 显示成功。"
+  },
+  {
     "kind": "project",
     "name": "BiGym 2.0 Teleop",
     "name_zh": "BiGym 2.0 仿真 G1 网页控制台",
@@ -1013,6 +1054,33 @@
     "category": "building",
     "en": "RoboSky gives a vision-language model camera views and keyboard controls for two simulated arms. The author cites Skydive as inspiration. The demos use other models.",
     "zh": "RoboSky 将仿真双臂的相机画面和夹爪状态显示在屏幕上，让视觉语言模型通过按键控制双臂。作者说明设计受 Skydive 启发，演示使用了其他模型。"
+  },
+  {
+    "kind": "benchmark",
+    "name": "RUABench for time-sensitive robot manipulation",
+    "name_zh": "RUABench 机器人实时操作评测",
+    "author": "RLinf",
+    "url": "https://github.com/RLinf/RUABench",
+    "added": "2026-12-16",
+    "description": {
+      "en": "RLinf provides 65 manipulation tasks in Isaac Sim with four timing modes from offline to real time. Yu Chao introduces the benchmark for agents such as Skydive. The announcement reports no Skydive score.",
+      "zh": "RLinf 在 Isaac Sim 中提供 65 个操作任务，支持从离线到实时的四种计时模式。于超将其介绍为面向 Skydive 等实时智能体的评测平台，预告未公布 Skydive 得分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "evidence": {
+      "related": "https://www.xiaohongshu.com/explore/6b21f5e5000000000a03e41a"
+    },
+    "id": "ruabench",
+    "source": "resources/ruabench.yaml",
+    "source_platform": "GitHub",
+    "category": "research",
+    "en": "RLinf provides 65 manipulation tasks in Isaac Sim with four timing modes from offline to real time. Yu Chao introduces the benchmark for agents such as Skydive. The announcement reports no Skydive score.",
+    "zh": "RLinf 在 Isaac Sim 中提供 65 个操作任务，支持从离线到实时的四种计时模式。于超将其介绍为面向 Skydive 等实时智能体的评测平台，预告未公布 Skydive 得分。"
   },
   {
     "kind": "video",
@@ -3761,8 +3829,8 @@
     "url": "https://github.com/VisionChengzhuo/skydive-embodied-harness",
     "added": "2026-12-15",
     "description": {
-      "en": "Using GPT-6.2 Astra with RGB-D and SAM 3, the authors report 33/40 on LIBERO, 16/28 on LIBERO-Plus perturbations and 20/32 on LIBERO-Pro generalization tasks.",
-      "zh": "作者报告，使用 GPT-6.2 Astra、RGB-D 和 SAM 3，在 LIBERO 完成 33/40，在 LIBERO-Plus 扰动测试完成 16/28，在 LIBERO-Pro 泛化测试完成 20/32。"
+      "en": "With GPT-6.2 Astra, RGB-D and SAM 3, the authors report 33/40 on LIBERO, 19/28 on LIBERO-Plus and 22/32 on LIBERO-Pro. They also report 17/32 on RoboTwin 2.0, 3/16 on RoboCasa atomic16 and 9/32 on RoboDojo. Each suite uses its own evaluation protocol.",
+      "zh": "作者使用 GPT-6.2 Astra、RGB-D 和 SAM 3，报告 LIBERO 完成 33/40，LIBERO-Plus 完成 19/28，LIBERO-Pro 完成 22/32。另在 RoboTwin 2.0 完成 17/32，RoboCasa atomic16 完成 3/16，RoboDojo 完成 9/32。各套件的评测规则不同。"
     },
     "environment": [
       "simulation"
@@ -3772,17 +3840,22 @@
     ],
     "platforms": [
       "mujoco",
-      "libero"
+      "libero",
+      "robotwin",
+      "robodojo"
     ],
     "evidence": {
       "related": "https://github.com/VisionChengzhuo/skydive-embodied-harness#readme"
+    },
+    "links": {
+      "protocol": "https://github.com/VisionChengzhuo/skydive-embodied-harness/blob/4bd9571e7d201598d05c8bbef480e88f0eeeeae8/README.md#unified-1-codebase-x-6-benchmark-results"
     },
     "id": "skydive-rua",
     "source": "resources/skydive-rua.yaml",
     "source_platform": "GitHub",
     "category": "research",
-    "en": "Using GPT-6.2 Astra with RGB-D and SAM 3, the authors report 33/40 on LIBERO, 16/28 on LIBERO-Plus perturbations and 20/32 on LIBERO-Pro generalization tasks.",
-    "zh": "作者报告，使用 GPT-6.2 Astra、RGB-D 和 SAM 3，在 LIBERO 完成 33/40，在 LIBERO-Plus 扰动测试完成 16/28，在 LIBERO-Pro 泛化测试完成 20/32。"
+    "en": "With GPT-6.2 Astra, RGB-D and SAM 3, the authors report 33/40 on LIBERO, 19/28 on LIBERO-Plus and 22/32 on LIBERO-Pro. They also report 17/32 on RoboTwin 2.0, 3/16 on RoboCasa atomic16 and 9/32 on RoboDojo. Each suite uses its own evaluation protocol.",
+    "zh": "作者使用 GPT-6.2 Astra、RGB-D 和 SAM 3，报告 LIBERO 完成 33/40，LIBERO-Plus 完成 19/28，LIBERO-Pro 完成 22/32。另在 RoboTwin 2.0 完成 17/32，RoboCasa atomic16 完成 3/16，RoboDojo 完成 9/32。各套件的评测规则不同。"
   },
   {
     "kind": "guide",

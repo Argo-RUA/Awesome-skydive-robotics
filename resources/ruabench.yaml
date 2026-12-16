@@ -1,0 +1,13 @@
+kind: benchmark
+name: RUABench for time-sensitive robot manipulation
+name_zh: RUABench 机器人实时操作评测
+author: RLinf
+url: https://github.com/RLinf/RUABench
+added: '2026-12-16'
+description:
+  en: RLinf provides 65 manipulation tasks in Isaac Sim with four timing modes from offline to real time. Yu Chao introduces the benchmark for agents such as Skydive. The announcement reports no Skydive score.
+  zh: RLinf 在 Isaac Sim 中提供 65 个操作任务，支持从离线到实时的四种计时模式。于超将其介绍为面向 Skydive 等实时智能体的评测平台，预告未公布 Skydive 得分。
+environment: [simulation]
+tasks: [manipulation]
+evidence:
+  related: https://www.xiaohongshu.com/explore/6b21f5e5000000000a03e41a
