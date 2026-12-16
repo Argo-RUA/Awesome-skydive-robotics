@@ -74,6 +74,15 @@
     "id": "bigym-teleop",
     "source": "projects/bigym-teleop/project.yaml",
     "source_platform": "GitHub",
+    "heat": {
+      "metric": "stars",
+      "count": 95,
+      "published": "2026-10-09",
+      "checked": "2026-12-16",
+      "as_of": "2026-12-16",
+      "score": 0.1,
+      "rank": 38
+    },
     "category": "simulation",
     "en": "BiGym provides a Skydive prompt for closing a kitchen drawer with a simulated G1. The browser shows camera views and controls for walking, arms and grippers. A script drives the mouse in the 3× preview.",
     "zh": "BiGym 提供让 Skydive 操作仿真 G1 关上厨房抽屉的提示词。网页并排展示多路相机画面和行走、双臂、夹爪控件。原项目的三倍速预览由脚本控制鼠标。"
@@ -993,6 +1002,15 @@
     "id": "skydive-gui",
     "source": "projects/skydive-gui/project.yaml",
     "source_platform": "GitHub",
+    "heat": {
+      "metric": "stars",
+      "count": 1,
+      "published": "2026-12-15",
+      "checked": "2026-12-16",
+      "as_of": "2026-12-16",
+      "score": 29.9,
+      "rank": 30
+    },
     "category": "simulation",
     "en": "This extension of Skydive in Robotics adds fingertip contact maps and external tactile image streams alongside two camera views. The bowl transfer used pointer replay without the Skydive client.",
     "zh": "在 Skydive in Robotics 双相机画面旁加入双指接触热图，也可接入外部触觉图像流。取碗放盘测试使用鼠标操作回放，未调用 Skydive 客户端。"
@@ -1040,6 +1058,15 @@
     "id": "skydive-humanoid",
     "source": "projects/skydive-humanoid/project.yaml",
     "source_platform": "GitHub",
+    "heat": {
+      "metric": "stars",
+      "count": 2,
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "as_of": "2026-12-16",
+      "score": 46.0,
+      "rank": 21
+    },
     "category": "simulation",
     "en": "Skydive uses a browser console to guide a simulated Unitree G1 as it picks up a soda can and moves it to an open drawer or a blue plate. After five attempts, the team reports that G1 placed the can in the drawer in 37 seconds but could not close it in the next 118 seconds.",
     "zh": "Skydive 通过网页控制仿真宇树 G1，任务是抓起饮料罐，放进打开的抽屉或放到蓝色盘子上。团队报告，经过五次试错，G1 用 37 秒将罐子放入抽屉，随后 118 秒内未能关上抽屉。"
@@ -1090,6 +1117,15 @@
     "id": "skydive-robot-harness",
     "source": "projects/skydive-robot-harness/project.yaml",
     "source_platform": "GitHub",
+    "heat": {
+      "metric": "stars",
+      "count": 0,
+      "published": "2026-12-16",
+      "checked": "2026-12-16",
+      "as_of": "2026-12-16",
+      "score": 20.0,
+      "rank": 37
+    },
     "category": "simulation",
     "en": "Skydive reads three camera views and types one command at a time to control two X5 arms in Isaac Sim. Seven of ten fixed-layout retests passed. The repository includes prompts, controller versions, failure traces and a script to recompute the results.",
     "zh": "Skydive 观察头部和双腕画面，逐条输入指令控制 Isaac Sim 里的双 X5 机械臂。固定布局复测通过 7 项，共 10 项。仓库提供提示词、分版本控制器、失败记录和结果复算脚本。"
@@ -1134,6 +1170,15 @@
     "id": "skyrua",
     "source": "projects/skyrua/project.yaml",
     "source_platform": "GitHub",
+    "heat": {
+      "metric": "stars",
+      "count": 6,
+      "published": "2026-12-15",
+      "checked": "2026-12-16",
+      "as_of": "2026-12-16",
+      "score": 59.0,
+      "rank": 12
+    },
     "category": "simulation",
     "en": "A browser shows RoboDojo camera views and a Python editor for controlling two arms. The simulation pauses between commands while the operator inspects the scene.",
     "zh": "网页并排显示 RoboDojo 相机画面和 Python 编辑器，操作者可编写代码控制双臂。代码执行间隙仿真暂停，便于观察场景。"
@@ -1484,12 +1529,12 @@
     "source_platform": "GitHub",
     "heat": {
       "metric": "stars",
-      "count": 1,
+      "count": 3,
       "published": "2026-12-15",
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
-      "score": 31.9,
-      "rank": 24
+      "score": 48.8,
+      "rank": 19
     },
     "category": "simulation",
     "en": "A browser interface and prompts let Skydive control simulated Allegro hands with a keyboard. The preview shows a scripted peg lift, not a completed insertion by Skydive.",
@@ -1606,8 +1651,8 @@
       "published": "2026-12-15",
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
-      "score": 31.9,
-      "rank": 25
+      "score": 29.9,
+      "rank": 29
     },
     "category": "simulation",
     "en": "A browser interface for Skydive with camera views, keyboard controls and per-run logs for Panda, LIBERO and DexJoCo tasks. The author has not tested the official Skydive client yet.",
@@ -1659,7 +1704,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 58.2,
-      "rank": 13
+      "rank": 14
     },
     "category": "video",
     "outcome": "unknown",
@@ -1812,7 +1857,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 35.4,
-      "rank": 23
+      "rank": 27
     },
     "category": "video",
     "outcome": "unknown",
@@ -1868,7 +1913,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 45.3,
-      "rank": 19
+      "rank": 22
     },
     "category": "video",
     "outcome": "unknown",
@@ -1921,7 +1966,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 20.0,
-      "rank": 33
+      "rank": 36
     },
     "category": "video",
     "outcome": "unknown",
@@ -2100,7 +2145,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 24.5,
-      "rank": 30
+      "rank": 33
     },
     "category": "video",
     "en": "Skydive guides the left NERO gripper to insert a 20 mm peg into a 24 mm hole. At 00:39 the simulator reports success in 18 actions and 29.3 seconds.",
@@ -2575,7 +2620,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 42.4,
-      "rank": 20
+      "rank": 23
     },
     "category": "video",
     "en": "At 03:12 one PiPER gripper holds a red block above the table. The laptop shows the overhead view and separate controls for each arm. The author reports completing the task on the first attempt.",
@@ -2640,7 +2685,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 51.4,
-      "rank": 15
+      "rank": 17
     },
     "category": "video",
     "en": "At 00:48 the author compares two PiperX runs. The green block stays on the table without visual cues and lands on the red block with cues.",
@@ -2690,7 +2735,7 @@
       "published": "2026-12-15",
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
-      "score": 59.4
+      "score": 64.6
     },
     "category": "simulation",
     "en": "The MuJoCo benchmark now covers 48 instructions across 28 task templates. Skydive can control the arms through the Mac desktop. A separate evaluation runner supports up to 16 parallel browser workers.",
@@ -2831,7 +2876,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 39.4,
-      "rank": 22
+      "rank": 26
     },
     "category": "video",
     "en": "Skydive writes and runs Python commands to stack three bowls with two simulated arms. At 02:36 RoboDojo reports success with a score of 100 after 203 simulation steps.",
@@ -2944,7 +2989,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 28.9,
-      "rank": 29
+      "rank": 32
     },
     "category": "video",
     "outcome": "unknown",
@@ -2996,7 +3041,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 54.9,
-      "rank": 14
+      "rank": 15
     },
     "category": "video",
     "outcome": "unknown",
@@ -3120,7 +3165,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 24.5,
-      "rank": 31
+      "rank": 34
     },
     "category": "video",
     "outcome": "unknown",
@@ -3174,7 +3219,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 22.3,
-      "rank": 32
+      "rank": 35
     },
     "category": "video",
     "outcome": "unknown",
@@ -3218,7 +3263,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 58.5,
-      "rank": 12
+      "rank": 13
     },
     "category": "video",
     "en": "Runtime reports that the arm took 106 seconds to draw the trunk. The post compares strokes from several controllers.",
@@ -3350,12 +3395,12 @@
     "source_platform": "GitHub",
     "heat": {
       "metric": "stars",
-      "count": 4,
+      "count": 5,
       "published": "2026-12-15",
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
-      "score": 50.2,
-      "rank": 17
+      "score": 54.1,
+      "rank": 16
     },
     "category": "simulation",
     "en": "Try five MuJoCo tasks in a browser. Compare the main and wrist camera views as you guide a Panda arm with drag handles or buttons.",
@@ -3407,8 +3452,8 @@
       "published": "2026-12-15",
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
-      "score": 31.9,
-      "rank": 26
+      "score": 29.9,
+      "rank": 31
     },
     "category": "simulation",
     "en": "Use the same MuJoCo control panel as Skydive to steer a Panda arm, sort cubes or pull open a microwave door.",
@@ -3507,12 +3552,12 @@
     "source_platform": "GitHub",
     "heat": {
       "metric": "stars",
-      "count": 1,
+      "count": 2,
       "published": "2026-12-15",
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
-      "score": 31.9,
-      "rank": 27
+      "score": 41.6,
+      "rank": 24
     },
     "category": "simulation",
     "en": "Skydive uses clicks or sustained presses to move two simulated ARX X5 arms in RoboDojo. The console shows a head camera and two wrist views. The recorded attempt did not complete the pickup.",
@@ -3565,7 +3610,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 48.4,
-      "rank": 18
+      "rank": 20
     },
     "category": "video",
     "en": "Skydive guides the SO-101 arm to place the orange block on green and the blue block on yellow. The simulator shows completion at 00:26. The author reports 18 actions in 25.5 seconds.",
@@ -3756,7 +3801,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 40.0,
-      "rank": 21
+      "rank": 25
     },
     "category": "video",
     "en": "According to the author, Skydive steers a simulated G1 by keyboard using video alone, with no access to proprioception or privileged simulator data. A locomotion policy handles walking and inverse kinematics controls the hands. The author reports moving a bottle into the green zone after several attempts.",
@@ -3798,7 +3843,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 50.7,
-      "rank": 16
+      "rank": 18
     },
     "category": "video",
     "outcome": "unknown",
