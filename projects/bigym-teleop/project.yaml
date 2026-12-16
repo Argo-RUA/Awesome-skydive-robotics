@@ -1,0 +1,19 @@
+kind: project
+name: BiGym 2.0 Teleop
+name_zh: BiGym 2.0 仿真 G1 网页控制台
+author: swirl-uk
+url: https://github.com/swirl-uk/BiGym2
+added: 2026-12-16
+description:
+  en: BiGym provides a Skydive prompt for closing a kitchen drawer with a simulated G1. The browser shows camera views and controls for walking, arms and grippers. A script drives the mouse in the 3× preview.
+  zh: BiGym 提供让 Skydive 操作仿真 G1 关上厨房抽屉的提示词。网页并排展示多路相机画面和行走、双臂、夹爪控件。原项目的三倍速预览由脚本控制鼠标。
+image: https://raw.githubusercontent.com/swirl-uk/BiGym2/main/docs/images/teleop.webp
+environment: [simulation]
+embodiment: [humanoid]
+tasks: [locomotion, manipulation]
+platforms: [mujoco, browser]
+controls: [mouse, gui]
+evidence:
+  instructions: https://github.com/swirl-uk/BiGym2#drive-a-humanoid-with-a-computer-use-agent
+links:
+  preview: https://github.com/swirl-uk/BiGym2/blob/main/docs/images/teleop.webp

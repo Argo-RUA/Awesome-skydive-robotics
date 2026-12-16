@@ -2,6 +2,16 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## bigym-teleop
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [BiGym 2.0 Teleop](https://github.com/swirl-uk/BiGym2)
+
+BiGym provides a Skydive prompt for closing a kitchen drawer with a simulated G1. The browser shows camera views and controls for walking, arms and grippers. A script drives the mouse in the 3× preview. / BiGym 提供让 Skydive 操作仿真 G1 关上厨房抽屉的提示词。网页并排展示多路相机画面和行走、双臂、夹爪控件。原项目的三倍速预览由脚本控制鼠标。
+
+[![BiGym 2.0 Teleop](../assets/thumbnails/bigym-teleop.jpg)](https://github.com/swirl-uk/BiGym2)
+
+[Controls / 操作说明](https://github.com/swirl-uk/BiGym2#drive-a-humanoid-with-a-computer-use-agent) · [Preview / 原图](https://github.com/swirl-uk/BiGym2/blob/main/docs/images/teleop.webp)
+
 ## skydive-gui
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive GUI](https://github.com/gulucaptain/skydive-GUI)

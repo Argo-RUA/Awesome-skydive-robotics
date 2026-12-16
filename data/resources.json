@@ -35,6 +35,50 @@
     "zh": "作者录制了 Skydive 操作橙色仿真机械臂的取料过程。蓝色工件位于 A 取料点，界面将 B 标为放置点。"
   },
   {
+    "kind": "project",
+    "name": "BiGym 2.0 Teleop",
+    "name_zh": "BiGym 2.0 仿真 G1 网页控制台",
+    "author": "swirl-uk",
+    "url": "https://github.com/swirl-uk/BiGym2",
+    "added": "2026-12-16",
+    "description": {
+      "en": "BiGym provides a Skydive prompt for closing a kitchen drawer with a simulated G1. The browser shows camera views and controls for walking, arms and grippers. A script drives the mouse in the 3× preview.",
+      "zh": "BiGym 提供让 Skydive 操作仿真 G1 关上厨房抽屉的提示词。网页并排展示多路相机画面和行走、双臂、夹爪控件。原项目的三倍速预览由脚本控制鼠标。"
+    },
+    "image": "https://raw.githubusercontent.com/swirl-uk/BiGym2/main/docs/images/teleop.webp",
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "humanoid"
+    ],
+    "tasks": [
+      "locomotion",
+      "manipulation"
+    ],
+    "platforms": [
+      "mujoco",
+      "browser"
+    ],
+    "controls": [
+      "mouse",
+      "gui"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/swirl-uk/BiGym2#drive-a-humanoid-with-a-computer-use-agent"
+    },
+    "links": {
+      "preview": "https://github.com/swirl-uk/BiGym2/blob/main/docs/images/teleop.webp"
+    },
+    "thumbnail": "assets/thumbnails/bigym-teleop.jpg",
+    "id": "bigym-teleop",
+    "source": "projects/bigym-teleop/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "BiGym provides a Skydive prompt for closing a kitchen drawer with a simulated G1. The browser shows camera views and controls for walking, arms and grippers. A script drives the mouse in the 3× preview.",
+    "zh": "BiGym 提供让 Skydive 操作仿真 G1 关上厨房抽屉的提示词。网页并排展示多路相机画面和行走、双臂、夹爪控件。原项目的三倍速预览由脚本控制鼠标。"
+  },
+  {
     "kind": "video",
     "name": "Grasping a cola bottle on a round table",
     "name_zh": "真机在圆桌上尝试抓取可乐瓶",
