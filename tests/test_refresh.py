@@ -87,12 +87,13 @@ class RefreshTests(unittest.TestCase):
             self.assertIn(cadence, header)
             self.assertIn("<b>最近更新</b>" if lang == "zh" else "<b>Latest update</b>", header)
 
-    def test_completed_check_moves_clock_without_changing_post(self):
+    def test_legacy_check_cannot_move_clock_or_change_layout(self):
         checked = dict(self.old, last_check=self.time.isoformat())
         views = outputs([self.x], checked)
+        self.assertEqual(views, outputs([self.x], self.old))
         for path, lang in [("README.md", "en"), ("README.zh-CN.md", "zh")]:
             header = views[path].split("</div>", 1)[0]
-            self.assertIn(f'/{lang}/{int(self.time.timestamp())}/elapsed.svg', header)
+            self.assertIn(freshness([self.x], lang), header)
             self.assertIn(f'href="{self.url}"', header)
         self.assertEqual(checked["observations"], self.old["observations"])
 

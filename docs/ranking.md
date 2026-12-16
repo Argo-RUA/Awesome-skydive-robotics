@@ -52,15 +52,15 @@ For a newly accepted X or rednote recording or trial, set `indexed_at` once, for
 
 新收录的 X 或 rednote 演示与实验在 YAML 里填写一次 `indexed_at`，采用首次收录的北京时间，与 `added` 同日。空巡检、修订、单独新增 GitHub 项目及热度刷新均不改动新帖时间。
 
-The clock links to the latest post and measures time since the last completed check. After a discovery pass, run `python -m scripts.refresh checked --write` even if no new posts were found. Applying verified counts also updates `last_check` in `data/heat.json`. Regenerate both pages after either operation.
+The clock uses the linked post’s first inclusion time (`indexed_at`). Store each platform’s last successful discovery outside Git. Only verified engagement updates change `data/heat.json` and its `updated_at`.
 
-计时牌仍链接到最近收录的原帖，显示距上次完成检查的时间。每次搜帖结束后运行 `python -m scripts.refresh checked --write`，没有新帖也执行。写入已核实的热度数据时也会更新 `data/heat.json` 中的 `last_check`。两种操作结束后都要重新生成双语首页。
+计时牌取所链接原帖的首次收录时间。各平台独立记录成功巡检时间，存放在仓库外。只有核实热度时才更新热度快照和其中的 `updated_at`。
 
 ## Refresh · 维护
 
-Refresh public engagement once a day at 10:00 Beijing time. The discovery and engagement jobs run on the maintainer's device. GitHub Actions validates the resulting catalog. Keep browser sessions and any temporary readings outside the repository.
+Refresh public engagement once a day at 10:00 Beijing time. Cloud jobs collect public leads. The maintainer’s device checks signed-in sources and coordinates publication. GitHub Actions validates the resulting catalog. Keep browser sessions and any temporary readings outside the repository.
 
-每天北京时间 10 点集中核对一次互动量。两个定时任务在维护者设备运行，GitHub Actions 负责校验目录。临时数据和登录信息不入库。
+每天北京时间 10 点集中核对一次互动量。云端收集公开线索，维护者设备核对登录来源并统一发布，GitHub Actions 负责校验目录。临时数据和登录信息不入库。
 
 1. Run `python -m scripts.refresh plan` to list eligible IDs and canonical URLs. 生成分平台核对清单。
 2. Pipe the plan to `python -m scripts.refresh github` for public GitHub stars. 对 GitHub 仓库读取公开 Star，核对仓库名称。
