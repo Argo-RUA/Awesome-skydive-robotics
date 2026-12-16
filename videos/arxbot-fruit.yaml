@@ -1,0 +1,19 @@
+kind: video
+name: ARXbot dual-arm fruit manipulation
+name_zh: ARXbot 双臂仿真操控水果
+author: ARX
+url: https://x.com/ARXrobotics/status/2132931639974273124
+added: 2026-12-16
+indexed_at: "2026-12-16T11:54:59+08:00"
+frame: {at: "00:27"}
+description:
+  en: ARX introduces its Skydive-compatible simulator. The second half shows a gripper approaching an orange beside a plate, with four camera views and separate controls for each arm.
+  zh: ARX 展示支持 Skydive 的双臂仿真平台。后半段切换到四路相机和左右臂独立控件，夹爪向白盘旁的橙子靠近。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation, grasping]
+evidence:
+  demonstrated: https://x.com/ARXrobotics/status/2132931639974273124
+controls: [gui]
+links:
+  demo: https://arxbot.arx.website/

@@ -2,6 +2,7 @@ import json
 import unittest
 from copy import deepcopy
 
+from check import check_homepage_layout
 from scripts.catalog import ROOT, load
 from scripts.generate import outputs
 from scripts.ranking import rank, score, source
@@ -113,9 +114,41 @@ class RankingTests(unittest.TestCase):
         items[0]["image"] = "assets/frames/fixture-00.jpg"
         text = outputs(items, snapshot)["README.md"]
         self.assertEqual(text.count('width="100%"'), 1)
-        self.assertIn('<td colspan="2"><b>#01', text)
+        self.assertIn('<td width="50%" valign="top"><b>#01', text)
         self.assertIn('href="https://x.com/author/status/101"', text)
         self.assertLess(text.index("#01"), text.index("#02"))
+
+    def test_top_ten_layout_is_independent_of_preview_coverage(self):
+        items, snapshot = fixture()
+        for missing in (set(), {11}, {2, 4, 6, 9, 11}, set(range(12))):
+            for i, item in enumerate(items):
+                item.pop("image", None)
+                if i not in missing:
+                    item["image"] = f'assets/frames/{item["id"]}.jpg'
+            views = outputs(items, snapshot)
+            check_homepage_layout(views)
+            for page in ("README.md", "README.zh-CN.md"):
+                with self.subTest(page=page, missing=missing):
+                    board = views[page].split("<table>", 1)[1].split("</table>", 1)[0]
+                    rows = board.strip().split("<tr>")[1:]
+                    self.assertEqual(len(rows), 5)
+                    for i, row in enumerate(rows):
+                        cells = row.split('<td width="50%" valign="top">')[1:]
+                        self.assertEqual(len(cells), 2)
+                        for j, cell in enumerate(cells):
+                            rank = 2 * i + j + 1
+                            idx = len(items) - rank
+                            self.assertIn(f"#{rank:02}", cell)
+                            self.assertIn(items[idx]["url"], cell)
+                            self.assertEqual(cell.count('width="100%"'), int(idx not in missing))
+
+    def test_publish_check_rejects_a_single_column_regression(self):
+        views = outputs(*fixture())
+        for page in ("README.md", "README.zh-CN.md"):
+            broken = dict(views)
+            broken[page] = views[page].replace('width="50%"', 'colspan="2"', 1)
+            with self.assertRaisesRegex(ValueError, "two equal-width cards"):
+                check_homepage_layout(broken)
 
     def test_equal_signals_are_stable_and_share_one_rank_per_project(self):
         items, snapshot = fixture(3)

@@ -1,0 +1,19 @@
+kind: video
+name: Two simulated arms play Country Roads
+name_zh: 双臂十指在仿真钢琴上弹奏《乡村路带我回家》
+author: xiao hu
+url: https://x.com/huxiao93612565/status/2132895861688488004
+added: 2026-12-16
+indexed_at: "2026-12-16T11:47:13+08:00"
+frame: {at: "00:14"}
+description:
+  en: Skydive guides two simulated arms at an 88-key piano. The author reports that each note sounds when a fingertip physically depresses a key in MuJoCo.
+  zh: Skydive 操控两只仿真机械臂的十根手指弹奏钢琴。作者说明，只有指尖在 MuJoCo 中实际按下琴键，才会触发对应的音符。
+environment: [simulation]
+embodiment: [dual-arm, dexterous-hand]
+tasks: [manipulation]
+evidence:
+  demonstrated: https://x.com/huxiao93612565/status/2132895861688488004
+platforms: [mujoco, browser]
+links:
+  code: https://github.com/Hu-xiao-max/robot_skydive

@@ -196,21 +196,10 @@ def card(item, lang):
 
 
 def leaderboard(top, lang):
-    """Keep rank order without leaving an empty half-card beside a recording."""
+    """Keep the same two-column gallery even when a new entry lacks a still."""
     if not top:
         return ""
-    if all(x.get("image") for x in top):
-        # Baseline alignment leaves a little space above the title without a blank line.
-        return grid([thumb(x, lang, align="bottom") + card(x, lang) for x in top])
-    rows = ["<table>"]
-    for x in top:
-        img = thumb(x, lang).removesuffix("<br>")
-        if img:
-            cells = f'<td width="38%">{img}</td><td valign="middle">'
-        else:
-            cells = '<td colspan="2">'
-        rows.append(f'<tr>{cells}{card(x, lang)}</td></tr>')
-    return "\n".join([*rows, "</table>"])
+    return grid([thumb(x, lang, align="bottom") + card(x, lang) for x in top])
 
 
 def compact_row(item, lang, projects, position=None):

@@ -19,3 +19,7 @@ embodiment:
 - dual-arm
 controls:
 - gui
+links:
+  video: https://x.com/aoligeganle/status/2132859986309181665
+  preview: https://x.com/aoligeganle/status/2132859986309181665
+frame: {at: "00:02", source: preview}

@@ -19,3 +19,4 @@ controls:
 - keyboard
 - mouse
 outcome: partial
+frame: {at: "00:04"}

@@ -15,3 +15,7 @@ controls: [gui]
 evidence:
   demonstrated: https://www.xiaohongshu.com/explore/6b216f060000000015025f78
 supervision: The author does not specify the level of human supervision.
+links:
+  video: https://x.com/HaoZhe1451/status/2132894316800647406
+  preview: https://x.com/HaoZhe1451/status/2132894316800647406
+frame: {at: "00:01", source: preview}

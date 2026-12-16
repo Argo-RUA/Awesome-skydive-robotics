@@ -17,3 +17,7 @@ controls: [gui, mouse]
 outcome: success
 evidence:
   demonstrated: https://www.xiaohongshu.com/explore/6b21f0e3000000000b0391dc
+links:
+  video: https://x.com/Nag1ovo/status/2133007888306049083
+  preview: https://x.com/Nag1ovo/status/2133007888306049083
+frame: {at: "00:01", source: preview}

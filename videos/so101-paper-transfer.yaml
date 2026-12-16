@@ -17,3 +17,7 @@ outcome: success
 evidence:
   demonstrated: https://www.xiaohongshu.com/explore/6b21d458000000000902d992
 supervision: The interface shows a stop button. The author does not specify the level of human supervision.
+links:
+  video: https://x.com/xiang_rou67389/status/2132892583198347608
+  preview: https://x.com/xiang_rou67389/status/2132892583198347608
+frame: {at: "00:28", source: preview}

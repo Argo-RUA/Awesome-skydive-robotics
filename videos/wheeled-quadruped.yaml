@@ -1,0 +1,17 @@
+kind: video
+name: Teleoperate a wheeled quadruped outdoors
+name_zh: 户外遥操轮式四足机器人
+author: Taylor Hou
+url: https://x.com/taylorhou/status/2132929720824041853
+added: 2026-12-16
+indexed_at: "2026-12-16T11:47:13+08:00"
+frame: {at: "00:06"}
+description:
+  en: Taylor Hou reports using Skydive to teleoperate a wheeled quadruped. The onboard camera shows the driveway and a garage door as the robot turns.
+  zh: Taylor Hou 用 Skydive 遥操轮式四足机器人。机载相机记录了机器人在户外转向时，车道和车库门在视野中的变化。
+environment: [hardware]
+embodiment: [quadruped]
+tasks: [locomotion]
+evidence:
+  demonstrated: https://x.com/taylorhou/status/2132929720824041853
+supervision: The author does not specify the level of human supervision.

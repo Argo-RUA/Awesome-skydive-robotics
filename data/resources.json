@@ -45,6 +45,49 @@
   },
   {
     "kind": "video",
+    "name": "ARXbot dual-arm fruit manipulation",
+    "name_zh": "ARXbot 双臂仿真操控水果",
+    "author": "ARX",
+    "url": "https://x.com/ARXrobotics/status/2132931639974273124",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T11:54:59+08:00",
+    "frame": {
+      "at": "00:27"
+    },
+    "description": {
+      "en": "ARX introduces its Skydive-compatible simulator. The second half shows a gripper approaching an orange beside a plate, with four camera views and separate controls for each arm.",
+      "zh": "ARX 展示支持 Skydive 的双臂仿真平台。后半段切换到四路相机和左右臂独立控件，夹爪向白盘旁的橙子靠近。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "grasping"
+    ],
+    "evidence": {
+      "demonstrated": "https://x.com/ARXrobotics/status/2132931639974273124"
+    },
+    "controls": [
+      "gui"
+    ],
+    "links": {
+      "demo": "https://arxbot.arx.website/"
+    },
+    "image": "assets/frames/arxbot-fruit.jpg",
+    "id": "arxbot-fruit",
+    "source": "videos/arxbot-fruit.yaml",
+    "source_platform": "X",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "ARX introduces its Skydive-compatible simulator. The second half shows a gripper approaching an orange beside a plate, with four camera views and separate controls for each arm.",
+    "zh": "ARX 展示支持 Skydive 的双臂仿真平台。后半段切换到四路相机和左右臂独立控件，夹爪向白盘旁的橙子靠近。"
+  },
+  {
+    "kind": "video",
     "name": "A simulated Unitree G1 closes the top drawer in BiGym 2.0",
     "name_zh": "宇树 G1 在 BiGym 2.0 仿真中关上顶层抽屉",
     "author": "Nagi-ovo",
@@ -77,6 +120,15 @@
     "evidence": {
       "demonstrated": "https://www.xiaohongshu.com/explore/6b21f0e3000000000b0391dc"
     },
+    "links": {
+      "video": "https://x.com/Nag1ovo/status/2133007888306049083",
+      "preview": "https://x.com/Nag1ovo/status/2133007888306049083"
+    },
+    "frame": {
+      "at": "00:01",
+      "source": "preview"
+    },
+    "image": "assets/frames/bigym-g1-drawer.jpg",
     "id": "bigym-g1-drawer",
     "source": "videos/bigym-g1-drawer.yaml",
     "source_platform": "小红书",
@@ -387,6 +439,10 @@
     "embodiment": [
       "dual-arm"
     ],
+    "frame": {
+      "at": "00:13"
+    },
+    "image": "assets/frames/dual-arm-four-cubes.jpg",
     "id": "dual-arm-four-cubes",
     "source": "videos/dual-arm-four-cubes.yaml",
     "source_platform": "小红书",
@@ -428,6 +484,13 @@
     "embodiment": [
       "dual-arm"
     ],
+    "links": {
+      "video": "https://x.com/BxYunz/status/2132876895712927778"
+    },
+    "frame": {
+      "at": "00:01"
+    },
+    "image": "assets/frames/dual-arm-tray-switch.jpg",
     "id": "dual-arm-tray-switch",
     "source": "videos/dual-arm-tray-switch.yaml",
     "source_platform": "小红书",
@@ -644,6 +707,10 @@
       "demonstrated": "https://www.xiaohongshu.com/explore/6b2110eb0000000010034c1a"
     },
     "supervision": "The author does not specify the level of human supervision.",
+    "frame": {
+      "at": "00:04"
+    },
+    "image": "assets/frames/hardware-box-retry.jpg",
     "id": "hardware-box-retry",
     "source": "videos/hardware-box-retry.yaml",
     "source_platform": "小红书",
@@ -689,6 +756,15 @@
       "demonstrated": "https://www.xiaohongshu.com/explore/6b216f060000000015025f78"
     },
     "supervision": "The author does not specify the level of human supervision.",
+    "links": {
+      "video": "https://x.com/HaoZhe1451/status/2132894316800647406",
+      "preview": "https://x.com/HaoZhe1451/status/2132894316800647406"
+    },
+    "frame": {
+      "at": "00:01",
+      "source": "preview"
+    },
+    "image": "assets/frames/hzjack-right-hand.jpg",
     "id": "hzjack-right-hand",
     "source": "videos/hzjack-right-hand.yaml",
     "source_platform": "小红书",
@@ -825,6 +901,10 @@
       "mobile-robot"
     ],
     "supervision": "The post does not specify human supervision. This entry documents the recording only.",
+    "frame": {
+      "at": "01:05"
+    },
+    "image": "assets/frames/mobile-bottle-pass.jpg",
     "id": "mobile-bottle-pass",
     "source": "videos/mobile-bottle-pass.yaml",
     "source_platform": "小红书",
@@ -871,6 +951,10 @@
     "links": {
       "demo": "https://www.xiaohongshu.com/explore/6b2151a7000000000401803e"
     },
+    "frame": {
+      "at": "00:33"
+    },
+    "image": "assets/frames/mobile-dual-arm.jpg",
     "id": "mobile-dual-arm",
     "source": "videos/mobile-dual-arm.yaml",
     "source_platform": "小红书",
@@ -960,6 +1044,15 @@
     ],
     "outcome": "success",
     "supervision": "Not specified in the public post. Shared as an observation only.",
+    "links": {
+      "demo": "https://www.xiaohongshu.com/explore/6b2181a30000000029012d46",
+      "preview": "https://www.xiaohongshu.com/explore/6b2181a30000000029012d46"
+    },
+    "frame": {
+      "at": "00:08",
+      "source": "preview"
+    },
+    "image": "assets/frames/openarmx-stack.jpg",
     "id": "openarmx-stack",
     "source": "videos/openarmx-stack.yaml",
     "source_platform": "小红书",
@@ -975,6 +1068,50 @@
     "category": "video",
     "en": "ORIBOT reports that Skydive used multiple camera views, a 3D model and a Cartesian control panel to pick up and stack physical blocks on OpenArmX.",
     "zh": "ORIBOT 团队报告，Skydive 结合多路相机画面和三维模型，通过笛卡尔控制界面操控 OpenArmX 双臂真机，完成方块抓取和堆叠。"
+  },
+  {
+    "kind": "video",
+    "name": "Two simulated arms play Country Roads",
+    "name_zh": "双臂十指在仿真钢琴上弹奏《乡村路带我回家》",
+    "author": "xiao hu",
+    "url": "https://x.com/huxiao93612565/status/2132895861688488004",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T11:47:13+08:00",
+    "frame": {
+      "at": "00:14"
+    },
+    "description": {
+      "en": "Skydive guides two simulated arms at an 88-key piano. The author reports that each note sounds when a fingertip physically depresses a key in MuJoCo.",
+      "zh": "Skydive 操控两只仿真机械臂的十根手指弹奏钢琴。作者说明，只有指尖在 MuJoCo 中实际按下琴键，才会触发对应的音符。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm",
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "evidence": {
+      "demonstrated": "https://x.com/huxiao93612565/status/2132895861688488004"
+    },
+    "platforms": [
+      "mujoco",
+      "browser"
+    ],
+    "links": {
+      "code": "https://github.com/Hu-xiao-max/robot_skydive"
+    },
+    "image": "assets/frames/piano-country-roads.jpg",
+    "id": "piano-country-roads",
+    "source": "videos/piano-country-roads.yaml",
+    "source_platform": "X",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Skydive guides two simulated arms at an 88-key piano. The author reports that each note sounds when a fingertip physically depresses a key in MuJoCo.",
+    "zh": "Skydive 操控两只仿真机械臂的十根手指弹奏钢琴。作者说明，只有指尖在 MuJoCo 中实际按下琴键，才会触发对应的音符。"
   },
   {
     "kind": "video",
@@ -1003,6 +1140,15 @@
       "demonstrated": "https://www.xiaohongshu.com/explore/6b21fa1d000000001203b171"
     },
     "supervision": "The author does not specify the level of human supervision during the recorded runs.",
+    "links": {
+      "video": "https://x.com/zhoudaquan21/status/2133024259069083917",
+      "preview": "https://x.com/zhoudaquan21/status/2133024259069083917"
+    },
+    "frame": {
+      "at": "00:00",
+      "source": "preview"
+    },
+    "image": "assets/frames/pyrua-pen-holder.jpg",
     "id": "pyrua-pen-holder",
     "source": "videos/pyrua-pen-holder.yaml",
     "source_platform": "小红书",
@@ -1159,6 +1305,10 @@
       "mouse"
     ],
     "outcome": "partial",
+    "frame": {
+      "at": "00:04"
+    },
+    "image": "assets/frames/ruabench-timing.jpg",
     "id": "ruabench-timing",
     "source": "videos/ruabench-timing.yaml",
     "source_platform": "小红书",
@@ -1635,6 +1785,15 @@
       "demonstrated": "https://www.xiaohongshu.com/explore/6b21d458000000000902d992"
     },
     "supervision": "The interface shows a stop button. The author does not specify the level of human supervision.",
+    "links": {
+      "video": "https://x.com/xiang_rou67389/status/2132892583198347608",
+      "preview": "https://x.com/xiang_rou67389/status/2132892583198347608"
+    },
+    "frame": {
+      "at": "00:28",
+      "source": "preview"
+    },
+    "image": "assets/frames/so101-paper-transfer.jpg",
     "id": "so101-paper-transfer",
     "source": "videos/so101-paper-transfer.yaml",
     "source_platform": "小红书",
@@ -1673,6 +1832,10 @@
     "controls": [
       "gui"
     ],
+    "frame": {
+      "at": "00:04"
+    },
+    "image": "assets/frames/sphinx-cups-apple.jpg",
     "id": "sphinx-cups-apple",
     "source": "videos/sphinx-cups-apple.yaml",
     "source_platform": "小红书",
@@ -1764,6 +1927,15 @@
     "controls": [
       "gui"
     ],
+    "links": {
+      "video": "https://x.com/aoligeganle/status/2132859986309181665",
+      "preview": "https://x.com/aoligeganle/status/2132859986309181665"
+    },
+    "frame": {
+      "at": "00:02",
+      "source": "preview"
+    },
+    "image": "assets/frames/urai-two-point.jpg",
     "id": "urai-two-point",
     "source": "videos/urai-two-point.yaml",
     "source_platform": "小红书",
@@ -1823,6 +1995,43 @@
     "outcome": "unknown",
     "en": "A simulated arm mounted on a wheeled quadruped holds a red peg over a ring. Top and side views show the alignment attempt. The post does not establish insertion depth.",
     "zh": "仿真轮足机器人背部的机械臂将红色销钉移到圆环上方。俯视与侧视画面显示对准过程，原帖未说明插入深度。"
+  },
+  {
+    "kind": "video",
+    "name": "Teleoperate a wheeled quadruped outdoors",
+    "name_zh": "户外遥操轮式四足机器人",
+    "author": "Taylor Hou",
+    "url": "https://x.com/taylorhou/status/2132929720824041853",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T11:47:13+08:00",
+    "frame": {
+      "at": "00:06"
+    },
+    "description": {
+      "en": "Taylor Hou reports using Skydive to teleoperate a wheeled quadruped. The onboard camera shows the driveway and a garage door as the robot turns.",
+      "zh": "Taylor Hou 用 Skydive 遥操轮式四足机器人。机载相机记录了机器人在户外转向时，车道和车库门在视野中的变化。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "quadruped"
+    ],
+    "tasks": [
+      "locomotion"
+    ],
+    "evidence": {
+      "demonstrated": "https://x.com/taylorhou/status/2132929720824041853"
+    },
+    "supervision": "The author does not specify the level of human supervision.",
+    "image": "assets/frames/wheeled-quadruped.jpg",
+    "id": "wheeled-quadruped",
+    "source": "videos/wheeled-quadruped.yaml",
+    "source_platform": "X",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Taylor Hou reports using Skydive to teleoperate a wheeled quadruped. The onboard camera shows the driveway and a garage door as the robot turns.",
+    "zh": "Taylor Hou 用 Skydive 遥操轮式四足机器人。机载相机记录了机器人在户外转向时，车道和车库门在视野中的变化。"
   },
   {
     "kind": "guide",

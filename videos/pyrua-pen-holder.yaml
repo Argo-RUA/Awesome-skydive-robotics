@@ -15,3 +15,7 @@ outcome: success
 evidence:
   demonstrated: https://www.xiaohongshu.com/explore/6b21fa1d000000001203b171
 supervision: The author does not specify the level of human supervision during the recorded runs.
+links:
+  video: https://x.com/zhoudaquan21/status/2133024259069083917
+  preview: https://x.com/zhoudaquan21/status/2133024259069083917
+frame: {at: "00:00", source: preview}

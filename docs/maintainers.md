@@ -10,6 +10,12 @@
 - Link new evidence to the project or add a trial. Use one unique ID and primary URL per item. Do not average incomparable tasks or treat a single run as a success rate. / 新证据可更新原项目或增加实验记录。保持 ID 和主链接唯一，不能由单次尝试推算成功率。
 - Check the proposed diff and the **Catalog → validate → catalog** artifact. In particular review modifications to `.github/`, schemas, scripts, dependencies or templates separately from resource submissions. / 审查变更和预览产物，将自动化、依赖、模板和规则改动与普通投稿分开审查。
 
+## Homepage layout · 首页布局
+
+Refreshes may change entries, scores and ordering. Keep both homepages in the same format. The Top 10 always uses five rows of two equal-width cards, in rank order. If a preview is missing, keep the linked title in its card and flag the missing original for follow-up. Never switch the whole board to a list or promote a lower rank to fill a gap. Keep compact previews on the right and references text-only. Review layout changes separately from catalog updates.
+
+日常更新只改变内容、分数和排序。中英文首页的前十按排名排成五行，每行两张等宽卡片。缺图时保留原位标题和原链，记录待补的原片。禁止整榜切换为列表或用低排名条目替位。缩略列表图片靠右，论文、评测、指南和工具保持纯文字。版式变更须单独审查。
+
 ## Publish
 
 The task and capability tables reuse the original 16∶9 previews. On screens up to 767 CSS pixels wide, a transparent source keeps the tables text-only. Check that the title still opens the same source and that the Top 10 and compact list keep their images. / 任务索引和能力表复用原演示的 16∶9 预览。屏幕宽度不超过 767 CSS 像素时，这两个表格用透明占位图切换为纯文字。请确认标题仍能打开对应原帖，热榜和缩略列表保持有图。
