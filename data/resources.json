@@ -1157,6 +1157,48 @@
     "zh": "机械臂从桌上夹起蓝笔，竖直放入笔筒后回到初始位置。DQZ 报告，在这次使用同一套 PyRUA 机器人操作接口的对照演示中，Skydive 用时约 28 秒，PyRUA-Coder 1.0 用时约 30 秒。"
   },
   {
+    "kind": "project",
+    "name": "PyRUA-Skydive · Multi-camera robot control",
+    "name_zh": "PyRUA-Skydive 多视角机械臂控制",
+    "author": "DAGroup-PKU",
+    "url": "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Skydive",
+    "added": "2026-12-16",
+    "description": {
+      "en": "PyRUA streams multiple camera views to Skydive at 15 Hz. It uses depth to map clicks to 3D positions and turns text and hotkeys into robot commands in LIBERO, RoboDojo and RoboCasa365. The preview shows the project’s RoboDojo environment.",
+      "zh": "PyRUA 以 15 Hz 向 Skydive 传输多路相机画面，结合深度信息将点击位置映射到三维空间，并把文本与快捷键转换为机械臂指令。支持 LIBERO、RoboDojo 和 RoboCasa365。配图为项目的 RoboDojo 仿真环境。"
+    },
+    "image": "https://raw.githubusercontent.com/DAGroup-PKU/PyRUA-Lean/Skydive/assets/sim/robodojo.gif",
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm",
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "libero",
+      "robodojo",
+      "robocasa365"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/DAGroup-PKU/PyRUA-Lean/blob/Skydive/docs/skydive/RECIPE.md"
+    },
+    "thumbnail": "assets/thumbnails/pyrua-skydive.jpg",
+    "id": "pyrua-skydive",
+    "source": "projects/pyrua-skydive/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "PyRUA streams multiple camera views to Skydive at 15 Hz. It uses depth to map clicks to 3D positions and turns text and hotkeys into robot commands in LIBERO, RoboDojo and RoboCasa365. The preview shows the project’s RoboDojo environment.",
+    "zh": "PyRUA 以 15 Hz 向 Skydive 传输多路相机画面，结合深度信息将点击位置映射到三维空间，并把文本与快捷键转换为机械臂指令。支持 LIBERO、RoboDojo 和 RoboCasa365。配图为项目的 RoboDojo 仿真环境。"
+  },
+  {
     "kind": "video",
     "name": "Hold-to-move control before and after a demonstration",
     "name_zh": "按住移动、松开停止：示教前后的操作对比",

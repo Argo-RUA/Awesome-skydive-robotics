@@ -14,6 +14,16 @@ BiGym provides a Skydive prompt for closing a kitchen drawer with a simulated G1
 
 <img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [A simulated Unitree G1 closes the top drawer in BiGym 2.0](https://www.xiaohongshu.com/explore/6b21f0e3000000000b0391dc) / Skydive 根据头部和双腕相机的三路画面，通过网页控件操纵 G1 推上顶层抽屉。作者称，仿真以 50 Hz 实时运行，一句指令后约 40 秒完成任务。片尾 BiGym 显示成功。
 
+## pyrua-skydive
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [PyRUA-Skydive · Multi-camera robot control](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Skydive)
+
+PyRUA streams multiple camera views to Skydive at 15 Hz. It uses depth to map clicks to 3D positions and turns text and hotkeys into robot commands in LIBERO, RoboDojo and RoboCasa365. The preview shows the project’s RoboDojo environment. / PyRUA 以 15 Hz 向 Skydive 传输多路相机画面，结合深度信息将点击位置映射到三维空间，并把文本与快捷键转换为机械臂指令。支持 LIBERO、RoboDojo 和 RoboCasa365。配图为项目的 RoboDojo 仿真环境。
+
+[![PyRUA-Skydive · Multi-camera robot control](../assets/thumbnails/pyrua-skydive.jpg)](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Skydive)
+
+[Controls / 操作说明](https://github.com/DAGroup-PKU/PyRUA-Lean/blob/Skydive/docs/skydive/RECIPE.md)
+
 ## skydive-gui
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive GUI](https://github.com/gulucaptain/skydive-GUI)
