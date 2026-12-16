@@ -1,0 +1,19 @@
+kind: video
+name: SO-101 moves a paper ball between two dishes
+name_zh: SO-101 真机将纸团从一个浅碟移到另一个浅碟
+author: 大果丁
+url: https://www.xiaohongshu.com/explore/6b21d458000000000902d992
+added: '2026-12-16'
+indexed_at: '2026-12-16T09:33:34+08:00'
+description:
+  en: In this 5× recording, Skydive uses the RUA Axis joint controls to move a crumpled paper ball between two dishes. The side camera shows the SO-101 lifting the ball at 00:23 and releasing it into the nearer dish by 00:27. The author reports direct servo control without ROS 2.
+  zh: 这段五倍速录屏中，Skydive 通过 RUA Axis 关节面板操控 SO-101。侧面相机拍到机械臂在 00:23 提起纸团，到 00:27 已将纸团放入近处的浅碟。作者称直接控制真机舵机，未使用 ROS 2。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [grasping, pick-and-place]
+platforms: [so101]
+controls: [gui]
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b21d458000000000902d992
+supervision: The interface shows a stop button. The author does not specify the level of human supervision.
