@@ -1,4 +1,5 @@
 import json
+import re
 import unittest
 from copy import deepcopy
 
@@ -141,6 +142,33 @@ class RankingTests(unittest.TestCase):
                             self.assertIn(f"#{rank:02}", cell)
                             self.assertIn(items[idx]["url"], cell)
                             self.assertEqual(cell.count('width="100%"'), int(idx not in missing))
+
+    def test_more_expands_in_batches_without_hiding_other_sections(self):
+        for total, sizes in [(11, [1]), (30, [20]), (31, [20, 1]), (50, [20, 20]),
+                             (51, [20, 20, 1]), (81, [20, 20, 20, 11])]:
+            items, snapshot = fixture(total)
+            for item in items:
+                item["image"] = f'assets/frames/{item["id"]}.jpg'
+            views = outputs(items, snapshot)
+            for path, title in (("README.md", "More projects and recordings"),
+                                ("README.zh-CN.md", "更多项目与演示")):
+                with self.subTest(total=total, path=path):
+                    text = views[path]
+                    section = text.split("## " + title, 1)[1].split("\n## ", 1)[0]
+                    tables = re.findall(r"<table>(.*?)</table>", section, re.S)
+                    self.assertEqual([t.count("<tr>") for t in tables], sizes)
+                    self.assertEqual(section.count('<td align="right"'), total - 10)
+                    self.assertEqual([int(n) for n in re.findall(r"<b>#(\d+) ", section)],
+                                     list(range(11, total + 1)))
+                    self.assertEqual(section.count("<details>"), len(sizes) - 1)
+                    self.assertEqual(section.count("</details>"), len(sizes) - 1)
+                    self.assertNotIn("</details>", section.rsplit("</table>", 1)[0])
+                    for i, table in enumerate(tables):
+                        self.assertEqual(section[:section.index(table)].count("<details>"), i)
+                    if len(sizes) > 1:
+                        label = (f"Show {sizes[-1]} more" if path == "README.md"
+                                 else f"查看更多（{sizes[-1]} 条）")
+                        self.assertIn(f"<summary><b>{label}</b></summary>", section)
 
     def test_publish_check_rejects_a_single_column_regression(self):
         views = outputs(*fixture())

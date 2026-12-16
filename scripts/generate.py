@@ -361,6 +361,24 @@ def freshness(items, lang, checked=None):
     return f'{clock}<br>\n{lead} {post}\n\n'
 
 
+MORE_BATCH = 20
+
+
+def expandable_list(rows, lang):
+    """Nest each next batch inside the previous one, leaving other sections outside."""
+    blocks = []
+    starts = range(0, len(rows), MORE_BATCH)
+    for start in starts:
+        batch = rows[start:start + MORE_BATCH]
+        if start:
+            count = len(batch)
+            label = f"查看更多（{count} 条）" if lang == "zh" else f"Show {count} more"
+            blocks.append(f"<details>\n<summary><b>{label}</b></summary>")
+        blocks.append("\n".join(["<table>", *batch, "</table>"]))
+    blocks.extend("</details>" for _ in starts[1:])
+    return "\n\n".join(blocks)
+
+
 def render(items, lang, as_of, checked):
     zh = lang == "zh"
     items = with_replications(items)
@@ -393,7 +411,7 @@ def render(items, lang, as_of, checked):
         if previews:
             rows = [compact_row(x, lang, projects, i if numbered else None)
                     for i, x in enumerate(records, start=len(top) + 1)]
-            body = "\n".join(["<table>", *rows, "</table>"])
+            body = expandable_list(rows, lang) if numbered else "\n".join(["<table>", *rows, "</table>"])
         else:
             body = "\n\n".join(reference_row(x, lang) for x in records)
         section = "## " + names[zh] + "\n\n" + body
