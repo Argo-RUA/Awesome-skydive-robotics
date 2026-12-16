@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://x.com/hm0429/status/2132888993708818762"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797399464/elapsed.svg" alt="Last check 2026-12-16 13:37:44 UTC+8" title="2026-12-16 13:37:44 UTC+8" width="440"></a><br>
+<a href="https://x.com/hm0429/status/2132888993708818762"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797401266/elapsed.svg" alt="Last check 2026-12-16 14:07:46 UTC+8" title="2026-12-16 14:07:46 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/x.svg" alt="X" height="19" align="absmiddle"> <b><a href="https://x.com/hm0429/status/2132888993708818762">Driving a simulated RC car in RoomPilot</a></b>
 
 **81 Skydive projects and demos**　·　Currently checking for new posts **every 30 minutes**
