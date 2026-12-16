@@ -6,8 +6,8 @@ url: https://x.com/Shi_Soul/status/2132712395860762666
 added: 2026-12-15
 indexed_at: "2026-12-15T17:04:03+08:00"
 description:
-  en: Skydive steers a simulated G1 by keyboard. A locomotion policy handles walking and inverse kinematics controls the hands. The author reports moving a bottle into the green zone after several attempts.
-  zh: Skydive 用键盘指挥仿真 G1，行走由运动策略执行，手部由逆运动学控制。作者称，经过几次尝试后，G1 把瓶子移到了绿色区域。
+  en: According to the author, Skydive steers a simulated G1 by keyboard using video alone, with no access to proprioception or privileged simulator data. A locomotion policy handles walking and inverse kinematics controls the hands. The author reports moving a bottle into the green zone after several attempts.
+  zh: 作者称，Skydive 只看视频，用键盘指挥仿真 G1，无法读取本体感知数据或仿真器内部状态。行走由运动策略执行，手部由逆运动学控制。经过几次尝试后，G1 把瓶子移到了绿色区域。
 outcome: success
 incident:
   en: The author reports several failed attempts while Skydive learned the keyboard controls. The successful bottle transfer followed those attempts.
@@ -19,3 +19,5 @@ controls: [keyboard]
 image: https://pbs.twimg.com/amplify_video_thumb/2132712363149418496/img/zymwPF5k5aE9NCTE?format=jpg&name=medium
 evidence:
   demonstrated: https://x.com/Shi_Soul/status/2132712541721854301
+links:
+  protocol: https://x.com/Shi_Soul/status/2132712581601325210

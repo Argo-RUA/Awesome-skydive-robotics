@@ -1,0 +1,17 @@
+kind: video
+name: Fine adjustments to the right arm of a Unitree G1-D
+name_zh: 宇树 G1-D 真机右臂微调
+author: 汤尤宝
+url: https://www.xiaohongshu.com/explore/6b21d4e5000000000c00d89c
+added: '2026-12-16'
+indexed_at: '2026-12-16T08:36:30+08:00'
+description:
+  en: In this Skydive recording, the Unitree G1-D dashboard shows the head and both wrist cameras. The right arm moves in small steps to align the fingers with a green package on a round table.
+  zh: 这段 Skydive 录屏同时显示宇树 G1-D 的头部和双腕相机画面。右臂通过双臂控制台小步微调，让手指对准圆桌上的绿色包装。
+tasks: [manipulation, reaching]
+environment: [hardware]
+embodiment: [humanoid]
+controls: [gui]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b21d4e5000000000c00d89c
+supervision: The recording shows a stop control. The author does not specify the level of human supervision.
