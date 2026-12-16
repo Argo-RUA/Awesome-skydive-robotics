@@ -1,0 +1,17 @@
+kind: video
+name: Steering Voxel to sort trash through an office camera
+name_zh: Skydive 通过办公室监控画面操控 Voxel 分拣垃圾
+author: Ros Shinkle
+url: https://x.com/make_robot_go/status/2133093693548539976
+image: https://pbs.twimg.com/amplify_video_thumb/2133093335221075968/img/22oVm4GMCQLXVIhR?format=jpg&name=medium
+added: 2026-12-16
+indexed_at: "2026-12-16T15:11:46+08:00"
+description:
+  en: Shinkle’s team asks Skydive to operate Voxel using an office security camera feed and an unfamiliar control panel. The test shows the robot navigating around a table and bins, without a reported sorting success rate.
+  zh: Shinkle 团队让 Skydive 观察办公室监控画面，通过陌生的控制面板操控 Voxel 在桌子与垃圾桶之间移动，尝试分拣垃圾。作者未公布分拣成功率。
+environment: [hardware]
+tasks: [navigation, manipulation]
+controls: [gui]
+supervision: The author does not specify the extent of human assistance.
+evidence:
+  demonstrated: https://x.com/make_robot_go/status/2133093693548539976

@@ -1,0 +1,16 @@
+kind: video
+name: Skydive directs a mobile arm to clear a table
+name_zh: Skydive 指挥轮足机械臂清理桌面
+author: _拉普拉斯兽_
+url: https://www.bilibili.com/video/BV1B7UTz9EPV
+added: 2026-12-16
+frame: {at: "01:01"}
+description:
+  en: The prompt asks only to clear the table. Skydive directs S0 in MotrixSim, where an Airbot arm rides on an L1W wheeled quadruped. At 01:01 the gripper holds a yellow block above the green bin.
+  zh: 提示只要求清理桌面。Skydive 在 MotrixSim 中指挥 S0，操控搭载 Airbot 机械臂的 L1W 轮足机器人。01:01，夹爪将黄色积木移到绿色筐上方。
+environment: [simulation]
+embodiment: [quadruped, single-arm]
+tasks: [manipulation, pick-and-place]
+platforms: [motrixsim]
+evidence:
+  demonstrated: https://www.bilibili.com/video/BV1B7UTz9EPV

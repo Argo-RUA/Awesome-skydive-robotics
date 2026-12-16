@@ -884,6 +884,92 @@
   },
   {
     "kind": "video",
+    "name": "Mug hanging stops before the step limit",
+    "name_zh": "随机挂杯任务提前中止",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/38cf8546ccc0cbb56b8152f796c116f6b2fcf8cb/docs/media/hang_mugs_random.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/38cf8546ccc0cbb56b8152f796c116f6b2fcf8cb/docs/media/hang_mugs_random.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive attempts to hang every mug on the rack. The G12 log ends at step 355 of 800 with policy_eof and zero points. The log does not establish why the commands stopped.",
+      "zh": "Skydive 尝试把所有杯子挂上杯架。G12 记录在第 355 步以 policy_eof 结束，未达到 800 步上限，得分为零。日志未说明指令中断原因。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/38cf8546ccc0cbb56b8152f796c116f6b2fcf8cb/docs/media/hang_mugs_random.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/38cf8546ccc0cbb56b8152f796c116f6b2fcf8cb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-hang-mugs.jpg",
+    "id": "harness-hang-mugs",
+    "source": "videos/harness-hang-mugs.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive attempts to hang every mug on the rack. The G12 log ends at step 355 of 800 with policy_eof and zero points. The log does not establish why the commands stopped.",
+    "zh": "Skydive 尝试把所有杯子挂上杯架。G12 记录在第 355 步以 policy_eof 结束，未达到 800 步上限，得分为零。日志未说明指令中断原因。"
+  },
+  {
+    "kind": "video",
+    "name": "Stack blue, yellow and orange blocks in order",
+    "name_zh": "按蓝、黄、橙顺序叠放积木",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/38cf8546ccc0cbb56b8152f796c116f6b2fcf8cb/docs/media/stack_blocks_by_language.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/38cf8546ccc0cbb56b8152f796c116f6b2fcf8cb/docs/media/stack_blocks_by_language.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "The G12 run asks Skydive to stack blocks from blue at the bottom to orange on top, then reset the arm. The evaluator records a pass at step 364 of 400.",
+      "zh": "G12 测试要求 Skydive 从下到上按蓝、黄、橙叠放积木，再让机械臂复位。评测器在第 364 步判定通过，步数上限为 400。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "stacking"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/38cf8546ccc0cbb56b8152f796c116f6b2fcf8cb/docs/media/stack_blocks_by_language.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/38cf8546ccc0cbb56b8152f796c116f6b2fcf8cb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-stack-colors.jpg",
+    "id": "harness-stack-colors",
+    "source": "videos/harness-stack-colors.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "The G12 run asks Skydive to stack blocks from blue at the bottom to orange on top, then reset the arm. The evaluator records a pass at step 364 of 400.",
+    "zh": "G12 测试要求 Skydive 从下到上按蓝、黄、橙叠放积木，再让机械臂复位。评测器在第 364 步判定通过，步数上限为 400。"
+  },
+  {
+    "kind": "video",
     "name": "A real dexterous hand attempts to grasp a yellow cube",
     "name_zh": "真机右侧灵巧手尝试抓取黄色方块",
     "author": "hzJack",
@@ -1592,6 +1678,46 @@
   },
   {
     "kind": "video",
+    "name": "Skydive directs a mobile arm to clear a table",
+    "name_zh": "Skydive 指挥轮足机械臂清理桌面",
+    "author": "_拉普拉斯兽_",
+    "url": "https://www.bilibili.com/video/BV1B7UTz9EPV",
+    "added": "2026-12-16",
+    "frame": {
+      "at": "01:01"
+    },
+    "description": {
+      "en": "The prompt asks only to clear the table. Skydive directs S0 in MotrixSim, where an Airbot arm rides on an L1W wheeled quadruped. At 01:01 the gripper holds a yellow block above the green bin.",
+      "zh": "提示只要求清理桌面。Skydive 在 MotrixSim 中指挥 S0，操控搭载 Airbot 机械臂的 L1W 轮足机器人。01:01，夹爪将黄色积木移到绿色筐上方。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "quadruped",
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "pick-and-place"
+    ],
+    "platforms": [
+      "motrixsim"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.bilibili.com/video/BV1B7UTz9EPV"
+    },
+    "image": "assets/frames/s0-table.jpg",
+    "id": "s0-table",
+    "source": "videos/s0-table.yaml",
+    "source_platform": "Others",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The prompt asks only to clear the table. Skydive directs S0 in MotrixSim, where an Airbot arm rides on an L1W wheeled quadruped. At 01:01 the gripper holds a yellow block above the green bin.",
+    "zh": "提示只要求清理桌面。Skydive 在 MotrixSim 中指挥 S0，操控搭载 Airbot 机械臂的 L1W 轮足机器人。01:01，夹爪将黄色积木移到绿色筐上方。"
+  },
+  {
+    "kind": "video",
     "name": "A MuJoCo arm places a purple hexagonal prism in the green zone",
     "name_zh": "MuJoCo 机械臂将紫色六棱柱放入绿区",
     "author": "少威shaowei",
@@ -2185,6 +2311,42 @@
     "outcome": "unknown",
     "en": "The author reused a control interface built three months earlier for a Skydive test. The overhead view shows both grippers, numbered blocks and bowls, with a marker for the left arm in two-point pick-and-place mode.",
     "zh": "作者把三个月前搭建的控制界面用于 Skydive 真机测试。URAI 的俯视画面中可见双臂夹爪、数字积木和碗，两点抓放模式下显示了左臂的定位标记。"
+  },
+  {
+    "kind": "video",
+    "name": "Steering Voxel to sort trash through an office camera",
+    "name_zh": "Skydive 通过办公室监控画面操控 Voxel 分拣垃圾",
+    "author": "Ros Shinkle",
+    "url": "https://x.com/make_robot_go/status/2133093693548539976",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2133093335221075968/img/22oVm4GMCQLXVIhR?format=jpg&name=medium",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T15:11:46+08:00",
+    "description": {
+      "en": "Shinkle’s team asks Skydive to operate Voxel using an office security camera feed and an unfamiliar control panel. The test shows the robot navigating around a table and bins, without a reported sorting success rate.",
+      "zh": "Shinkle 团队让 Skydive 观察办公室监控画面，通过陌生的控制面板操控 Voxel 在桌子与垃圾桶之间移动，尝试分拣垃圾。作者未公布分拣成功率。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "tasks": [
+      "navigation",
+      "manipulation"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The author does not specify the extent of human assistance.",
+    "evidence": {
+      "demonstrated": "https://x.com/make_robot_go/status/2133093693548539976"
+    },
+    "thumbnail": "assets/thumbnails/voxel-sorting.jpg",
+    "id": "voxel-sorting",
+    "source": "videos/voxel-sorting.yaml",
+    "source_platform": "X",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Shinkle’s team asks Skydive to operate Voxel using an office security camera feed and an unfamiliar control panel. The test shows the robot navigating around a table and bins, without a reported sorting success rate.",
+    "zh": "Shinkle 团队让 Skydive 观察办公室监控画面，通过陌生的控制面板操控 Voxel 在桌子与垃圾桶之间移动，尝试分拣垃圾。作者未公布分拣成功率。"
   },
   {
     "kind": "video",

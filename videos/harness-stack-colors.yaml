@@ -1,0 +1,20 @@
+kind: video
+name: Stack blue, yellow and orange blocks in order
+name_zh: 按蓝、黄、橙顺序叠放积木
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/38cf8546ccc0cbb56b8152f796c116f6b2fcf8cb/docs/media/stack_blocks_by_language.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/38cf8546ccc0cbb56b8152f796c116f6b2fcf8cb/docs/media/stack_blocks_by_language.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: The G12 run asks Skydive to stack blocks from blue at the bottom to orange on top, then reset the arm. The evaluator records a pass at step 364 of 400.
+  zh: G12 测试要求 Skydive 从下到上按蓝、黄、橙叠放积木，再让机械臂复位。评测器在第 364 步判定通过，步数上限为 400。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [stacking]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: success
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/38cf8546ccc0cbb56b8152f796c116f6b2fcf8cb/docs/media/stack_blocks_by_language.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/38cf8546ccc0cbb56b8152f796c116f6b2fcf8cb/latest/episodes.csv
