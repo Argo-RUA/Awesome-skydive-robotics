@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b21bdd600000000150249e4"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797377956/elapsed.svg" alt="Latest update 2026-12-16 07:39:16 UTC+8" title="2026-12-16 07:39:16 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b21bdd600000000150249e4"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797379501/elapsed.svg" alt="Latest update 2026-12-16 08:05:01 UTC+8" title="2026-12-16 08:05:01 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b21bdd600000000150249e4">Dual arms stack three blocks using color and depth views</a></b>
 
 **65 Skydive projects and demos**　·　Currently checking for new posts **every 30 minutes**
