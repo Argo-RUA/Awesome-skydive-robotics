@@ -1,0 +1,18 @@
+kind: tool
+name: RUA-JEV · OnePass-RUA for robot arm control
+name_zh: RUA-JEV 单次前向推理控制机械臂
+author: Argo-RUA
+url: https://github.com/Argo-RUA/RUA-JEV
+added: 2026-12-16
+description:
+  en: In a LIBERO-Goal simulation, OnePass-RUA uses a text command and two camera views to control a Franka Panda arm. A small action head reads up to four actions from a single Qwen3.5-4B forward pass without decoding text tokens. The authors report a median of 75.5 ms per decision on one H20 at batch size 1, excluding speech recognition and simulation.
+  zh: OnePass-RUA 根据文字指令和两路相机画面控制 LIBERO-Goal 仿真中的 Franka Panda 机械臂。Qwen3.5-4B 主干只做一次前向计算，轻量动作头直接预测最多四个动作，无需逐个生成文本词元。作者报告，单张 H20、批量为 1 时，每次决策耗时中位数为 75.5 毫秒，计时不含语音识别和仿真。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [manipulation]
+platforms: [libero, mujoco, browser]
+controls: [voice, text]
+evidence:
+  related: https://argo-rua.github.io/RUA-JEV/#speed
+links:
+  video: https://argo-rua.github.io/RUA-JEV/#videos
